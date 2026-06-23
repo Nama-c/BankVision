@@ -53,10 +53,10 @@ RM = /opt/homebrew/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /Users/a0000399/Projects/Backup/backup-bankVision
+CMAKE_SOURCE_DIR = /Users/a0000399/Projects/bankVision
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /Users/a0000399/Projects/Backup/backup-bankVision/build
+CMAKE_BINARY_DIR = /Users/a0000399/Projects/bankVision/build
 
 # Utility rule file for BankVision_autogen.
 
@@ -71,9 +71,9 @@ CMakeFiles/BankVision_autogen: BankVision_autogen/timestamp
 BankVision_autogen/timestamp: /opt/homebrew/share/qt/libexec/moc
 BankVision_autogen/timestamp: /opt/homebrew/share/qt/libexec/uic
 BankVision_autogen/timestamp: CMakeFiles/BankVision_autogen.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Automatic MOC and UIC for target BankVision"
-	/opt/homebrew/bin/cmake -E cmake_autogen /Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/BankVision_autogen.dir/AutogenInfo.json Release
-	/opt/homebrew/bin/cmake -E touch /Users/a0000399/Projects/Backup/backup-bankVision/build/BankVision_autogen/timestamp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/Users/a0000399/Projects/bankVision/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Automatic MOC and UIC for target BankVision"
+	/opt/homebrew/bin/cmake -E cmake_autogen /Users/a0000399/Projects/bankVision/build/CMakeFiles/BankVision_autogen.dir/AutogenInfo.json ""
+	/opt/homebrew/bin/cmake -E touch /Users/a0000399/Projects/bankVision/build/BankVision_autogen/timestamp
 
 CMakeFiles/BankVision_autogen.dir/codegen:
 .PHONY : CMakeFiles/BankVision_autogen.dir/codegen
@@ -92,6 +92,6 @@ CMakeFiles/BankVision_autogen.dir/clean:
 .PHONY : CMakeFiles/BankVision_autogen.dir/clean
 
 CMakeFiles/BankVision_autogen.dir/depend:
-	cd /Users/a0000399/Projects/Backup/backup-bankVision/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /Users/a0000399/Projects/Backup/backup-bankVision /Users/a0000399/Projects/Backup/backup-bankVision /Users/a0000399/Projects/Backup/backup-bankVision/build /Users/a0000399/Projects/Backup/backup-bankVision/build /Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/BankVision_autogen.dir/DependInfo.cmake "--color=$(COLOR)" BankVision_autogen
+	cd /Users/a0000399/Projects/bankVision/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /Users/a0000399/Projects/bankVision /Users/a0000399/Projects/bankVision /Users/a0000399/Projects/bankVision/build /Users/a0000399/Projects/bankVision/build /Users/a0000399/Projects/bankVision/build/CMakeFiles/BankVision_autogen.dir/DependInfo.cmake "--color=$(COLOR)" BankVision_autogen
 .PHONY : CMakeFiles/BankVision_autogen.dir/depend
 

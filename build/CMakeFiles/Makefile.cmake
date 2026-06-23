@@ -7,11 +7,11 @@ set(CMAKE_DEPENDS_GENERATOR "Unix Makefiles")
 # The top level Makefile was generated from the following files:
 set(CMAKE_MAKEFILE_DEPENDS
   "CMakeCache.txt"
-  "/Users/a0000399/Projects/Backup/backup-bankVision/CMakeLists.txt"
+  "/Users/a0000399/Projects/bankVision/CMakeLists.txt"
   "CMakeFiles/4.3.4/CMakeCCompiler.cmake"
   "CMakeFiles/4.3.4/CMakeCXXCompiler.cmake"
   "CMakeFiles/4.3.4/CMakeSystem.cmake"
-  "/Users/a0000399/Projects/Backup/backup-bankVision/resources/resources.qrc"
+  "/Users/a0000399/Projects/bankVision/resources/resources.qrc"
   "/opt/homebrew/lib/cmake/Qt6/FindWrapAtomic.cmake"
   "/opt/homebrew/lib/cmake/Qt6/FindWrapOpenGL.cmake"
   "/opt/homebrew/lib/cmake/Qt6/FindWrapVulkanHeaders.cmake"

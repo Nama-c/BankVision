@@ -1,5 +1,5 @@
-/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/BankVision.dir
-/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/edit_cache.dir
-/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/rebuild_cache.dir
-/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/BankVision_autogen_timestamp_deps.dir
-/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/BankVision_autogen.dir
+/Users/a0000399/Projects/bankVision/build/CMakeFiles/BankVision.dir
+/Users/a0000399/Projects/bankVision/build/CMakeFiles/edit_cache.dir
+/Users/a0000399/Projects/bankVision/build/CMakeFiles/rebuild_cache.dir
+/Users/a0000399/Projects/bankVision/build/CMakeFiles/BankVision_autogen_timestamp_deps.dir
+/Users/a0000399/Projects/bankVision/build/CMakeFiles/BankVision_autogen.dir

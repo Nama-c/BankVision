@@ -726,39 +726,39 @@ BankVision_autogen/timestamp: /Library/Developer/CommandLineTools/SDKs/MacOSX26.
   /Library/Developer/CommandLineTools/usr/lib/clang/17/include/limits.h \
   /Library/Developer/CommandLineTools/usr/lib/clang/17/include/ptrcheck.h \
   /Library/Developer/CommandLineTools/usr/lib/clang/17/include/stdarg.h \
-  /Users/a0000399/Projects/Backup/backup-bankVision/CMakeLists.txt \
+  /Users/a0000399/Projects/bankVision/CMakeLists.txt \
   BankVision_autogen/moc_predefs.h \
   CMakeFiles/4.3.4/CMakeCCompiler.cmake \
   CMakeFiles/4.3.4/CMakeCXXCompiler.cmake \
   CMakeFiles/4.3.4/CMakeSystem.cmake \
-  /Users/a0000399/Projects/Backup/backup-bankVision/controllers/AuthController.cpp \
-  /Users/a0000399/Projects/Backup/backup-bankVision/controllers/AuthController.h \
-  /Users/a0000399/Projects/Backup/backup-bankVision/controllers/CompteController.cpp \
-  /Users/a0000399/Projects/Backup/backup-bankVision/controllers/CompteController.h \
-  /Users/a0000399/Projects/Backup/backup-bankVision/controllers/StatController.cpp \
-  /Users/a0000399/Projects/Backup/backup-bankVision/controllers/StatController.h \
-  /Users/a0000399/Projects/Backup/backup-bankVision/data/DataManager.cpp \
-  /Users/a0000399/Projects/Backup/backup-bankVision/data/DataManager.h \
-  /Users/a0000399/Projects/Backup/backup-bankVision/main.cpp \
-  /Users/a0000399/Projects/Backup/backup-bankVision/models/Banque.cpp \
-  /Users/a0000399/Projects/Backup/backup-bankVision/models/Banque.h \
-  /Users/a0000399/Projects/Backup/backup-bankVision/models/Client.cpp \
-  /Users/a0000399/Projects/Backup/backup-bankVision/models/Client.h \
-  /Users/a0000399/Projects/Backup/backup-bankVision/models/CompteBancaire.cpp \
-  /Users/a0000399/Projects/Backup/backup-bankVision/models/CompteBancaire.h \
-  /Users/a0000399/Projects/Backup/backup-bankVision/models/Pret.cpp \
-  /Users/a0000399/Projects/Backup/backup-bankVision/models/Pret.h \
-  /Users/a0000399/Projects/Backup/backup-bankVision/models/Transaction.cpp \
-  /Users/a0000399/Projects/Backup/backup-bankVision/models/Transaction.h \
-  /Users/a0000399/Projects/Backup/backup-bankVision/resources/resources.qrc \
-  /Users/a0000399/Projects/Backup/backup-bankVision/views/FenetreConnexion.cpp \
-  /Users/a0000399/Projects/Backup/backup-bankVision/views/FenetreConnexion.h \
-  /Users/a0000399/Projects/Backup/backup-bankVision/views/FenetreOperations.cpp \
-  /Users/a0000399/Projects/Backup/backup-bankVision/views/FenetreOperations.h \
-  /Users/a0000399/Projects/Backup/backup-bankVision/views/FenetreStatistiques.cpp \
-  /Users/a0000399/Projects/Backup/backup-bankVision/views/FenetreStatistiques.h \
-  /Users/a0000399/Projects/Backup/backup-bankVision/views/FenetreTableauBord.cpp \
-  /Users/a0000399/Projects/Backup/backup-bankVision/views/FenetreTableauBord.h \
+  /Users/a0000399/Projects/bankVision/controllers/AuthController.cpp \
+  /Users/a0000399/Projects/bankVision/controllers/AuthController.h \
+  /Users/a0000399/Projects/bankVision/controllers/CompteController.cpp \
+  /Users/a0000399/Projects/bankVision/controllers/CompteController.h \
+  /Users/a0000399/Projects/bankVision/controllers/StatController.cpp \
+  /Users/a0000399/Projects/bankVision/controllers/StatController.h \
+  /Users/a0000399/Projects/bankVision/data/DataManager.cpp \
+  /Users/a0000399/Projects/bankVision/data/DataManager.h \
+  /Users/a0000399/Projects/bankVision/main.cpp \
+  /Users/a0000399/Projects/bankVision/models/Banque.cpp \
+  /Users/a0000399/Projects/bankVision/models/Banque.h \
+  /Users/a0000399/Projects/bankVision/models/Client.cpp \
+  /Users/a0000399/Projects/bankVision/models/Client.h \
+  /Users/a0000399/Projects/bankVision/models/CompteBancaire.cpp \
+  /Users/a0000399/Projects/bankVision/models/CompteBancaire.h \
+  /Users/a0000399/Projects/bankVision/models/Pret.cpp \
+  /Users/a0000399/Projects/bankVision/models/Pret.h \
+  /Users/a0000399/Projects/bankVision/models/Transaction.cpp \
+  /Users/a0000399/Projects/bankVision/models/Transaction.h \
+  /Users/a0000399/Projects/bankVision/resources/resources.qrc \
+  /Users/a0000399/Projects/bankVision/views/FenetreConnexion.cpp \
+  /Users/a0000399/Projects/bankVision/views/FenetreConnexion.h \
+  /Users/a0000399/Projects/bankVision/views/FenetreOperations.cpp \
+  /Users/a0000399/Projects/bankVision/views/FenetreOperations.h \
+  /Users/a0000399/Projects/bankVision/views/FenetreStatistiques.cpp \
+  /Users/a0000399/Projects/bankVision/views/FenetreStatistiques.h \
+  /Users/a0000399/Projects/bankVision/views/FenetreTableauBord.cpp \
+  /Users/a0000399/Projects/bankVision/views/FenetreTableauBord.h \
   /opt/homebrew/Cellar/qtbase/6.11.1/lib/QtCore.framework/Versions/A/Headers/q17memory.h \
   /opt/homebrew/Cellar/qtbase/6.11.1/lib/QtCore.framework/Versions/A/Headers/q20bit.h \
   /opt/homebrew/Cellar/qtbase/6.11.1/lib/QtCore.framework/Versions/A/Headers/q20functional.h \
@@ -1305,6 +1305,8 @@ BankVision_autogen/timestamp: /Library/Developer/CommandLineTools/SDKs/MacOSX26.
 
 /opt/homebrew/share/cmake/Modules/FindPackageHandleStandardArgs.cmake:
 
+/opt/homebrew/share/cmake/Modules/FindOpenGL.cmake:
+
 /opt/homebrew/share/cmake/Modules/Compiler/GNU.cmake:
 
 /opt/homebrew/share/cmake/Modules/CheckLibraryExists.cmake:
@@ -1345,6 +1347,8 @@ BankVision_autogen/timestamp: /Library/Developer/CommandLineTools/SDKs/MacOSX26.
 
 /opt/homebrew/lib/cmake/Qt6Widgets/Qt6QMacStylePluginTargets.cmake:
 
+/opt/homebrew/lib/cmake/Qt6Widgets/Qt6QMacStylePluginTargets-release.cmake:
+
 /opt/homebrew/lib/cmake/Qt6Widgets/Qt6QMacStylePluginConfig.cmake:
 
 /opt/homebrew/lib/cmake/Qt6Sql/Qt6SqlVersionlessAliasTargets.cmake:
@@ -1366,6 +1370,8 @@ BankVision_autogen/timestamp: /Library/Developer/CommandLineTools/SDKs/MacOSX26.
 /opt/homebrew/lib/cmake/Qt6OpenGLWidgets/Qt6OpenGLWidgetsTargetsPrecheck.cmake:
 
 /opt/homebrew/lib/cmake/Qt6OpenGLWidgets/Qt6OpenGLWidgetsTargets.cmake:
+
+/opt/homebrew/lib/cmake/Qt6OpenGLWidgets/Qt6OpenGLWidgetsTargets-release.cmake:
 
 /opt/homebrew/lib/cmake/Qt6OpenGLWidgets/Qt6OpenGLWidgetsDependencies.cmake:
 
@@ -1493,6 +1499,8 @@ BankVision_autogen/timestamp: /Library/Developer/CommandLineTools/SDKs/MacOSX26.
 
 /opt/homebrew/lib/cmake/Qt6Gui/Qt6GuiTargets.cmake:
 
+/opt/homebrew/lib/cmake/Qt6Gui/Qt6GuiConfigVersionImpl.cmake:
+
 /opt/homebrew/lib/cmake/Qt6Gui/Qt6GuiConfigVersion.cmake:
 
 /opt/homebrew/lib/cmake/Qt6WidgetsTools/Qt6WidgetsToolsDependencies.cmake:
@@ -1558,10 +1566,6 @@ BankVision_autogen/timestamp: /Library/Developer/CommandLineTools/SDKs/MacOSX26.
 /opt/homebrew/lib/cmake/Qt6Core/Qt6QDarwinCameraPermissionPluginDependencies.cmake:
 
 /opt/homebrew/lib/cmake/Qt6Core/Qt6QDarwinCameraPermissionPluginConfig.cmake:
-
-/opt/homebrew/lib/cmake/Qt6CoreTools/Qt6CoreToolsAdditionalTargetInfo.cmake:
-
-/opt/homebrew/lib/cmake/Qt6Core/Qt6QDarwinCalendarPermissionPluginTargets.cmake:
 
 /opt/homebrew/lib/cmake/Qt6Core/Qt6QDarwinCalendarPermissionPluginTargets-release.cmake:
 
@@ -1707,6 +1711,8 @@ BankVision_autogen/timestamp: /Library/Developer/CommandLineTools/SDKs/MacOSX26.
 
 /opt/homebrew/Cellar/qtbase/6.11.1/lib/QtCore.framework/Versions/A/Headers/qxptype_traits.h:
 
+/opt/homebrew/Cellar/qtbase/6.11.1/lib/QtCore.framework/Versions/A/Headers/qvariant.h:
+
 /opt/homebrew/Cellar/qtbase/6.11.1/lib/QtCore.framework/Versions/A/Headers/qtypes.h:
 
 /opt/homebrew/lib/cmake/Qt6CoreTools/Qt6CoreToolsConfig.cmake:
@@ -1714,6 +1720,8 @@ BankVision_autogen/timestamp: /Library/Developer/CommandLineTools/SDKs/MacOSX26.
 /opt/homebrew/Cellar/qtbase/6.11.1/lib/QtCore.framework/Versions/A/Headers/qtversionchecks.h:
 
 /opt/homebrew/Cellar/qtbase/6.11.1/lib/QtCore.framework/Versions/A/Headers/qtversion.h:
+
+/opt/homebrew/Cellar/qtbase/6.11.1/lib/QtCore.framework/Versions/A/Headers/qtpreprocessorsupport.h:
 
 /opt/homebrew/Cellar/qtbase/6.11.1/lib/QtCore.framework/Versions/A/Headers/qtnoop.h:
 
@@ -1760,6 +1768,8 @@ BankVision_autogen/timestamp: /Library/Developer/CommandLineTools/SDKs/MacOSX26.
 /opt/homebrew/Cellar/qtbase/6.11.1/lib/QtCore.framework/Versions/A/Headers/qstringtokenizer.h:
 
 /opt/homebrew/Cellar/qtbase/6.11.1/lib/QtCore.framework/Versions/A/Headers/qstringalgorithms.h:
+
+/opt/homebrew/Cellar/qtbase/6.11.1/lib/QtCore.framework/Versions/A/Headers/qstdlibdetection.h:
 
 /opt/homebrew/lib/cmake/Qt6Core/Qt6QDarwinCalendarPermissionPluginDependencies.cmake:
 
@@ -1893,69 +1903,49 @@ BankVision_autogen/timestamp: /Library/Developer/CommandLineTools/SDKs/MacOSX26.
 
 /opt/homebrew/Cellar/qtbase/6.11.1/lib/QtCore.framework/Versions/A/Headers/q20functional.h:
 
-/Users/a0000399/Projects/Backup/backup-bankVision/views/FenetreTableauBord.h:
+/Users/a0000399/Projects/bankVision/views/FenetreTableauBord.cpp:
 
-/opt/homebrew/lib/cmake/Qt6Widgets/Qt6QMacStylePluginTargets-release.cmake:
+/Users/a0000399/Projects/bankVision/views/FenetreConnexion.h:
 
-/Users/a0000399/Projects/Backup/backup-bankVision/views/FenetreStatistiques.h:
+/Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/c++/v1/ctype.h:
 
-/Users/a0000399/Projects/Backup/backup-bankVision/views/FenetreOperations.h:
+/Users/a0000399/Projects/bankVision/resources/resources.qrc:
 
-/Users/a0000399/Projects/Backup/backup-bankVision/views/FenetreOperations.cpp:
+/Users/a0000399/Projects/bankVision/models/Transaction.h:
 
-/opt/homebrew/Cellar/qtbase/6.11.1/lib/QtCore.framework/Versions/A/Headers/qstdlibdetection.h:
+/Users/a0000399/Projects/bankVision/models/Transaction.cpp:
 
-/Users/a0000399/Projects/Backup/backup-bankVision/models/Pret.h:
+/Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/sys/_types/_rsize_t.h:
 
-/Users/a0000399/Projects/Backup/backup-bankVision/views/FenetreConnexion.cpp:
+/Users/a0000399/Projects/bankVision/models/Pret.cpp:
 
-/Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/c++/v1/algorithm:
+/Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/c++/v1/__iterator/advance.h:
 
-/Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/c++/v1/__type_traits/is_implicitly_default_constructible.h:
+/Users/a0000399/Projects/bankVision/models/CompteBancaire.cpp:
 
-/Users/a0000399/Projects/Backup/backup-bankVision/resources/resources.qrc:
+/Users/a0000399/Projects/bankVision/models/Banque.cpp:
 
-/Users/a0000399/Projects/Backup/backup-bankVision/models/Transaction.h:
+/Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/c++/v1/__iterator/aliasing_iterator.h:
 
-/Users/a0000399/Projects/Backup/backup-bankVision/models/Pret.cpp:
+/Users/a0000399/Projects/bankVision/data/DataManager.cpp:
 
-/Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/c++/v1/__utility/swap.h:
+/opt/homebrew/lib/cmake/Qt6Gui/Qt6QMinimalIntegrationPluginConfig.cmake:
 
-/Users/a0000399/Projects/Backup/backup-bankVision/models/CompteBancaire.h:
+/opt/homebrew/Cellar/qtbase/6.11.1/lib/QtCore.framework/Versions/A/Headers/q17memory.h:
 
-/Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/c++/v1/__iterator/segmented_iterator.h:
+/Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/sys/cdefs.h:
 
-/Users/a0000399/Projects/Backup/backup-bankVision/models/CompteBancaire.cpp:
+/Users/a0000399/Projects/bankVision/controllers/StatController.h:
 
-/Users/a0000399/Projects/Backup/backup-bankVision/models/Client.cpp:
+/Users/a0000399/Projects/bankVision/controllers/CompteController.h:
 
-/Users/a0000399/Projects/Backup/backup-bankVision/models/Banque.cpp:
+/Users/a0000399/Projects/bankVision/models/Pret.h:
 
-/opt/homebrew/lib/cmake/Qt6Gui/Qt6GuiConfigVersionImpl.cmake:
-
-/Users/a0000399/Projects/Backup/backup-bankVision/data/DataManager.h:
-
-/opt/homebrew/Cellar/qtbase/6.11.1/lib/QtCore.framework/Versions/A/Headers/qtenvironmentvariables.h:
-
-/Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/c++/v1/__algorithm/comp_ref_type.h:
-
-/Users/a0000399/Projects/Backup/backup-bankVision/data/DataManager.cpp:
-
-/Users/a0000399/Projects/Backup/backup-bankVision/controllers/StatController.h:
-
-/Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/sys/_types/_uintptr_t.h:
-
-/Users/a0000399/Projects/Backup/backup-bankVision/controllers/StatController.cpp:
-
-/Users/a0000399/Projects/Backup/backup-bankVision/controllers/CompteController.cpp:
+/Users/a0000399/Projects/bankVision/controllers/AuthController.h:
 
 /Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/sys/_types/_fd_def.h:
 
 BankVision_autogen/moc_predefs.h:
-
-/opt/homebrew/lib/cmake/Qt6OpenGLWidgets/Qt6OpenGLWidgetsTargets-release.cmake:
-
-/Users/a0000399/Projects/Backup/backup-bankVision/CMakeLists.txt:
 
 /opt/homebrew/lib/cmake/Qt6Gui/Qt6QTuioTouchPluginTargets-release.cmake:
 
@@ -1991,11 +1981,9 @@ BankVision_autogen/moc_predefs.h:
 
 /Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/time.h:
 
-/opt/homebrew/lib/cmake/Qt6Gui/Qt6QMinimalIntegrationPluginConfig.cmake:
+/Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/sys/_types/_uintptr_t.h:
 
-/opt/homebrew/Cellar/qtbase/6.11.1/lib/QtCore.framework/Versions/A/Headers/q17memory.h:
-
-/Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/sys/cdefs.h:
+/Users/a0000399/Projects/bankVision/models/Banque.h:
 
 /opt/homebrew/Cellar/qtbase/6.11.1/lib/QtCore.framework/Versions/A/Headers/qalloc.h:
 
@@ -2022,8 +2010,6 @@ BankVision_autogen/moc_predefs.h:
 /Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/sys/_types/_timespec.h:
 
 /Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/sys/_types/_ssize_t.h:
-
-/Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/sys/_types/_rsize_t.h:
 
 /Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/sys/_types/_off_t.h:
 
@@ -2069,6 +2055,10 @@ CMakeFiles/4.3.4/CMakeCXXCompiler.cmake:
 
 /Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/sys/_symbol_aliasing.h:
 
+/Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/sys/_types/_useconds_t.h:
+
+/Users/a0000399/Projects/bankVision/data/DataManager.h:
+
 /Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/sys/_pthread/_pthread_t.h:
 
 /opt/homebrew/lib/cmake/Qt6CoreTools/Qt6CoreToolsTargets.cmake:
@@ -2088,8 +2078,6 @@ CMakeFiles/4.3.4/CMakeCXXCompiler.cmake:
 /Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/sys/_endian.h:
 
 /Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/sys/__endian.h:
-
-/Users/a0000399/Projects/Backup/backup-bankVision/views/FenetreStatistiques.cpp:
 
 /Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/c++/v1/__algorithm/move.h:
 
@@ -2152,8 +2140,6 @@ CMakeFiles/4.3.4/CMakeCXXCompiler.cmake:
 /Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/c++/v1/tuple:
 
 /opt/homebrew/lib/cmake/Qt6OpenGLWidgets/Qt6OpenGLWidgetsAdditionalTargetInfo.cmake:
-
-/Users/a0000399/Projects/Backup/backup-bankVision/controllers/AuthController.cpp:
 
 /Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/c++/v1/string.h:
 
@@ -2235,6 +2221,12 @@ CMakeFiles/4.3.4/CMakeCXXCompiler.cmake:
 
 /Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/c++/v1/chrono:
 
+/opt/homebrew/lib/cmake/Qt6Gui/Qt6QTiffPluginTargets.cmake:
+
+/Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/c++/v1/__iterator/back_insert_iterator.h:
+
+/Users/a0000399/Projects/bankVision/views/FenetreStatistiques.h:
+
 /Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/c++/v1/__vector/vector.h:
 
 /Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/c++/v1/__vector/pmr.h:
@@ -2244,6 +2236,8 @@ CMakeFiles/4.3.4/CMakeCXXCompiler.cmake:
 /opt/homebrew/lib/cmake/Qt6Gui/Qt6QOffscreenIntegrationPluginTargets-release.cmake:
 
 /Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/c++/v1/__utility/unreachable.h:
+
+/Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/c++/v1/__utility/swap.h:
 
 /Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/c++/v1/memory:
 
@@ -2265,6 +2259,12 @@ CMakeFiles/4.3.4/CMakeCXXCompiler.cmake:
 
 /Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/c++/v1/__utility/is_pointer_in_range.h:
 
+/Users/a0000399/Projects/bankVision/views/FenetreStatistiques.cpp:
+
+/Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/c++/v1/__ranges/view_interface.h:
+
+/Users/a0000399/Projects/bankVision/models/Client.h:
+
 /Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/sys/_types/_u_int32_t.h:
 
 /opt/homebrew/lib/cmake/Qt6Sql/Qt6SqlPlugins.cmake:
@@ -2274,6 +2274,12 @@ CMakeFiles/4.3.4/CMakeCXXCompiler.cmake:
 /Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/c++/v1/__utility/forward_like.h:
 
 /Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/c++/v1/__utility/empty.h:
+
+/opt/homebrew/lib/cmake/Qt6CoreTools/Qt6CoreToolsAdditionalTargetInfo.cmake:
+
+/opt/homebrew/lib/cmake/Qt6Core/Qt6QDarwinCalendarPermissionPluginTargets.cmake:
+
+/Users/a0000399/Projects/bankVision/views/FenetreOperations.cpp:
 
 /Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/c++/v1/__math/inverse_trigonometric_functions.h:
 
@@ -2401,6 +2407,10 @@ CMakeFiles/4.3.4/CMakeCXXCompiler.cmake:
 
 /Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/c++/v1/__type_traits/is_pointer.h:
 
+/opt/homebrew/lib/cmake/Qt6/QtPublicPluginHelpers_v2.cmake:
+
+/Users/a0000399/Projects/bankVision/controllers/AuthController.cpp:
+
 /Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/c++/v1/string_view:
 
 /Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/c++/v1/__type_traits/is_pod.h:
@@ -2420,6 +2430,8 @@ CMakeFiles/4.3.4/CMakeCXXCompiler.cmake:
 /Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/c++/v1/cwctype:
 
 /opt/homebrew/lib/cmake/Qt6Charts/Qt6ChartsConfigVersionImpl.cmake:
+
+/Users/a0000399/Projects/bankVision/views/FenetreConnexion.cpp:
 
 /Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/c++/v1/__type_traits/is_literal_type.h:
 
@@ -2459,13 +2471,7 @@ CMakeFiles/4.3.4/CMakeCXXCompiler.cmake:
 
 /Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/c++/v1/__type_traits/is_callable.h:
 
-/Users/a0000399/Projects/Backup/backup-bankVision/controllers/AuthController.h:
-
 /opt/homebrew/Cellar/qtbase/6.11.1/lib/QtCore.framework/Versions/A/Headers/qdebug.h:
-
-/opt/homebrew/Cellar/qtbase/6.11.1/lib/QtCore.framework/Versions/A/Headers/qvariant.h:
-
-/Users/a0000399/Projects/Backup/backup-bankVision/views/FenetreTableauBord.cpp:
 
 /Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/c++/v1/__algorithm/unwrap_range.h:
 
@@ -2542,6 +2548,8 @@ CMakeFiles/4.3.4/CMakeCXXCompiler.cmake:
 /Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/locale.h:
 
 /Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/c++/v1/__tuple/tuple_types.h:
+
+/Users/a0000399/Projects/bankVision/controllers/CompteController.cpp:
 
 /Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/c++/v1/__algorithm/replace_copy.h:
 
@@ -2629,8 +2637,6 @@ CMakeFiles/4.3.4/CMakeCXXCompiler.cmake:
 
 /Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/c++/v1/__chrono/convert_to_timespec.h:
 
-/Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/c++/v1/__ranges/view_interface.h:
-
 /Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/c++/v1/__type_traits/is_polymorphic.h:
 
 /Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/c++/v1/__numeric/transform_reduce.h:
@@ -2683,6 +2689,8 @@ CMakeFiles/4.3.4/CMakeCXXCompiler.cmake:
 
 /Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/c++/v1/__ranges/empty.h:
 
+/Users/a0000399/Projects/bankVision/models/CompteBancaire.h:
+
 /Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/c++/v1/__ranges/dangling.h:
 
 /Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/c++/v1/__random/log2.h:
@@ -2711,6 +2719,10 @@ CMakeFiles/4.3.4/CMakeCXXCompiler.cmake:
 
 /Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/sys/_types/_time_t.h:
 
+/Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/c++/v1/algorithm:
+
+/Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/c++/v1/__type_traits/is_implicitly_default_constructible.h:
+
 /Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/c++/v1/__type_traits/aligned_storage.h:
 
 /opt/homebrew/lib/cmake/Qt6Gui/Qt6QWbmpPluginTargets.cmake:
@@ -2724,6 +2736,8 @@ CMakeFiles/4.3.4/CMakeCXXCompiler.cmake:
 /Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/c++/v1/__fwd/variant.h:
 
 /Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/c++/v1/__node_handle:
+
+/Users/a0000399/Projects/bankVision/views/FenetreTableauBord.h:
 
 /opt/homebrew/Cellar/qtbase/6.11.1/lib/QtCore.framework/Versions/A/Headers/q23type_traits.h:
 
@@ -2797,6 +2811,10 @@ CMakeFiles/4.3.4/CMakeCXXCompiler.cmake:
 
 /Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/c++/v1/__memory/auto_ptr.h:
 
+/opt/homebrew/Cellar/qtbase/6.11.1/lib/QtCore.framework/Versions/A/Headers/qtenvironmentvariables.h:
+
+/Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/c++/v1/__algorithm/comp_ref_type.h:
+
 /Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/c++/v1/__memory/array_cookie.h:
 
 /Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/c++/v1/__tuple/ignore.h:
@@ -2807,6 +2825,8 @@ CMakeFiles/4.3.4/CMakeCXXCompiler.cmake:
 
 /Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/c++/v1/__memory/allocator_arg_t.h:
 
+/Users/a0000399/Projects/bankVision/models/Client.cpp:
+
 /Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/c++/v1/__algorithm/partition_point.h:
 
 /Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/c++/v1/__math/rounding_functions.h:
@@ -2816,10 +2836,6 @@ CMakeFiles/4.3.4/CMakeCXXCompiler.cmake:
 /Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/c++/v1/__functional/default_searcher.h:
 
 /Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/c++/v1/__memory/allocation_guard.h:
-
-/opt/homebrew/lib/cmake/Qt6/QtPublicPluginHelpers_v2.cmake:
-
-/Users/a0000399/Projects/Backup/backup-bankVision/models/Client.h:
 
 /Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/sys/_types/_sigset_t.h:
 
@@ -2838,8 +2854,6 @@ CMakeFiles/4.3.4/CMakeSystem.cmake:
 /Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/c++/v1/__mutex/lock_guard.h:
 
 /Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/c++/v1/__math/traits.h:
-
-/Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/c++/v1/__iterator/advance.h:
 
 /Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/c++/v1/__math/special_functions.h:
 
@@ -2928,6 +2942,8 @@ CMakeFiles/4.3.4/CMakeSystem.cmake:
 /Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/c++/v1/__iterator/move_iterator.h:
 
 /Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/c++/v1/__iterator/unreachable_sentinel.h:
+
+/Users/a0000399/Projects/bankVision/CMakeLists.txt:
 
 /Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/c++/v1/__memory/allocator_destructor.h:
 
@@ -3026,8 +3042,6 @@ CMakeFiles/4.3.4/CMakeSystem.cmake:
 /Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/c++/v1/__exception/terminate.h:
 
 /Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/c++/v1/__iterator/bounded_iter.h:
-
-/Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/c++/v1/__iterator/aliasing_iterator.h:
 
 /Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/pthread/pthread.h:
 
@@ -3164,10 +3178,6 @@ CMakeFiles/4.3.4/CMakeSystem.cmake:
 /Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/c++/v1/__algorithm/partition_copy.h:
 
 /Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/c++/v1/__cstddef/max_align_t.h:
-
-/opt/homebrew/lib/cmake/Qt6Gui/Qt6QTiffPluginTargets.cmake:
-
-/Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/c++/v1/__iterator/back_insert_iterator.h:
 
 /Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/c++/v1/__memory/inout_ptr.h:
 
@@ -3339,10 +3349,6 @@ CMakeFiles/4.3.4/CMakeSystem.cmake:
 
 /Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/c++/v1/__algorithm/rotate.h:
 
-/opt/homebrew/Cellar/qtbase/6.11.1/lib/QtCore.framework/Versions/A/Headers/qtpreprocessorsupport.h:
-
-/Users/a0000399/Projects/Backup/backup-bankVision/views/FenetreConnexion.h:
-
 /Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/sys/_types/_mode_t.h:
 
 /Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/c++/v1/__type_traits/is_bounded_array.h:
@@ -3441,8 +3447,6 @@ CMakeFiles/4.3.4/CMakeSystem.cmake:
 
 /Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/c++/v1/__chrono/file_clock.h:
 
-/Users/a0000399/Projects/Backup/backup-bankVision/main.cpp:
-
 /Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/c++/v1/__memory/temp_value.h:
 
 /Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/c++/v1/__locale_dir/support/bsd_like.h:
@@ -3489,6 +3493,8 @@ CMakeFiles/4.3.4/CMakeSystem.cmake:
 
 /Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/c++/v1/__algorithm/find_end.h:
 
+/Users/a0000399/Projects/bankVision/controllers/StatController.cpp:
+
 /Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/c++/v1/__compare/compare_three_way_result.h:
 
 /Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/c++/v1/__concepts/arithmetic.h:
@@ -3524,8 +3530,6 @@ CMakeFiles/4.3.4/CMakeSystem.cmake:
 /Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/c++/v1/__concepts/regular.h:
 
 /Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/c++/v1/__configuration/platform.h:
-
-/Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/c++/v1/ctype.h:
 
 /Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/c++/v1/__chrono/high_resolution_clock.h:
 
@@ -3565,8 +3569,6 @@ CMakeFiles/4.3.4/CMakeSystem.cmake:
 
 /Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/c++/v1/__iterator/iter_move.h:
 
-/Users/a0000399/Projects/Backup/backup-bankVision/models/Transaction.cpp:
-
 /Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/c++/v1/__algorithm/ranges_copy.h:
 
 /Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/c++/v1/__functional/is_transparent.h:
@@ -3578,10 +3580,6 @@ CMakeFiles/4.3.4/CMakeSystem.cmake:
 /opt/homebrew/lib/cmake/Qt6/QtPublicAppleHelpers.cmake:
 
 /Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/c++/v1/__ranges/data.h:
-
-/opt/homebrew/share/cmake/Modules/FindOpenGL.cmake:
-
-/Users/a0000399/Projects/Backup/backup-bankVision/models/Banque.h:
 
 /Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/c++/v1/__configuration/language.h:
 
@@ -3633,8 +3631,6 @@ CMakeFiles/4.3.4/CMakeSystem.cmake:
 
 /Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/c++/v1/__algorithm/nth_element.h:
 
-/Users/a0000399/Projects/Backup/backup-bankVision/controllers/CompteController.h:
-
 /Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/c++/v1/__bit/countl.h:
 
 /Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/_static_assert.h:
@@ -3650,6 +3646,8 @@ CMakeFiles/4.3.4/CMakeSystem.cmake:
 /Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/c++/v1/__algorithm/pop_heap.h:
 
 /Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/c++/v1/__algorithm/radix_sort.h:
+
+/Users/a0000399/Projects/bankVision/main.cpp:
 
 /Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/c++/v1/__algorithm/make_projected.h:
 
@@ -3707,11 +3705,11 @@ CMakeFiles/4.3.4/CMakeSystem.cmake:
 
 /Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/libkern/arm/_OSByteOrder.h:
 
+/Users/a0000399/Projects/bankVision/views/FenetreOperations.h:
+
 /opt/homebrew/lib/cmake/Qt6Core/Qt6QDarwinLocationPermissionPluginConfig.cmake:
 
 /Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/c++/v1/__atomic/contention_t.h:
-
-/Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/sys/_types/_useconds_t.h:
 
 /Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/c++/v1/__type_traits/is_constant_evaluated.h:
 
@@ -3748,6 +3746,8 @@ CMakeFiles/4.3.4/CMakeSystem.cmake:
 /Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/c++/v1/cstdarg:
 
 /Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/c++/v1/__atomic/atomic_sync.h:
+
+/Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/c++/v1/__iterator/segmented_iterator.h:
 
 /opt/homebrew/lib/cmake/Qt6Core/Qt6CoreConfigExtras.cmake:
 

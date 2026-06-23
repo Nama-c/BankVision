@@ -23,7 +23,6 @@ events:
       - "/opt/homebrew/opt/openjdk/bin/"
       - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/"
       - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli/"
-      - "/Users/a0000399/flutter/bin/"
       - "/opt/homebrew/bin/"
       - "/opt/homebrew/sbin/"
       - "/Library/Frameworks/Python.framework/Versions/3.14/bin/"
@@ -39,14 +38,12 @@ events:
       - "/pkg/env/global/bin/"
       - "/Library/Apple/usr/bin/"
       - "/Applications/VMware Fusion.app/Contents/Public/"
+      - "/Users/a0000399/flutter/bin/"
       - "/Users/a0000399/.local/bin/"
-      - "/Users/a0000399/.vscode/extensions/vscjava.vscode-java-debug-0.59.0/bundled/scripts/noConfigScripts/"
-      - "/Users/a0000399/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/"
     searched_directories:
       - "/opt/homebrew/opt/openjdk/bin/uname"
       - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/uname"
       - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli/uname"
-      - "/Users/a0000399/flutter/bin/uname"
       - "/opt/homebrew/bin/uname"
       - "/opt/homebrew/sbin/uname"
       - "/Library/Frameworks/Python.framework/Versions/3.14/bin/uname"
@@ -58,7 +55,6 @@ events:
         - "/opt/homebrew/opt/openjdk/bin"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
-        - "/Users/a0000399/flutter/bin/"
         - "/opt/homebrew/bin"
         - "/opt/homebrew/sbin"
         - "/Library/Frameworks/Python.framework/Versions/3.14/bin"
@@ -75,13 +71,10 @@ events:
         - "/Library/Apple/usr/bin"
         - "/Applications/VMware Fusion.app/Contents/Public"
         - "/Users/a0000399/flutter/bin"
-        - "/Users/a0000399/flutter/bin/"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/opt/homebrew/opt/openjdk/bin"
         - "/Users/a0000399/.local/bin"
-        - "/Users/a0000399/.vscode/extensions/vscjava.vscode-java-debug-0.59.0/bundled/scripts/noConfigScripts"
-        - "/Users/a0000399/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts"
         - "/Users/a0000399/.local/bin"
   -
     kind: "message-v1"
@@ -114,7 +107,6 @@ events:
       - "/opt/homebrew/opt/openjdk/bin/"
       - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/"
       - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli/"
-      - "/Users/a0000399/flutter/bin/"
       - "/opt/homebrew/bin/"
       - "/opt/homebrew/sbin/"
       - "/Library/Frameworks/Python.framework/Versions/3.14/bin/"
@@ -130,48 +122,18 @@ events:
       - "/pkg/env/global/bin/"
       - "/Library/Apple/usr/bin/"
       - "/Applications/VMware Fusion.app/Contents/Public/"
+      - "/Users/a0000399/flutter/bin/"
       - "/Users/a0000399/.local/bin/"
-      - "/Users/a0000399/.vscode/extensions/vscjava.vscode-java-debug-0.59.0/bundled/scripts/noConfigScripts/"
-      - "/Users/a0000399/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/"
     searched_directories:
       - "/opt/homebrew/opt/openjdk/bin/gmake"
       - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/gmake"
       - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli/gmake"
-      - "/Users/a0000399/flutter/bin/gmake"
-      - "/opt/homebrew/bin/gmake"
-      - "/opt/homebrew/sbin/gmake"
-      - "/Library/Frameworks/Python.framework/Versions/3.14/bin/gmake"
-      - "/usr/local/bin/gmake"
-      - "/System/Cryptexes/App/usr/bin/gmake"
-      - "/usr/bin/gmake"
-      - "/bin/gmake"
-      - "/usr/sbin/gmake"
-      - "/sbin/gmake"
-      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/gmake"
-      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/gmake"
-      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/gmake"
-      - "/pkg/env/global/bin/gmake"
-      - "/Library/Apple/usr/bin/gmake"
-      - "/Applications/VMware Fusion.app/Contents/Public/gmake"
-      - "/Users/a0000399/.local/bin/gmake"
-      - "/Users/a0000399/.vscode/extensions/vscjava.vscode-java-debug-0.59.0/bundled/scripts/noConfigScripts/gmake"
-      - "/Users/a0000399/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/gmake"
-      - "/opt/homebrew/opt/openjdk/bin/make"
-      - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/make"
-      - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli/make"
-      - "/Users/a0000399/flutter/bin/make"
-      - "/opt/homebrew/bin/make"
-      - "/opt/homebrew/sbin/make"
-      - "/Library/Frameworks/Python.framework/Versions/3.14/bin/make"
-      - "/usr/local/bin/make"
-      - "/System/Cryptexes/App/usr/bin/make"
-    found: "/usr/bin/make"
+    found: "/opt/homebrew/bin/gmake"
     search_context:
       ENV{PATH}:
         - "/opt/homebrew/opt/openjdk/bin"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
-        - "/Users/a0000399/flutter/bin/"
         - "/opt/homebrew/bin"
         - "/opt/homebrew/sbin"
         - "/Library/Frameworks/Python.framework/Versions/3.14/bin"
@@ -188,13 +150,10 @@ events:
         - "/Library/Apple/usr/bin"
         - "/Applications/VMware Fusion.app/Contents/Public"
         - "/Users/a0000399/flutter/bin"
-        - "/Users/a0000399/flutter/bin/"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/opt/homebrew/opt/openjdk/bin"
         - "/Users/a0000399/.local/bin"
-        - "/Users/a0000399/.vscode/extensions/vscjava.vscode-java-debug-0.59.0/bundled/scripts/noConfigScripts"
-        - "/Users/a0000399/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts"
         - "/Users/a0000399/.local/bin"
   -
     kind: "find-v1"
@@ -225,7 +184,6 @@ events:
       - "/opt/homebrew/opt/openjdk/bin/"
       - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/"
       - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli/"
-      - "/Users/a0000399/flutter/bin/"
       - "/opt/homebrew/bin/"
       - "/opt/homebrew/sbin/"
       - "/Library/Frameworks/Python.framework/Versions/3.14/bin/"
@@ -241,14 +199,12 @@ events:
       - "/pkg/env/global/bin/"
       - "/Library/Apple/usr/bin/"
       - "/Applications/VMware Fusion.app/Contents/Public/"
+      - "/Users/a0000399/flutter/bin/"
       - "/Users/a0000399/.local/bin/"
-      - "/Users/a0000399/.vscode/extensions/vscjava.vscode-java-debug-0.59.0/bundled/scripts/noConfigScripts/"
-      - "/Users/a0000399/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/"
     searched_directories:
       - "/opt/homebrew/opt/openjdk/bin/cc"
       - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/cc"
       - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli/cc"
-      - "/Users/a0000399/flutter/bin/cc"
       - "/opt/homebrew/bin/cc"
       - "/opt/homebrew/sbin/cc"
       - "/Library/Frameworks/Python.framework/Versions/3.14/bin/cc"
@@ -260,7 +216,6 @@ events:
         - "/opt/homebrew/opt/openjdk/bin"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
-        - "/Users/a0000399/flutter/bin/"
         - "/opt/homebrew/bin"
         - "/opt/homebrew/sbin"
         - "/Library/Frameworks/Python.framework/Versions/3.14/bin"
@@ -277,13 +232,10 @@ events:
         - "/Library/Apple/usr/bin"
         - "/Applications/VMware Fusion.app/Contents/Public"
         - "/Users/a0000399/flutter/bin"
-        - "/Users/a0000399/flutter/bin/"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/opt/homebrew/opt/openjdk/bin"
         - "/Users/a0000399/.local/bin"
-        - "/Users/a0000399/.vscode/extensions/vscjava.vscode-java-debug-0.59.0/bundled/scripts/noConfigScripts"
-        - "/Users/a0000399/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts"
         - "/Users/a0000399/.local/bin"
   -
     kind: "find-v1"
@@ -315,7 +267,6 @@ events:
         - "/opt/homebrew/opt/openjdk/bin"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
-        - "/Users/a0000399/flutter/bin/"
         - "/opt/homebrew/bin"
         - "/opt/homebrew/sbin"
         - "/Library/Frameworks/Python.framework/Versions/3.14/bin"
@@ -332,13 +283,10 @@ events:
         - "/Library/Apple/usr/bin"
         - "/Applications/VMware Fusion.app/Contents/Public"
         - "/Users/a0000399/flutter/bin"
-        - "/Users/a0000399/flutter/bin/"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/opt/homebrew/opt/openjdk/bin"
         - "/Users/a0000399/.local/bin"
-        - "/Users/a0000399/.vscode/extensions/vscjava.vscode-java-debug-0.59.0/bundled/scripts/noConfigScripts"
-        - "/Users/a0000399/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts"
         - "/Users/a0000399/.local/bin"
   -
     kind: "message-v1"
@@ -360,7 +308,7 @@ events:
       Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "a.out"
       
       The C compiler identification is AppleClang, found in:
-        /Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/4.3.4/CompilerIdC/a.out
+        /Users/a0000399/Projects/bankVision/build/CMakeFiles/4.3.4/CompilerIdC/a.out
       
   -
     kind: "message-v1"
@@ -427,7 +375,6 @@ events:
       - "/opt/homebrew/opt/openjdk/bin/"
       - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/"
       - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli/"
-      - "/Users/a0000399/flutter/bin/"
       - "/opt/homebrew/bin/"
       - "/opt/homebrew/sbin/"
       - "/Library/Frameworks/Python.framework/Versions/3.14/bin/"
@@ -442,16 +389,14 @@ events:
       - "/pkg/env/global/bin/"
       - "/Library/Apple/usr/bin/"
       - "/Applications/VMware Fusion.app/Contents/Public/"
+      - "/Users/a0000399/flutter/bin/"
       - "/Users/a0000399/.local/bin/"
-      - "/Users/a0000399/.vscode/extensions/vscjava.vscode-java-debug-0.59.0/bundled/scripts/noConfigScripts/"
-      - "/Users/a0000399/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/"
     found: "/usr/bin/ar"
     search_context:
       ENV{PATH}:
         - "/opt/homebrew/opt/openjdk/bin"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
-        - "/Users/a0000399/flutter/bin/"
         - "/opt/homebrew/bin"
         - "/opt/homebrew/sbin"
         - "/Library/Frameworks/Python.framework/Versions/3.14/bin"
@@ -468,13 +413,10 @@ events:
         - "/Library/Apple/usr/bin"
         - "/Applications/VMware Fusion.app/Contents/Public"
         - "/Users/a0000399/flutter/bin"
-        - "/Users/a0000399/flutter/bin/"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/opt/homebrew/opt/openjdk/bin"
         - "/Users/a0000399/.local/bin"
-        - "/Users/a0000399/.vscode/extensions/vscjava.vscode-java-debug-0.59.0/bundled/scripts/noConfigScripts"
-        - "/Users/a0000399/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts"
         - "/Users/a0000399/.local/bin"
   -
     kind: "find-v1"
@@ -500,7 +442,6 @@ events:
       - "/opt/homebrew/opt/openjdk/bin/"
       - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/"
       - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli/"
-      - "/Users/a0000399/flutter/bin/"
       - "/opt/homebrew/bin/"
       - "/opt/homebrew/sbin/"
       - "/Library/Frameworks/Python.framework/Versions/3.14/bin/"
@@ -515,16 +456,14 @@ events:
       - "/pkg/env/global/bin/"
       - "/Library/Apple/usr/bin/"
       - "/Applications/VMware Fusion.app/Contents/Public/"
+      - "/Users/a0000399/flutter/bin/"
       - "/Users/a0000399/.local/bin/"
-      - "/Users/a0000399/.vscode/extensions/vscjava.vscode-java-debug-0.59.0/bundled/scripts/noConfigScripts/"
-      - "/Users/a0000399/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/"
     found: "/usr/bin/ranlib"
     search_context:
       ENV{PATH}:
         - "/opt/homebrew/opt/openjdk/bin"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
-        - "/Users/a0000399/flutter/bin/"
         - "/opt/homebrew/bin"
         - "/opt/homebrew/sbin"
         - "/Library/Frameworks/Python.framework/Versions/3.14/bin"
@@ -541,13 +480,10 @@ events:
         - "/Library/Apple/usr/bin"
         - "/Applications/VMware Fusion.app/Contents/Public"
         - "/Users/a0000399/flutter/bin"
-        - "/Users/a0000399/flutter/bin/"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/opt/homebrew/opt/openjdk/bin"
         - "/Users/a0000399/.local/bin"
-        - "/Users/a0000399/.vscode/extensions/vscjava.vscode-java-debug-0.59.0/bundled/scripts/noConfigScripts"
-        - "/Users/a0000399/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts"
         - "/Users/a0000399/.local/bin"
   -
     kind: "find-v1"
@@ -573,7 +509,6 @@ events:
       - "/opt/homebrew/opt/openjdk/bin/"
       - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/"
       - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli/"
-      - "/Users/a0000399/flutter/bin/"
       - "/opt/homebrew/bin/"
       - "/opt/homebrew/sbin/"
       - "/Library/Frameworks/Python.framework/Versions/3.14/bin/"
@@ -588,16 +523,14 @@ events:
       - "/pkg/env/global/bin/"
       - "/Library/Apple/usr/bin/"
       - "/Applications/VMware Fusion.app/Contents/Public/"
+      - "/Users/a0000399/flutter/bin/"
       - "/Users/a0000399/.local/bin/"
-      - "/Users/a0000399/.vscode/extensions/vscjava.vscode-java-debug-0.59.0/bundled/scripts/noConfigScripts/"
-      - "/Users/a0000399/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/"
     found: "/usr/bin/strip"
     search_context:
       ENV{PATH}:
         - "/opt/homebrew/opt/openjdk/bin"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
-        - "/Users/a0000399/flutter/bin/"
         - "/opt/homebrew/bin"
         - "/opt/homebrew/sbin"
         - "/Library/Frameworks/Python.framework/Versions/3.14/bin"
@@ -614,13 +547,10 @@ events:
         - "/Library/Apple/usr/bin"
         - "/Applications/VMware Fusion.app/Contents/Public"
         - "/Users/a0000399/flutter/bin"
-        - "/Users/a0000399/flutter/bin/"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/opt/homebrew/opt/openjdk/bin"
         - "/Users/a0000399/.local/bin"
-        - "/Users/a0000399/.vscode/extensions/vscjava.vscode-java-debug-0.59.0/bundled/scripts/noConfigScripts"
-        - "/Users/a0000399/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts"
         - "/Users/a0000399/.local/bin"
   -
     kind: "find-v1"
@@ -646,7 +576,6 @@ events:
       - "/opt/homebrew/opt/openjdk/bin/"
       - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/"
       - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli/"
-      - "/Users/a0000399/flutter/bin/"
       - "/opt/homebrew/bin/"
       - "/opt/homebrew/sbin/"
       - "/Library/Frameworks/Python.framework/Versions/3.14/bin/"
@@ -661,16 +590,14 @@ events:
       - "/pkg/env/global/bin/"
       - "/Library/Apple/usr/bin/"
       - "/Applications/VMware Fusion.app/Contents/Public/"
+      - "/Users/a0000399/flutter/bin/"
       - "/Users/a0000399/.local/bin/"
-      - "/Users/a0000399/.vscode/extensions/vscjava.vscode-java-debug-0.59.0/bundled/scripts/noConfigScripts/"
-      - "/Users/a0000399/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/"
     found: "/usr/bin/ld"
     search_context:
       ENV{PATH}:
         - "/opt/homebrew/opt/openjdk/bin"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
-        - "/Users/a0000399/flutter/bin/"
         - "/opt/homebrew/bin"
         - "/opt/homebrew/sbin"
         - "/Library/Frameworks/Python.framework/Versions/3.14/bin"
@@ -687,13 +614,10 @@ events:
         - "/Library/Apple/usr/bin"
         - "/Applications/VMware Fusion.app/Contents/Public"
         - "/Users/a0000399/flutter/bin"
-        - "/Users/a0000399/flutter/bin/"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/opt/homebrew/opt/openjdk/bin"
         - "/Users/a0000399/.local/bin"
-        - "/Users/a0000399/.vscode/extensions/vscjava.vscode-java-debug-0.59.0/bundled/scripts/noConfigScripts"
-        - "/Users/a0000399/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts"
         - "/Users/a0000399/.local/bin"
   -
     kind: "find-v1"
@@ -719,7 +643,6 @@ events:
       - "/opt/homebrew/opt/openjdk/bin/"
       - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/"
       - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli/"
-      - "/Users/a0000399/flutter/bin/"
       - "/opt/homebrew/bin/"
       - "/opt/homebrew/sbin/"
       - "/Library/Frameworks/Python.framework/Versions/3.14/bin/"
@@ -734,16 +657,14 @@ events:
       - "/pkg/env/global/bin/"
       - "/Library/Apple/usr/bin/"
       - "/Applications/VMware Fusion.app/Contents/Public/"
+      - "/Users/a0000399/flutter/bin/"
       - "/Users/a0000399/.local/bin/"
-      - "/Users/a0000399/.vscode/extensions/vscjava.vscode-java-debug-0.59.0/bundled/scripts/noConfigScripts/"
-      - "/Users/a0000399/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/"
     found: "/usr/bin/nm"
     search_context:
       ENV{PATH}:
         - "/opt/homebrew/opt/openjdk/bin"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
-        - "/Users/a0000399/flutter/bin/"
         - "/opt/homebrew/bin"
         - "/opt/homebrew/sbin"
         - "/Library/Frameworks/Python.framework/Versions/3.14/bin"
@@ -760,13 +681,10 @@ events:
         - "/Library/Apple/usr/bin"
         - "/Applications/VMware Fusion.app/Contents/Public"
         - "/Users/a0000399/flutter/bin"
-        - "/Users/a0000399/flutter/bin/"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/opt/homebrew/opt/openjdk/bin"
         - "/Users/a0000399/.local/bin"
-        - "/Users/a0000399/.vscode/extensions/vscjava.vscode-java-debug-0.59.0/bundled/scripts/noConfigScripts"
-        - "/Users/a0000399/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts"
         - "/Users/a0000399/.local/bin"
   -
     kind: "find-v1"
@@ -792,7 +710,6 @@ events:
       - "/opt/homebrew/opt/openjdk/bin/"
       - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/"
       - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli/"
-      - "/Users/a0000399/flutter/bin/"
       - "/opt/homebrew/bin/"
       - "/opt/homebrew/sbin/"
       - "/Library/Frameworks/Python.framework/Versions/3.14/bin/"
@@ -807,16 +724,14 @@ events:
       - "/pkg/env/global/bin/"
       - "/Library/Apple/usr/bin/"
       - "/Applications/VMware Fusion.app/Contents/Public/"
+      - "/Users/a0000399/flutter/bin/"
       - "/Users/a0000399/.local/bin/"
-      - "/Users/a0000399/.vscode/extensions/vscjava.vscode-java-debug-0.59.0/bundled/scripts/noConfigScripts/"
-      - "/Users/a0000399/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/"
     found: "/usr/bin/objdump"
     search_context:
       ENV{PATH}:
         - "/opt/homebrew/opt/openjdk/bin"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
-        - "/Users/a0000399/flutter/bin/"
         - "/opt/homebrew/bin"
         - "/opt/homebrew/sbin"
         - "/Library/Frameworks/Python.framework/Versions/3.14/bin"
@@ -833,13 +748,10 @@ events:
         - "/Library/Apple/usr/bin"
         - "/Applications/VMware Fusion.app/Contents/Public"
         - "/Users/a0000399/flutter/bin"
-        - "/Users/a0000399/flutter/bin/"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/opt/homebrew/opt/openjdk/bin"
         - "/Users/a0000399/.local/bin"
-        - "/Users/a0000399/.vscode/extensions/vscjava.vscode-java-debug-0.59.0/bundled/scripts/noConfigScripts"
-        - "/Users/a0000399/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts"
         - "/Users/a0000399/.local/bin"
   -
     kind: "find-v1"
@@ -865,7 +777,6 @@ events:
       - "/opt/homebrew/opt/openjdk/bin/"
       - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/"
       - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli/"
-      - "/Users/a0000399/flutter/bin/"
       - "/opt/homebrew/bin/"
       - "/opt/homebrew/sbin/"
       - "/Library/Frameworks/Python.framework/Versions/3.14/bin/"
@@ -880,15 +791,13 @@ events:
       - "/pkg/env/global/bin/"
       - "/Library/Apple/usr/bin/"
       - "/Applications/VMware Fusion.app/Contents/Public/"
+      - "/Users/a0000399/flutter/bin/"
       - "/Users/a0000399/.local/bin/"
-      - "/Users/a0000399/.vscode/extensions/vscjava.vscode-java-debug-0.59.0/bundled/scripts/noConfigScripts/"
-      - "/Users/a0000399/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/"
     searched_directories:
       - "/usr/bin/objcopy"
       - "/opt/homebrew/opt/openjdk/bin/objcopy"
       - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/objcopy"
       - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli/objcopy"
-      - "/Users/a0000399/flutter/bin/objcopy"
       - "/opt/homebrew/bin/objcopy"
       - "/opt/homebrew/sbin/objcopy"
       - "/Library/Frameworks/Python.framework/Versions/3.14/bin/objcopy"
@@ -903,16 +812,14 @@ events:
       - "/pkg/env/global/bin/objcopy"
       - "/Library/Apple/usr/bin/objcopy"
       - "/Applications/VMware Fusion.app/Contents/Public/objcopy"
+      - "/Users/a0000399/flutter/bin/objcopy"
       - "/Users/a0000399/.local/bin/objcopy"
-      - "/Users/a0000399/.vscode/extensions/vscjava.vscode-java-debug-0.59.0/bundled/scripts/noConfigScripts/objcopy"
-      - "/Users/a0000399/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/objcopy"
     found: false
     search_context:
       ENV{PATH}:
         - "/opt/homebrew/opt/openjdk/bin"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
-        - "/Users/a0000399/flutter/bin/"
         - "/opt/homebrew/bin"
         - "/opt/homebrew/sbin"
         - "/Library/Frameworks/Python.framework/Versions/3.14/bin"
@@ -929,13 +836,10 @@ events:
         - "/Library/Apple/usr/bin"
         - "/Applications/VMware Fusion.app/Contents/Public"
         - "/Users/a0000399/flutter/bin"
-        - "/Users/a0000399/flutter/bin/"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/opt/homebrew/opt/openjdk/bin"
         - "/Users/a0000399/.local/bin"
-        - "/Users/a0000399/.vscode/extensions/vscjava.vscode-java-debug-0.59.0/bundled/scripts/noConfigScripts"
-        - "/Users/a0000399/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts"
         - "/Users/a0000399/.local/bin"
   -
     kind: "find-v1"
@@ -961,7 +865,6 @@ events:
       - "/opt/homebrew/opt/openjdk/bin/"
       - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/"
       - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli/"
-      - "/Users/a0000399/flutter/bin/"
       - "/opt/homebrew/bin/"
       - "/opt/homebrew/sbin/"
       - "/Library/Frameworks/Python.framework/Versions/3.14/bin/"
@@ -976,15 +879,13 @@ events:
       - "/pkg/env/global/bin/"
       - "/Library/Apple/usr/bin/"
       - "/Applications/VMware Fusion.app/Contents/Public/"
+      - "/Users/a0000399/flutter/bin/"
       - "/Users/a0000399/.local/bin/"
-      - "/Users/a0000399/.vscode/extensions/vscjava.vscode-java-debug-0.59.0/bundled/scripts/noConfigScripts/"
-      - "/Users/a0000399/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/"
     searched_directories:
       - "/usr/bin/readelf"
       - "/opt/homebrew/opt/openjdk/bin/readelf"
       - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/readelf"
       - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli/readelf"
-      - "/Users/a0000399/flutter/bin/readelf"
       - "/opt/homebrew/bin/readelf"
       - "/opt/homebrew/sbin/readelf"
       - "/Library/Frameworks/Python.framework/Versions/3.14/bin/readelf"
@@ -999,16 +900,14 @@ events:
       - "/pkg/env/global/bin/readelf"
       - "/Library/Apple/usr/bin/readelf"
       - "/Applications/VMware Fusion.app/Contents/Public/readelf"
+      - "/Users/a0000399/flutter/bin/readelf"
       - "/Users/a0000399/.local/bin/readelf"
-      - "/Users/a0000399/.vscode/extensions/vscjava.vscode-java-debug-0.59.0/bundled/scripts/noConfigScripts/readelf"
-      - "/Users/a0000399/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/readelf"
     found: false
     search_context:
       ENV{PATH}:
         - "/opt/homebrew/opt/openjdk/bin"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
-        - "/Users/a0000399/flutter/bin/"
         - "/opt/homebrew/bin"
         - "/opt/homebrew/sbin"
         - "/Library/Frameworks/Python.framework/Versions/3.14/bin"
@@ -1025,13 +924,10 @@ events:
         - "/Library/Apple/usr/bin"
         - "/Applications/VMware Fusion.app/Contents/Public"
         - "/Users/a0000399/flutter/bin"
-        - "/Users/a0000399/flutter/bin/"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/opt/homebrew/opt/openjdk/bin"
         - "/Users/a0000399/.local/bin"
-        - "/Users/a0000399/.vscode/extensions/vscjava.vscode-java-debug-0.59.0/bundled/scripts/noConfigScripts"
-        - "/Users/a0000399/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts"
         - "/Users/a0000399/.local/bin"
   -
     kind: "find-v1"
@@ -1057,7 +953,6 @@ events:
       - "/opt/homebrew/opt/openjdk/bin/"
       - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/"
       - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli/"
-      - "/Users/a0000399/flutter/bin/"
       - "/opt/homebrew/bin/"
       - "/opt/homebrew/sbin/"
       - "/Library/Frameworks/Python.framework/Versions/3.14/bin/"
@@ -1072,15 +967,13 @@ events:
       - "/pkg/env/global/bin/"
       - "/Library/Apple/usr/bin/"
       - "/Applications/VMware Fusion.app/Contents/Public/"
+      - "/Users/a0000399/flutter/bin/"
       - "/Users/a0000399/.local/bin/"
-      - "/Users/a0000399/.vscode/extensions/vscjava.vscode-java-debug-0.59.0/bundled/scripts/noConfigScripts/"
-      - "/Users/a0000399/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/"
     searched_directories:
       - "/usr/bin/dlltool"
       - "/opt/homebrew/opt/openjdk/bin/dlltool"
       - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/dlltool"
       - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli/dlltool"
-      - "/Users/a0000399/flutter/bin/dlltool"
       - "/opt/homebrew/bin/dlltool"
       - "/opt/homebrew/sbin/dlltool"
       - "/Library/Frameworks/Python.framework/Versions/3.14/bin/dlltool"
@@ -1095,16 +988,14 @@ events:
       - "/pkg/env/global/bin/dlltool"
       - "/Library/Apple/usr/bin/dlltool"
       - "/Applications/VMware Fusion.app/Contents/Public/dlltool"
+      - "/Users/a0000399/flutter/bin/dlltool"
       - "/Users/a0000399/.local/bin/dlltool"
-      - "/Users/a0000399/.vscode/extensions/vscjava.vscode-java-debug-0.59.0/bundled/scripts/noConfigScripts/dlltool"
-      - "/Users/a0000399/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/dlltool"
     found: false
     search_context:
       ENV{PATH}:
         - "/opt/homebrew/opt/openjdk/bin"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
-        - "/Users/a0000399/flutter/bin/"
         - "/opt/homebrew/bin"
         - "/opt/homebrew/sbin"
         - "/Library/Frameworks/Python.framework/Versions/3.14/bin"
@@ -1121,13 +1012,10 @@ events:
         - "/Library/Apple/usr/bin"
         - "/Applications/VMware Fusion.app/Contents/Public"
         - "/Users/a0000399/flutter/bin"
-        - "/Users/a0000399/flutter/bin/"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/opt/homebrew/opt/openjdk/bin"
         - "/Users/a0000399/.local/bin"
-        - "/Users/a0000399/.vscode/extensions/vscjava.vscode-java-debug-0.59.0/bundled/scripts/noConfigScripts"
-        - "/Users/a0000399/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts"
         - "/Users/a0000399/.local/bin"
   -
     kind: "find-v1"
@@ -1153,7 +1041,6 @@ events:
       - "/opt/homebrew/opt/openjdk/bin/"
       - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/"
       - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli/"
-      - "/Users/a0000399/flutter/bin/"
       - "/opt/homebrew/bin/"
       - "/opt/homebrew/sbin/"
       - "/Library/Frameworks/Python.framework/Versions/3.14/bin/"
@@ -1168,15 +1055,13 @@ events:
       - "/pkg/env/global/bin/"
       - "/Library/Apple/usr/bin/"
       - "/Applications/VMware Fusion.app/Contents/Public/"
+      - "/Users/a0000399/flutter/bin/"
       - "/Users/a0000399/.local/bin/"
-      - "/Users/a0000399/.vscode/extensions/vscjava.vscode-java-debug-0.59.0/bundled/scripts/noConfigScripts/"
-      - "/Users/a0000399/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/"
     searched_directories:
       - "/usr/bin/addr2line"
       - "/opt/homebrew/opt/openjdk/bin/addr2line"
       - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/addr2line"
       - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli/addr2line"
-      - "/Users/a0000399/flutter/bin/addr2line"
       - "/opt/homebrew/bin/addr2line"
       - "/opt/homebrew/sbin/addr2line"
       - "/Library/Frameworks/Python.framework/Versions/3.14/bin/addr2line"
@@ -1191,16 +1076,14 @@ events:
       - "/pkg/env/global/bin/addr2line"
       - "/Library/Apple/usr/bin/addr2line"
       - "/Applications/VMware Fusion.app/Contents/Public/addr2line"
+      - "/Users/a0000399/flutter/bin/addr2line"
       - "/Users/a0000399/.local/bin/addr2line"
-      - "/Users/a0000399/.vscode/extensions/vscjava.vscode-java-debug-0.59.0/bundled/scripts/noConfigScripts/addr2line"
-      - "/Users/a0000399/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/addr2line"
     found: false
     search_context:
       ENV{PATH}:
         - "/opt/homebrew/opt/openjdk/bin"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
-        - "/Users/a0000399/flutter/bin/"
         - "/opt/homebrew/bin"
         - "/opt/homebrew/sbin"
         - "/Library/Frameworks/Python.framework/Versions/3.14/bin"
@@ -1217,13 +1100,10 @@ events:
         - "/Library/Apple/usr/bin"
         - "/Applications/VMware Fusion.app/Contents/Public"
         - "/Users/a0000399/flutter/bin"
-        - "/Users/a0000399/flutter/bin/"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/opt/homebrew/opt/openjdk/bin"
         - "/Users/a0000399/.local/bin"
-        - "/Users/a0000399/.vscode/extensions/vscjava.vscode-java-debug-0.59.0/bundled/scripts/noConfigScripts"
-        - "/Users/a0000399/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts"
         - "/Users/a0000399/.local/bin"
   -
     kind: "find-v1"
@@ -1249,7 +1129,6 @@ events:
       - "/opt/homebrew/opt/openjdk/bin/"
       - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/"
       - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli/"
-      - "/Users/a0000399/flutter/bin/"
       - "/opt/homebrew/bin/"
       - "/opt/homebrew/sbin/"
       - "/Library/Frameworks/Python.framework/Versions/3.14/bin/"
@@ -1264,15 +1143,13 @@ events:
       - "/pkg/env/global/bin/"
       - "/Library/Apple/usr/bin/"
       - "/Applications/VMware Fusion.app/Contents/Public/"
+      - "/Users/a0000399/flutter/bin/"
       - "/Users/a0000399/.local/bin/"
-      - "/Users/a0000399/.vscode/extensions/vscjava.vscode-java-debug-0.59.0/bundled/scripts/noConfigScripts/"
-      - "/Users/a0000399/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/"
     searched_directories:
       - "/usr/bin/tapi"
       - "/opt/homebrew/opt/openjdk/bin/tapi"
       - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/tapi"
       - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli/tapi"
-      - "/Users/a0000399/flutter/bin/tapi"
       - "/opt/homebrew/bin/tapi"
       - "/opt/homebrew/sbin/tapi"
       - "/Library/Frameworks/Python.framework/Versions/3.14/bin/tapi"
@@ -1287,16 +1164,14 @@ events:
       - "/pkg/env/global/bin/tapi"
       - "/Library/Apple/usr/bin/tapi"
       - "/Applications/VMware Fusion.app/Contents/Public/tapi"
+      - "/Users/a0000399/flutter/bin/tapi"
       - "/Users/a0000399/.local/bin/tapi"
-      - "/Users/a0000399/.vscode/extensions/vscjava.vscode-java-debug-0.59.0/bundled/scripts/noConfigScripts/tapi"
-      - "/Users/a0000399/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/tapi"
     found: false
     search_context:
       ENV{PATH}:
         - "/opt/homebrew/opt/openjdk/bin"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
-        - "/Users/a0000399/flutter/bin/"
         - "/opt/homebrew/bin"
         - "/opt/homebrew/sbin"
         - "/Library/Frameworks/Python.framework/Versions/3.14/bin"
@@ -1313,13 +1188,10 @@ events:
         - "/Library/Apple/usr/bin"
         - "/Applications/VMware Fusion.app/Contents/Public"
         - "/Users/a0000399/flutter/bin"
-        - "/Users/a0000399/flutter/bin/"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/opt/homebrew/opt/openjdk/bin"
         - "/Users/a0000399/.local/bin"
-        - "/Users/a0000399/.vscode/extensions/vscjava.vscode-java-debug-0.59.0/bundled/scripts/noConfigScripts"
-        - "/Users/a0000399/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts"
         - "/Users/a0000399/.local/bin"
   -
     kind: "find-v1"
@@ -1354,7 +1226,6 @@ events:
         - "/opt/homebrew/opt/openjdk/bin"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
-        - "/Users/a0000399/flutter/bin/"
         - "/opt/homebrew/bin"
         - "/opt/homebrew/sbin"
         - "/Library/Frameworks/Python.framework/Versions/3.14/bin"
@@ -1371,13 +1242,10 @@ events:
         - "/Library/Apple/usr/bin"
         - "/Applications/VMware Fusion.app/Contents/Public"
         - "/Users/a0000399/flutter/bin"
-        - "/Users/a0000399/flutter/bin/"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/opt/homebrew/opt/openjdk/bin"
         - "/Users/a0000399/.local/bin"
-        - "/Users/a0000399/.vscode/extensions/vscjava.vscode-java-debug-0.59.0/bundled/scripts/noConfigScripts"
-        - "/Users/a0000399/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts"
         - "/Users/a0000399/.local/bin"
   -
     kind: "find-v1"
@@ -1409,7 +1277,6 @@ events:
         - "/opt/homebrew/opt/openjdk/bin"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
-        - "/Users/a0000399/flutter/bin/"
         - "/opt/homebrew/bin"
         - "/opt/homebrew/sbin"
         - "/Library/Frameworks/Python.framework/Versions/3.14/bin"
@@ -1426,13 +1293,10 @@ events:
         - "/Library/Apple/usr/bin"
         - "/Applications/VMware Fusion.app/Contents/Public"
         - "/Users/a0000399/flutter/bin"
-        - "/Users/a0000399/flutter/bin/"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/opt/homebrew/opt/openjdk/bin"
         - "/Users/a0000399/.local/bin"
-        - "/Users/a0000399/.vscode/extensions/vscjava.vscode-java-debug-0.59.0/bundled/scripts/noConfigScripts"
-        - "/Users/a0000399/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts"
         - "/Users/a0000399/.local/bin"
   -
     kind: "message-v1"
@@ -1454,7 +1318,7 @@ events:
       Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "a.out"
       
       The CXX compiler identification is AppleClang, found in:
-        /Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/4.3.4/CompilerIdCXX/a.out
+        /Users/a0000399/Projects/bankVision/build/CMakeFiles/4.3.4/CompilerIdCXX/a.out
       
   -
     kind: "message-v1"
@@ -1520,7 +1384,6 @@ events:
       - "/opt/homebrew/opt/openjdk/bin/"
       - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/"
       - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli/"
-      - "/Users/a0000399/flutter/bin/"
       - "/opt/homebrew/bin/"
       - "/opt/homebrew/sbin/"
       - "/Library/Frameworks/Python.framework/Versions/3.14/bin/"
@@ -1536,14 +1399,12 @@ events:
       - "/pkg/env/global/bin/"
       - "/Library/Apple/usr/bin/"
       - "/Applications/VMware Fusion.app/Contents/Public/"
+      - "/Users/a0000399/flutter/bin/"
       - "/Users/a0000399/.local/bin/"
-      - "/Users/a0000399/.vscode/extensions/vscjava.vscode-java-debug-0.59.0/bundled/scripts/noConfigScripts/"
-      - "/Users/a0000399/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/"
     searched_directories:
       - "/opt/homebrew/opt/openjdk/bin/install_name_tool"
       - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/install_name_tool"
       - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli/install_name_tool"
-      - "/Users/a0000399/flutter/bin/install_name_tool"
       - "/opt/homebrew/bin/install_name_tool"
       - "/opt/homebrew/sbin/install_name_tool"
       - "/Library/Frameworks/Python.framework/Versions/3.14/bin/install_name_tool"
@@ -1555,7 +1416,6 @@ events:
         - "/opt/homebrew/opt/openjdk/bin"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
-        - "/Users/a0000399/flutter/bin/"
         - "/opt/homebrew/bin"
         - "/opt/homebrew/sbin"
         - "/Library/Frameworks/Python.framework/Versions/3.14/bin"
@@ -1572,13 +1432,10 @@ events:
         - "/Library/Apple/usr/bin"
         - "/Applications/VMware Fusion.app/Contents/Public"
         - "/Users/a0000399/flutter/bin"
-        - "/Users/a0000399/flutter/bin/"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/opt/homebrew/opt/openjdk/bin"
         - "/Users/a0000399/.local/bin"
-        - "/Users/a0000399/.vscode/extensions/vscjava.vscode-java-debug-0.59.0/bundled/scripts/noConfigScripts"
-        - "/Users/a0000399/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts"
         - "/Users/a0000399/.local/bin"
       CMAKE_INSTALL_PREFIX: "/usr/local"
   -
@@ -1590,8 +1447,8 @@ events:
     checks:
       - "Detecting C compiler ABI info"
     directories:
-      source: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/CMakeScratch/TryCompile-Kluoxt"
-      binary: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/CMakeScratch/TryCompile-Kluoxt"
+      source: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/CMakeScratch/TryCompile-rJsoPZ"
+      binary: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/CMakeScratch/TryCompile-rJsoPZ"
     cmakeVariables:
       CMAKE_CXX_STDLIB_MODULES_JSON: ""
       CMAKE_C_FLAGS: ""
@@ -1604,18 +1461,19 @@ events:
       variable: "CMAKE_C_ABI_COMPILED"
       cached: true
       stdout: |
-        Change Dir: '/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/CMakeScratch/TryCompile-Kluoxt'
+        Change Dir: '/Users/a0000399/Projects/bankVision/build/CMakeFiles/CMakeScratch/TryCompile-rJsoPZ'
         
-        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_5d9e7/fast
-        /Library/Developer/CommandLineTools/usr/bin/make  -f CMakeFiles/cmTC_5d9e7.dir/build.make CMakeFiles/cmTC_5d9e7.dir/build
-        Building C object CMakeFiles/cmTC_5d9e7.dir/CMakeCCompilerABI.c.o
-        /usr/bin/cc   -arch arm64   -v -Wl,-v -MD -MT CMakeFiles/cmTC_5d9e7.dir/CMakeCCompilerABI.c.o -MF CMakeFiles/cmTC_5d9e7.dir/CMakeCCompilerABI.c.o.d -o CMakeFiles/cmTC_5d9e7.dir/CMakeCCompilerABI.c.o -c /opt/homebrew/share/cmake/Modules/CMakeCCompilerABI.c
+        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /opt/homebrew/bin/gmake -f Makefile cmTC_6f77d/fast
+        /opt/homebrew/bin/gmake  -f CMakeFiles/cmTC_6f77d.dir/build.make CMakeFiles/cmTC_6f77d.dir/build
+        gmake[1]: Entering directory '/Users/a0000399/Projects/bankVision/build/CMakeFiles/CMakeScratch/TryCompile-rJsoPZ'
+        Building C object CMakeFiles/cmTC_6f77d.dir/CMakeCCompilerABI.c.o
+        /usr/bin/cc   -arch arm64   -v -Wl,-v -MD -MT CMakeFiles/cmTC_6f77d.dir/CMakeCCompilerABI.c.o -MF CMakeFiles/cmTC_6f77d.dir/CMakeCCompilerABI.c.o.d -o CMakeFiles/cmTC_6f77d.dir/CMakeCCompilerABI.c.o -c /opt/homebrew/share/cmake/Modules/CMakeCCompilerABI.c
         Apple clang version 17.0.0 (clang-1700.6.4.2)
         Target: arm64-apple-darwin25.5.0
         Thread model: posix
         InstalledDir: /Library/Developer/CommandLineTools/usr/bin
         clang: warning: -Wl,-v: 'linker' input unused [-Wunused-command-line-argument]
-         "/Library/Developer/CommandLineTools/usr/bin/clang" -cc1 -triple arm64-apple-macosx26.0.0 -Wundef-prefix=TARGET_OS_ -Wdeprecated-objc-isa-usage -Werror=deprecated-objc-isa-usage -Werror=implicit-function-declaration -emit-obj -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCCompilerABI.c -mrelocation-model pic -pic-level 2 -mframe-pointer=non-leaf -fno-strict-return -ffp-contract=on -fno-rounding-math -funwind-tables=1 -fobjc-msgsend-selector-stubs -target-sdk-version=26.2 -fvisibility-inlines-hidden-static-local-var -fdefine-target-os-macros -fno-assume-unique-vtables -fno-modulemap-allow-subdirectory-search -target-cpu apple-m1 -target-feature +zcm -target-feature +zcz -target-feature +v8.5a -target-feature +aes -target-feature +altnzcv -target-feature +ccdp -target-feature +complxnum -target-feature +crc -target-feature +dotprod -target-feature +fp-armv8 -target-feature +fp16fml -target-feature +fptoint -target-feature +fullfp16 -target-feature +jsconv -target-feature +lse -target-feature +neon -target-feature +pauth -target-feature +perfmon -target-feature +predres -target-feature +ras -target-feature +rcpc -target-feature +rdm -target-feature +sb -target-feature +sha2 -target-feature +sha3 -target-feature +specrestrict -target-feature +ssbs -target-abi darwinpcs -debugger-tuning=lldb -fdebug-compilation-dir=/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/CMakeScratch/TryCompile-Kluoxt -target-linker-version 1230.1 -v -fcoverage-compilation-dir=/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/CMakeScratch/TryCompile-Kluoxt -resource-dir /Library/Developer/CommandLineTools/usr/lib/clang/17 -dependency-file CMakeFiles/cmTC_5d9e7.dir/CMakeCCompilerABI.c.o.d -skip-unused-modulemap-deps -MT CMakeFiles/cmTC_5d9e7.dir/CMakeCCompilerABI.c.o -sys-header-deps -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -I/usr/local/include -internal-isystem /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/local/include -internal-isystem /Library/Developer/CommandLineTools/usr/lib/clang/17/include -internal-externc-isystem /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include -internal-externc-isystem /Library/Developer/CommandLineTools/usr/include -internal-iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks -internal-iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/SubFrameworks -internal-iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/Library/Frameworks -Wno-reorder-init-list -Wno-implicit-int-float-conversion -Wno-c99-designator -Wno-final-dtor-non-final-class -Wno-extra-semi-stmt -Wno-misleading-indentation -Wno-quoted-include-in-framework-header -Wno-implicit-fallthrough -Wno-enum-enum-conversion -Wno-enum-float-conversion -Wno-elaborated-enum-base -ferror-limit 19 -stack-protector 1 -fstack-check -mdarwin-stkchk-strong-link -fblocks -fencode-extended-block-signature -fregister-global-dtors-with-atexit -fgnuc-version=4.2.1 -fskip-odr-check-in-gmf -fmax-type-align=16 -fcommon -clang-vendor-feature=+disableNonDependentMemberExprInCurrentInstantiation -fno-odr-hash-protocols -clang-vendor-feature=+enableAggressiveVLAFolding -clang-vendor-feature=+revert09abecef7bbf -clang-vendor-feature=+thisNoAlignAttr -clang-vendor-feature=+thisNoNullAttr -clang-vendor-feature=+disableAtImportPrivateFrameworkInImplementationError -D__GCC_HAVE_DWARF2_CFI_ASM=1 -o CMakeFiles/cmTC_5d9e7.dir/CMakeCCompilerABI.c.o -x c /opt/homebrew/share/cmake/Modules/CMakeCCompilerABI.c
+         "/Library/Developer/CommandLineTools/usr/bin/clang" -cc1 -triple arm64-apple-macosx26.0.0 -Wundef-prefix=TARGET_OS_ -Wdeprecated-objc-isa-usage -Werror=deprecated-objc-isa-usage -Werror=implicit-function-declaration -emit-obj -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCCompilerABI.c -mrelocation-model pic -pic-level 2 -mframe-pointer=non-leaf -fno-strict-return -ffp-contract=on -fno-rounding-math -funwind-tables=1 -fobjc-msgsend-selector-stubs -target-sdk-version=26.2 -fvisibility-inlines-hidden-static-local-var -fdefine-target-os-macros -fno-assume-unique-vtables -fno-modulemap-allow-subdirectory-search -target-cpu apple-m1 -target-feature +zcm -target-feature +zcz -target-feature +v8.5a -target-feature +aes -target-feature +altnzcv -target-feature +ccdp -target-feature +complxnum -target-feature +crc -target-feature +dotprod -target-feature +fp-armv8 -target-feature +fp16fml -target-feature +fptoint -target-feature +fullfp16 -target-feature +jsconv -target-feature +lse -target-feature +neon -target-feature +pauth -target-feature +perfmon -target-feature +predres -target-feature +ras -target-feature +rcpc -target-feature +rdm -target-feature +sb -target-feature +sha2 -target-feature +sha3 -target-feature +specrestrict -target-feature +ssbs -target-abi darwinpcs -debugger-tuning=lldb -fdebug-compilation-dir=/Users/a0000399/Projects/bankVision/build/CMakeFiles/CMakeScratch/TryCompile-rJsoPZ -target-linker-version 1230.1 -v -fcoverage-compilation-dir=/Users/a0000399/Projects/bankVision/build/CMakeFiles/CMakeScratch/TryCompile-rJsoPZ -resource-dir /Library/Developer/CommandLineTools/usr/lib/clang/17 -dependency-file CMakeFiles/cmTC_6f77d.dir/CMakeCCompilerABI.c.o.d -skip-unused-modulemap-deps -MT CMakeFiles/cmTC_6f77d.dir/CMakeCCompilerABI.c.o -sys-header-deps -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -I/usr/local/include -internal-isystem /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/local/include -internal-isystem /Library/Developer/CommandLineTools/usr/lib/clang/17/include -internal-externc-isystem /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include -internal-externc-isystem /Library/Developer/CommandLineTools/usr/include -internal-iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks -internal-iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/SubFrameworks -internal-iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/Library/Frameworks -Wno-reorder-init-list -Wno-implicit-int-float-conversion -Wno-c99-designator -Wno-final-dtor-non-final-class -Wno-extra-semi-stmt -Wno-misleading-indentation -Wno-quoted-include-in-framework-header -Wno-implicit-fallthrough -Wno-enum-enum-conversion -Wno-enum-float-conversion -Wno-elaborated-enum-base -ferror-limit 19 -stack-protector 1 -fstack-check -mdarwin-stkchk-strong-link -fblocks -fencode-extended-block-signature -fregister-global-dtors-with-atexit -fgnuc-version=4.2.1 -fskip-odr-check-in-gmf -fmax-type-align=16 -fcommon -clang-vendor-feature=+disableNonDependentMemberExprInCurrentInstantiation -fno-odr-hash-protocols -clang-vendor-feature=+enableAggressiveVLAFolding -clang-vendor-feature=+revert09abecef7bbf -clang-vendor-feature=+thisNoAlignAttr -clang-vendor-feature=+thisNoNullAttr -clang-vendor-feature=+disableAtImportPrivateFrameworkInImplementationError -D__GCC_HAVE_DWARF2_CFI_ASM=1 -o CMakeFiles/cmTC_6f77d.dir/CMakeCCompilerABI.c.o -x c /opt/homebrew/share/cmake/Modules/CMakeCCompilerABI.c
         clang -cc1 version 17.0.0 (clang-1700.6.4.2) default target arm64-apple-darwin25.5.0
         ignoring nonexistent directory "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/local/include"
         ignoring nonexistent directory "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/Library/Frameworks"
@@ -1628,13 +1486,13 @@ events:
          /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks (framework directory)
          /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/SubFrameworks (framework directory)
         End of search list.
-        Linking C executable cmTC_5d9e7
-        /opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_5d9e7.dir/link.txt --verbose=1
+        Linking C executable cmTC_6f77d
+        /opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_6f77d.dir/link.txt --verbose=1
         Apple clang version 17.0.0 (clang-1700.6.4.2)
         Target: arm64-apple-darwin25.5.0
         Thread model: posix
         InstalledDir: /Library/Developer/CommandLineTools/usr/bin
-         "/Library/Developer/CommandLineTools/usr/bin/ld" -demangle -lto_library /Library/Developer/CommandLineTools/usr/lib/libLTO.dylib -dynamic -arch arm64 -platform_version macos 26.0.0 26.2 -syslibroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -mllvm -enable-linkonceodr-outlining -o cmTC_5d9e7 -L/usr/local/lib -v CMakeFiles/cmTC_5d9e7.dir/CMakeCCompilerABI.c.o -lSystem /Library/Developer/CommandLineTools/usr/lib/clang/17/lib/darwin/libclang_rt.osx.a
+         "/Library/Developer/CommandLineTools/usr/bin/ld" -demangle -lto_library /Library/Developer/CommandLineTools/usr/lib/libLTO.dylib -dynamic -arch arm64 -platform_version macos 26.0.0 26.2 -syslibroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -mllvm -enable-linkonceodr-outlining -o cmTC_6f77d -L/usr/local/lib -v CMakeFiles/cmTC_6f77d.dir/CMakeCCompilerABI.c.o -lSystem /Library/Developer/CommandLineTools/usr/lib/clang/17/lib/darwin/libclang_rt.osx.a
         @(#)PROGRAM:ld PROJECT:ld-1230.1
         BUILD 10:14:01 Jan  9 2026
         configured to support archs: armv6 armv7 armv7s arm64 arm64e arm64_32 i386 x86_64 x86_64h armv6m armv7k armv7m armv7em armv8m.main armv8.1m.main
@@ -1647,7 +1505,8 @@ events:
         	/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/lib/swift
         Framework search paths:
         	/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks
-        /usr/bin/cc  -arch arm64  -v -Wl,-v CMakeFiles/cmTC_5d9e7.dir/CMakeCCompilerABI.c.o -o cmTC_5d9e7
+        /usr/bin/cc  -arch arm64  -v -Wl,-v CMakeFiles/cmTC_6f77d.dir/CMakeCCompilerABI.c.o -o cmTC_6f77d
+        gmake[1]: Leaving directory '/Users/a0000399/Projects/bankVision/build/CMakeFiles/CMakeScratch/TryCompile-rJsoPZ'
         
       exitCode: 0
   -
@@ -1691,18 +1550,19 @@ events:
       Parsed C implicit link information:
         link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
         linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)))("|,| |$)]
-        ignore line: [Change Dir: '/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/CMakeScratch/TryCompile-Kluoxt']
+        ignore line: [Change Dir: '/Users/a0000399/Projects/bankVision/build/CMakeFiles/CMakeScratch/TryCompile-rJsoPZ']
         ignore line: []
-        ignore line: [Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_5d9e7/fast]
-        ignore line: [/Library/Developer/CommandLineTools/usr/bin/make  -f CMakeFiles/cmTC_5d9e7.dir/build.make CMakeFiles/cmTC_5d9e7.dir/build]
-        ignore line: [Building C object CMakeFiles/cmTC_5d9e7.dir/CMakeCCompilerABI.c.o]
-        ignore line: [/usr/bin/cc   -arch arm64   -v -Wl -v -MD -MT CMakeFiles/cmTC_5d9e7.dir/CMakeCCompilerABI.c.o -MF CMakeFiles/cmTC_5d9e7.dir/CMakeCCompilerABI.c.o.d -o CMakeFiles/cmTC_5d9e7.dir/CMakeCCompilerABI.c.o -c /opt/homebrew/share/cmake/Modules/CMakeCCompilerABI.c]
+        ignore line: [Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /opt/homebrew/bin/gmake -f Makefile cmTC_6f77d/fast]
+        ignore line: [/opt/homebrew/bin/gmake  -f CMakeFiles/cmTC_6f77d.dir/build.make CMakeFiles/cmTC_6f77d.dir/build]
+        ignore line: [gmake[1]: Entering directory '/Users/a0000399/Projects/bankVision/build/CMakeFiles/CMakeScratch/TryCompile-rJsoPZ']
+        ignore line: [Building C object CMakeFiles/cmTC_6f77d.dir/CMakeCCompilerABI.c.o]
+        ignore line: [/usr/bin/cc   -arch arm64   -v -Wl -v -MD -MT CMakeFiles/cmTC_6f77d.dir/CMakeCCompilerABI.c.o -MF CMakeFiles/cmTC_6f77d.dir/CMakeCCompilerABI.c.o.d -o CMakeFiles/cmTC_6f77d.dir/CMakeCCompilerABI.c.o -c /opt/homebrew/share/cmake/Modules/CMakeCCompilerABI.c]
         ignore line: [Apple clang version 17.0.0 (clang-1700.6.4.2)]
         ignore line: [Target: arm64-apple-darwin25.5.0]
         ignore line: [Thread model: posix]
         ignore line: [InstalledDir: /Library/Developer/CommandLineTools/usr/bin]
         ignore line: [clang: warning: -Wl -v: 'linker' input unused [-Wunused-command-line-argument]]
-        ignore line: [ "/Library/Developer/CommandLineTools/usr/bin/clang" -cc1 -triple arm64-apple-macosx26.0.0 -Wundef-prefix=TARGET_OS_ -Wdeprecated-objc-isa-usage -Werror=deprecated-objc-isa-usage -Werror=implicit-function-declaration -emit-obj -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCCompilerABI.c -mrelocation-model pic -pic-level 2 -mframe-pointer=non-leaf -fno-strict-return -ffp-contract=on -fno-rounding-math -funwind-tables=1 -fobjc-msgsend-selector-stubs -target-sdk-version=26.2 -fvisibility-inlines-hidden-static-local-var -fdefine-target-os-macros -fno-assume-unique-vtables -fno-modulemap-allow-subdirectory-search -target-cpu apple-m1 -target-feature +zcm -target-feature +zcz -target-feature +v8.5a -target-feature +aes -target-feature +altnzcv -target-feature +ccdp -target-feature +complxnum -target-feature +crc -target-feature +dotprod -target-feature +fp-armv8 -target-feature +fp16fml -target-feature +fptoint -target-feature +fullfp16 -target-feature +jsconv -target-feature +lse -target-feature +neon -target-feature +pauth -target-feature +perfmon -target-feature +predres -target-feature +ras -target-feature +rcpc -target-feature +rdm -target-feature +sb -target-feature +sha2 -target-feature +sha3 -target-feature +specrestrict -target-feature +ssbs -target-abi darwinpcs -debugger-tuning=lldb -fdebug-compilation-dir=/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/CMakeScratch/TryCompile-Kluoxt -target-linker-version 1230.1 -v -fcoverage-compilation-dir=/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/CMakeScratch/TryCompile-Kluoxt -resource-dir /Library/Developer/CommandLineTools/usr/lib/clang/17 -dependency-file CMakeFiles/cmTC_5d9e7.dir/CMakeCCompilerABI.c.o.d -skip-unused-modulemap-deps -MT CMakeFiles/cmTC_5d9e7.dir/CMakeCCompilerABI.c.o -sys-header-deps -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -I/usr/local/include -internal-isystem /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/local/include -internal-isystem /Library/Developer/CommandLineTools/usr/lib/clang/17/include -internal-externc-isystem /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include -internal-externc-isystem /Library/Developer/CommandLineTools/usr/include -internal-iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks -internal-iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/SubFrameworks -internal-iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/Library/Frameworks -Wno-reorder-init-list -Wno-implicit-int-float-conversion -Wno-c99-designator -Wno-final-dtor-non-final-class -Wno-extra-semi-stmt -Wno-misleading-indentation -Wno-quoted-include-in-framework-header -Wno-implicit-fallthrough -Wno-enum-enum-conversion -Wno-enum-float-conversion -Wno-elaborated-enum-base -ferror-limit 19 -stack-protector 1 -fstack-check -mdarwin-stkchk-strong-link -fblocks -fencode-extended-block-signature -fregister-global-dtors-with-atexit -fgnuc-version=4.2.1 -fskip-odr-check-in-gmf -fmax-type-align=16 -fcommon -clang-vendor-feature=+disableNonDependentMemberExprInCurrentInstantiation -fno-odr-hash-protocols -clang-vendor-feature=+enableAggressiveVLAFolding -clang-vendor-feature=+revert09abecef7bbf -clang-vendor-feature=+thisNoAlignAttr -clang-vendor-feature=+thisNoNullAttr -clang-vendor-feature=+disableAtImportPrivateFrameworkInImplementationError -D__GCC_HAVE_DWARF2_CFI_ASM=1 -o CMakeFiles/cmTC_5d9e7.dir/CMakeCCompilerABI.c.o -x c /opt/homebrew/share/cmake/Modules/CMakeCCompilerABI.c]
+        ignore line: [ "/Library/Developer/CommandLineTools/usr/bin/clang" -cc1 -triple arm64-apple-macosx26.0.0 -Wundef-prefix=TARGET_OS_ -Wdeprecated-objc-isa-usage -Werror=deprecated-objc-isa-usage -Werror=implicit-function-declaration -emit-obj -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCCompilerABI.c -mrelocation-model pic -pic-level 2 -mframe-pointer=non-leaf -fno-strict-return -ffp-contract=on -fno-rounding-math -funwind-tables=1 -fobjc-msgsend-selector-stubs -target-sdk-version=26.2 -fvisibility-inlines-hidden-static-local-var -fdefine-target-os-macros -fno-assume-unique-vtables -fno-modulemap-allow-subdirectory-search -target-cpu apple-m1 -target-feature +zcm -target-feature +zcz -target-feature +v8.5a -target-feature +aes -target-feature +altnzcv -target-feature +ccdp -target-feature +complxnum -target-feature +crc -target-feature +dotprod -target-feature +fp-armv8 -target-feature +fp16fml -target-feature +fptoint -target-feature +fullfp16 -target-feature +jsconv -target-feature +lse -target-feature +neon -target-feature +pauth -target-feature +perfmon -target-feature +predres -target-feature +ras -target-feature +rcpc -target-feature +rdm -target-feature +sb -target-feature +sha2 -target-feature +sha3 -target-feature +specrestrict -target-feature +ssbs -target-abi darwinpcs -debugger-tuning=lldb -fdebug-compilation-dir=/Users/a0000399/Projects/bankVision/build/CMakeFiles/CMakeScratch/TryCompile-rJsoPZ -target-linker-version 1230.1 -v -fcoverage-compilation-dir=/Users/a0000399/Projects/bankVision/build/CMakeFiles/CMakeScratch/TryCompile-rJsoPZ -resource-dir /Library/Developer/CommandLineTools/usr/lib/clang/17 -dependency-file CMakeFiles/cmTC_6f77d.dir/CMakeCCompilerABI.c.o.d -skip-unused-modulemap-deps -MT CMakeFiles/cmTC_6f77d.dir/CMakeCCompilerABI.c.o -sys-header-deps -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -I/usr/local/include -internal-isystem /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/local/include -internal-isystem /Library/Developer/CommandLineTools/usr/lib/clang/17/include -internal-externc-isystem /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include -internal-externc-isystem /Library/Developer/CommandLineTools/usr/include -internal-iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks -internal-iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/SubFrameworks -internal-iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/Library/Frameworks -Wno-reorder-init-list -Wno-implicit-int-float-conversion -Wno-c99-designator -Wno-final-dtor-non-final-class -Wno-extra-semi-stmt -Wno-misleading-indentation -Wno-quoted-include-in-framework-header -Wno-implicit-fallthrough -Wno-enum-enum-conversion -Wno-enum-float-conversion -Wno-elaborated-enum-base -ferror-limit 19 -stack-protector 1 -fstack-check -mdarwin-stkchk-strong-link -fblocks -fencode-extended-block-signature -fregister-global-dtors-with-atexit -fgnuc-version=4.2.1 -fskip-odr-check-in-gmf -fmax-type-align=16 -fcommon -clang-vendor-feature=+disableNonDependentMemberExprInCurrentInstantiation -fno-odr-hash-protocols -clang-vendor-feature=+enableAggressiveVLAFolding -clang-vendor-feature=+revert09abecef7bbf -clang-vendor-feature=+thisNoAlignAttr -clang-vendor-feature=+thisNoNullAttr -clang-vendor-feature=+disableAtImportPrivateFrameworkInImplementationError -D__GCC_HAVE_DWARF2_CFI_ASM=1 -o CMakeFiles/cmTC_6f77d.dir/CMakeCCompilerABI.c.o -x c /opt/homebrew/share/cmake/Modules/CMakeCCompilerABI.c]
         ignore line: [clang -cc1 version 17.0.0 (clang-1700.6.4.2) default target arm64-apple-darwin25.5.0]
         ignore line: [ignoring nonexistent directory "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/local/include"]
         ignore line: [ignoring nonexistent directory "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/Library/Frameworks"]
@@ -1715,13 +1575,13 @@ events:
         ignore line: [ /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks (framework directory)]
         ignore line: [ /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/SubFrameworks (framework directory)]
         ignore line: [End of search list.]
-        ignore line: [Linking C executable cmTC_5d9e7]
-        ignore line: [/opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_5d9e7.dir/link.txt --verbose=1]
+        ignore line: [Linking C executable cmTC_6f77d]
+        ignore line: [/opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_6f77d.dir/link.txt --verbose=1]
         ignore line: [Apple clang version 17.0.0 (clang-1700.6.4.2)]
         ignore line: [Target: arm64-apple-darwin25.5.0]
         ignore line: [Thread model: posix]
         ignore line: [InstalledDir: /Library/Developer/CommandLineTools/usr/bin]
-        link line: [ "/Library/Developer/CommandLineTools/usr/bin/ld" -demangle -lto_library /Library/Developer/CommandLineTools/usr/lib/libLTO.dylib -dynamic -arch arm64 -platform_version macos 26.0.0 26.2 -syslibroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -mllvm -enable-linkonceodr-outlining -o cmTC_5d9e7 -L/usr/local/lib -v CMakeFiles/cmTC_5d9e7.dir/CMakeCCompilerABI.c.o -lSystem /Library/Developer/CommandLineTools/usr/lib/clang/17/lib/darwin/libclang_rt.osx.a]
+        link line: [ "/Library/Developer/CommandLineTools/usr/bin/ld" -demangle -lto_library /Library/Developer/CommandLineTools/usr/lib/libLTO.dylib -dynamic -arch arm64 -platform_version macos 26.0.0 26.2 -syslibroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -mllvm -enable-linkonceodr-outlining -o cmTC_6f77d -L/usr/local/lib -v CMakeFiles/cmTC_6f77d.dir/CMakeCCompilerABI.c.o -lSystem /Library/Developer/CommandLineTools/usr/lib/clang/17/lib/darwin/libclang_rt.osx.a]
           arg [/Library/Developer/CommandLineTools/usr/bin/ld] ==> ignore
           arg [-demangle] ==> ignore
           arg [-lto_library] ==> ignore, skip following value
@@ -1738,10 +1598,10 @@ events:
           arg [-mllvm] ==> ignore
           arg [-enable-linkonceodr-outlining] ==> ignore
           arg [-o] ==> ignore
-          arg [cmTC_5d9e7] ==> ignore
+          arg [cmTC_6f77d] ==> ignore
           arg [-L/usr/local/lib] ==> dir [/usr/local/lib]
           arg [-v] ==> ignore
-          arg [CMakeFiles/cmTC_5d9e7.dir/CMakeCCompilerABI.c.o] ==> ignore
+          arg [CMakeFiles/cmTC_6f77d.dir/CMakeCCompilerABI.c.o] ==> ignore
           arg [-lSystem] ==> lib [System]
           arg [/Library/Developer/CommandLineTools/usr/lib/clang/17/lib/darwin/libclang_rt.osx.a] ==> lib [/Library/Developer/CommandLineTools/usr/lib/clang/17/lib/darwin/libclang_rt.osx.a]
         linker tool for 'C': /Library/Developer/CommandLineTools/usr/bin/ld
@@ -1784,8 +1644,8 @@ events:
     checks:
       - "Detecting CXX compiler ABI info"
     directories:
-      source: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/CMakeScratch/TryCompile-Dogxmu"
-      binary: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/CMakeScratch/TryCompile-Dogxmu"
+      source: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/CMakeScratch/TryCompile-mqtI5Y"
+      binary: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/CMakeScratch/TryCompile-mqtI5Y"
     cmakeVariables:
       CMAKE_CXX_FLAGS: ""
       CMAKE_CXX_FLAGS_DEBUG: "-g"
@@ -1799,19 +1659,20 @@ events:
       variable: "CMAKE_CXX_ABI_COMPILED"
       cached: true
       stdout: |
-        Change Dir: '/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/CMakeScratch/TryCompile-Dogxmu'
+        Change Dir: '/Users/a0000399/Projects/bankVision/build/CMakeFiles/CMakeScratch/TryCompile-mqtI5Y'
         
-        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_f1fcd/fast
-        /Library/Developer/CommandLineTools/usr/bin/make  -f CMakeFiles/cmTC_f1fcd.dir/build.make CMakeFiles/cmTC_f1fcd.dir/build
-        Building CXX object CMakeFiles/cmTC_f1fcd.dir/CMakeCXXCompilerABI.cpp.o
-        /usr/bin/c++   -arch arm64   -v -Wl,-v -MD -MT CMakeFiles/cmTC_f1fcd.dir/CMakeCXXCompilerABI.cpp.o -MF CMakeFiles/cmTC_f1fcd.dir/CMakeCXXCompilerABI.cpp.o.d -o CMakeFiles/cmTC_f1fcd.dir/CMakeCXXCompilerABI.cpp.o -c /opt/homebrew/share/cmake/Modules/CMakeCXXCompilerABI.cpp
+        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /opt/homebrew/bin/gmake -f Makefile cmTC_d6624/fast
+        /opt/homebrew/bin/gmake  -f CMakeFiles/cmTC_d6624.dir/build.make CMakeFiles/cmTC_d6624.dir/build
+        gmake[1]: Entering directory '/Users/a0000399/Projects/bankVision/build/CMakeFiles/CMakeScratch/TryCompile-mqtI5Y'
+        Building CXX object CMakeFiles/cmTC_d6624.dir/CMakeCXXCompilerABI.cpp.o
+        /usr/bin/c++   -arch arm64   -v -Wl,-v -MD -MT CMakeFiles/cmTC_d6624.dir/CMakeCXXCompilerABI.cpp.o -MF CMakeFiles/cmTC_d6624.dir/CMakeCXXCompilerABI.cpp.o.d -o CMakeFiles/cmTC_d6624.dir/CMakeCXXCompilerABI.cpp.o -c /opt/homebrew/share/cmake/Modules/CMakeCXXCompilerABI.cpp
         Apple clang version 17.0.0 (clang-1700.6.4.2)
         Target: arm64-apple-darwin25.5.0
         Thread model: posix
         InstalledDir: /Library/Developer/CommandLineTools/usr/bin
         clang++: warning: -Wl,-v: 'linker' input unused [-Wunused-command-line-argument]
         ignoring nonexistent directory "/Library/Developer/CommandLineTools/usr/bin/../include/c++/v1"
-         "/Library/Developer/CommandLineTools/usr/bin/clang" -cc1 -triple arm64-apple-macosx26.0.0 -Wundef-prefix=TARGET_OS_ -Wdeprecated-objc-isa-usage -Werror=deprecated-objc-isa-usage -Werror=implicit-function-declaration -emit-obj -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCXXCompilerABI.cpp -mrelocation-model pic -pic-level 2 -mframe-pointer=non-leaf -fno-strict-return -ffp-contract=on -fno-rounding-math -funwind-tables=1 -fobjc-msgsend-selector-stubs -target-sdk-version=26.2 -fvisibility-inlines-hidden-static-local-var -fdefine-target-os-macros -fno-assume-unique-vtables -fno-modulemap-allow-subdirectory-search -target-cpu apple-m1 -target-feature +zcm -target-feature +zcz -target-feature +v8.5a -target-feature +aes -target-feature +altnzcv -target-feature +ccdp -target-feature +complxnum -target-feature +crc -target-feature +dotprod -target-feature +fp-armv8 -target-feature +fp16fml -target-feature +fptoint -target-feature +fullfp16 -target-feature +jsconv -target-feature +lse -target-feature +neon -target-feature +pauth -target-feature +perfmon -target-feature +predres -target-feature +ras -target-feature +rcpc -target-feature +rdm -target-feature +sb -target-feature +sha2 -target-feature +sha3 -target-feature +specrestrict -target-feature +ssbs -target-abi darwinpcs -debugger-tuning=lldb -fdebug-compilation-dir=/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/CMakeScratch/TryCompile-Dogxmu -target-linker-version 1230.1 -v -fcoverage-compilation-dir=/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/CMakeScratch/TryCompile-Dogxmu -resource-dir /Library/Developer/CommandLineTools/usr/lib/clang/17 -dependency-file CMakeFiles/cmTC_f1fcd.dir/CMakeCXXCompilerABI.cpp.o.d -skip-unused-modulemap-deps -MT CMakeFiles/cmTC_f1fcd.dir/CMakeCXXCompilerABI.cpp.o -sys-header-deps -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -I/usr/local/include -internal-isystem /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1 -internal-isystem /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/local/include -internal-isystem /Library/Developer/CommandLineTools/usr/lib/clang/17/include -internal-externc-isystem /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include -internal-externc-isystem /Library/Developer/CommandLineTools/usr/include -internal-iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks -internal-iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/SubFrameworks -internal-iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/Library/Frameworks -Wno-reorder-init-list -Wno-implicit-int-float-conversion -Wno-c99-designator -Wno-final-dtor-non-final-class -Wno-extra-semi-stmt -Wno-misleading-indentation -Wno-quoted-include-in-framework-header -Wno-implicit-fallthrough -Wno-enum-enum-conversion -Wno-enum-float-conversion -Wno-elaborated-enum-base -fdeprecated-macro -ferror-limit 19 -stack-protector 1 -fstack-check -mdarwin-stkchk-strong-link -fblocks -fencode-extended-block-signature -fregister-global-dtors-with-atexit -fgnuc-version=4.2.1 -fno-cxx-modules -fskip-odr-check-in-gmf -fcxx-exceptions -fexceptions -fmax-type-align=16 -fcommon -clang-vendor-feature=+disableNonDependentMemberExprInCurrentInstantiation -fno-odr-hash-protocols -clang-vendor-feature=+enableAggressiveVLAFolding -clang-vendor-feature=+revert09abecef7bbf -clang-vendor-feature=+thisNoAlignAttr -clang-vendor-feature=+thisNoNullAttr -clang-vendor-feature=+disableAtImportPrivateFrameworkInImplementationError -D__GCC_HAVE_DWARF2_CFI_ASM=1 -o CMakeFiles/cmTC_f1fcd.dir/CMakeCXXCompilerABI.cpp.o -x c++ /opt/homebrew/share/cmake/Modules/CMakeCXXCompilerABI.cpp
+         "/Library/Developer/CommandLineTools/usr/bin/clang" -cc1 -triple arm64-apple-macosx26.0.0 -Wundef-prefix=TARGET_OS_ -Wdeprecated-objc-isa-usage -Werror=deprecated-objc-isa-usage -Werror=implicit-function-declaration -emit-obj -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCXXCompilerABI.cpp -mrelocation-model pic -pic-level 2 -mframe-pointer=non-leaf -fno-strict-return -ffp-contract=on -fno-rounding-math -funwind-tables=1 -fobjc-msgsend-selector-stubs -target-sdk-version=26.2 -fvisibility-inlines-hidden-static-local-var -fdefine-target-os-macros -fno-assume-unique-vtables -fno-modulemap-allow-subdirectory-search -target-cpu apple-m1 -target-feature +zcm -target-feature +zcz -target-feature +v8.5a -target-feature +aes -target-feature +altnzcv -target-feature +ccdp -target-feature +complxnum -target-feature +crc -target-feature +dotprod -target-feature +fp-armv8 -target-feature +fp16fml -target-feature +fptoint -target-feature +fullfp16 -target-feature +jsconv -target-feature +lse -target-feature +neon -target-feature +pauth -target-feature +perfmon -target-feature +predres -target-feature +ras -target-feature +rcpc -target-feature +rdm -target-feature +sb -target-feature +sha2 -target-feature +sha3 -target-feature +specrestrict -target-feature +ssbs -target-abi darwinpcs -debugger-tuning=lldb -fdebug-compilation-dir=/Users/a0000399/Projects/bankVision/build/CMakeFiles/CMakeScratch/TryCompile-mqtI5Y -target-linker-version 1230.1 -v -fcoverage-compilation-dir=/Users/a0000399/Projects/bankVision/build/CMakeFiles/CMakeScratch/TryCompile-mqtI5Y -resource-dir /Library/Developer/CommandLineTools/usr/lib/clang/17 -dependency-file CMakeFiles/cmTC_d6624.dir/CMakeCXXCompilerABI.cpp.o.d -skip-unused-modulemap-deps -MT CMakeFiles/cmTC_d6624.dir/CMakeCXXCompilerABI.cpp.o -sys-header-deps -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -I/usr/local/include -internal-isystem /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1 -internal-isystem /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/local/include -internal-isystem /Library/Developer/CommandLineTools/usr/lib/clang/17/include -internal-externc-isystem /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include -internal-externc-isystem /Library/Developer/CommandLineTools/usr/include -internal-iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks -internal-iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/SubFrameworks -internal-iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/Library/Frameworks -Wno-reorder-init-list -Wno-implicit-int-float-conversion -Wno-c99-designator -Wno-final-dtor-non-final-class -Wno-extra-semi-stmt -Wno-misleading-indentation -Wno-quoted-include-in-framework-header -Wno-implicit-fallthrough -Wno-enum-enum-conversion -Wno-enum-float-conversion -Wno-elaborated-enum-base -fdeprecated-macro -ferror-limit 19 -stack-protector 1 -fstack-check -mdarwin-stkchk-strong-link -fblocks -fencode-extended-block-signature -fregister-global-dtors-with-atexit -fgnuc-version=4.2.1 -fno-cxx-modules -fskip-odr-check-in-gmf -fcxx-exceptions -fexceptions -fmax-type-align=16 -fcommon -clang-vendor-feature=+disableNonDependentMemberExprInCurrentInstantiation -fno-odr-hash-protocols -clang-vendor-feature=+enableAggressiveVLAFolding -clang-vendor-feature=+revert09abecef7bbf -clang-vendor-feature=+thisNoAlignAttr -clang-vendor-feature=+thisNoNullAttr -clang-vendor-feature=+disableAtImportPrivateFrameworkInImplementationError -D__GCC_HAVE_DWARF2_CFI_ASM=1 -o CMakeFiles/cmTC_d6624.dir/CMakeCXXCompilerABI.cpp.o -x c++ /opt/homebrew/share/cmake/Modules/CMakeCXXCompilerABI.cpp
         clang -cc1 version 17.0.0 (clang-1700.6.4.2) default target arm64-apple-darwin25.5.0
         ignoring nonexistent directory "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/local/include"
         ignoring nonexistent directory "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/Library/Frameworks"
@@ -1825,13 +1686,13 @@ events:
          /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks (framework directory)
          /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/SubFrameworks (framework directory)
         End of search list.
-        Linking CXX executable cmTC_f1fcd
-        /opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_f1fcd.dir/link.txt --verbose=1
+        Linking CXX executable cmTC_d6624
+        /opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_d6624.dir/link.txt --verbose=1
         Apple clang version 17.0.0 (clang-1700.6.4.2)
         Target: arm64-apple-darwin25.5.0
         Thread model: posix
         InstalledDir: /Library/Developer/CommandLineTools/usr/bin
-         "/Library/Developer/CommandLineTools/usr/bin/ld" -demangle -lto_library /Library/Developer/CommandLineTools/usr/lib/libLTO.dylib -dynamic -arch arm64 -platform_version macos 26.0.0 26.2 -syslibroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -mllvm -enable-linkonceodr-outlining -o cmTC_f1fcd -L/usr/local/lib -v CMakeFiles/cmTC_f1fcd.dir/CMakeCXXCompilerABI.cpp.o -lc++ -lSystem /Library/Developer/CommandLineTools/usr/lib/clang/17/lib/darwin/libclang_rt.osx.a
+         "/Library/Developer/CommandLineTools/usr/bin/ld" -demangle -lto_library /Library/Developer/CommandLineTools/usr/lib/libLTO.dylib -dynamic -arch arm64 -platform_version macos 26.0.0 26.2 -syslibroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -mllvm -enable-linkonceodr-outlining -o cmTC_d6624 -L/usr/local/lib -v CMakeFiles/cmTC_d6624.dir/CMakeCXXCompilerABI.cpp.o -lc++ -lSystem /Library/Developer/CommandLineTools/usr/lib/clang/17/lib/darwin/libclang_rt.osx.a
         @(#)PROGRAM:ld PROJECT:ld-1230.1
         BUILD 10:14:01 Jan  9 2026
         configured to support archs: armv6 armv7 armv7s arm64 arm64e arm64_32 i386 x86_64 x86_64h armv6m armv7k armv7m armv7em armv8m.main armv8.1m.main
@@ -1844,7 +1705,8 @@ events:
         	/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/lib/swift
         Framework search paths:
         	/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks
-        /usr/bin/c++  -arch arm64  -v -Wl,-v CMakeFiles/cmTC_f1fcd.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_f1fcd
+        /usr/bin/c++  -arch arm64  -v -Wl,-v CMakeFiles/cmTC_d6624.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_d6624
+        gmake[1]: Leaving directory '/Users/a0000399/Projects/bankVision/build/CMakeFiles/CMakeScratch/TryCompile-mqtI5Y'
         
       exitCode: 0
   -
@@ -1890,19 +1752,20 @@ events:
       Parsed CXX implicit link information:
         link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
         linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)))("|,| |$)]
-        ignore line: [Change Dir: '/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/CMakeScratch/TryCompile-Dogxmu']
+        ignore line: [Change Dir: '/Users/a0000399/Projects/bankVision/build/CMakeFiles/CMakeScratch/TryCompile-mqtI5Y']
         ignore line: []
-        ignore line: [Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_f1fcd/fast]
-        ignore line: [/Library/Developer/CommandLineTools/usr/bin/make  -f CMakeFiles/cmTC_f1fcd.dir/build.make CMakeFiles/cmTC_f1fcd.dir/build]
-        ignore line: [Building CXX object CMakeFiles/cmTC_f1fcd.dir/CMakeCXXCompilerABI.cpp.o]
-        ignore line: [/usr/bin/c++   -arch arm64   -v -Wl -v -MD -MT CMakeFiles/cmTC_f1fcd.dir/CMakeCXXCompilerABI.cpp.o -MF CMakeFiles/cmTC_f1fcd.dir/CMakeCXXCompilerABI.cpp.o.d -o CMakeFiles/cmTC_f1fcd.dir/CMakeCXXCompilerABI.cpp.o -c /opt/homebrew/share/cmake/Modules/CMakeCXXCompilerABI.cpp]
+        ignore line: [Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /opt/homebrew/bin/gmake -f Makefile cmTC_d6624/fast]
+        ignore line: [/opt/homebrew/bin/gmake  -f CMakeFiles/cmTC_d6624.dir/build.make CMakeFiles/cmTC_d6624.dir/build]
+        ignore line: [gmake[1]: Entering directory '/Users/a0000399/Projects/bankVision/build/CMakeFiles/CMakeScratch/TryCompile-mqtI5Y']
+        ignore line: [Building CXX object CMakeFiles/cmTC_d6624.dir/CMakeCXXCompilerABI.cpp.o]
+        ignore line: [/usr/bin/c++   -arch arm64   -v -Wl -v -MD -MT CMakeFiles/cmTC_d6624.dir/CMakeCXXCompilerABI.cpp.o -MF CMakeFiles/cmTC_d6624.dir/CMakeCXXCompilerABI.cpp.o.d -o CMakeFiles/cmTC_d6624.dir/CMakeCXXCompilerABI.cpp.o -c /opt/homebrew/share/cmake/Modules/CMakeCXXCompilerABI.cpp]
         ignore line: [Apple clang version 17.0.0 (clang-1700.6.4.2)]
         ignore line: [Target: arm64-apple-darwin25.5.0]
         ignore line: [Thread model: posix]
         ignore line: [InstalledDir: /Library/Developer/CommandLineTools/usr/bin]
         ignore line: [clang++: warning: -Wl -v: 'linker' input unused [-Wunused-command-line-argument]]
         ignore line: [ignoring nonexistent directory "/Library/Developer/CommandLineTools/usr/bin/../include/c++/v1"]
-        ignore line: [ "/Library/Developer/CommandLineTools/usr/bin/clang" -cc1 -triple arm64-apple-macosx26.0.0 -Wundef-prefix=TARGET_OS_ -Wdeprecated-objc-isa-usage -Werror=deprecated-objc-isa-usage -Werror=implicit-function-declaration -emit-obj -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCXXCompilerABI.cpp -mrelocation-model pic -pic-level 2 -mframe-pointer=non-leaf -fno-strict-return -ffp-contract=on -fno-rounding-math -funwind-tables=1 -fobjc-msgsend-selector-stubs -target-sdk-version=26.2 -fvisibility-inlines-hidden-static-local-var -fdefine-target-os-macros -fno-assume-unique-vtables -fno-modulemap-allow-subdirectory-search -target-cpu apple-m1 -target-feature +zcm -target-feature +zcz -target-feature +v8.5a -target-feature +aes -target-feature +altnzcv -target-feature +ccdp -target-feature +complxnum -target-feature +crc -target-feature +dotprod -target-feature +fp-armv8 -target-feature +fp16fml -target-feature +fptoint -target-feature +fullfp16 -target-feature +jsconv -target-feature +lse -target-feature +neon -target-feature +pauth -target-feature +perfmon -target-feature +predres -target-feature +ras -target-feature +rcpc -target-feature +rdm -target-feature +sb -target-feature +sha2 -target-feature +sha3 -target-feature +specrestrict -target-feature +ssbs -target-abi darwinpcs -debugger-tuning=lldb -fdebug-compilation-dir=/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/CMakeScratch/TryCompile-Dogxmu -target-linker-version 1230.1 -v -fcoverage-compilation-dir=/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/CMakeScratch/TryCompile-Dogxmu -resource-dir /Library/Developer/CommandLineTools/usr/lib/clang/17 -dependency-file CMakeFiles/cmTC_f1fcd.dir/CMakeCXXCompilerABI.cpp.o.d -skip-unused-modulemap-deps -MT CMakeFiles/cmTC_f1fcd.dir/CMakeCXXCompilerABI.cpp.o -sys-header-deps -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -I/usr/local/include -internal-isystem /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1 -internal-isystem /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/local/include -internal-isystem /Library/Developer/CommandLineTools/usr/lib/clang/17/include -internal-externc-isystem /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include -internal-externc-isystem /Library/Developer/CommandLineTools/usr/include -internal-iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks -internal-iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/SubFrameworks -internal-iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/Library/Frameworks -Wno-reorder-init-list -Wno-implicit-int-float-conversion -Wno-c99-designator -Wno-final-dtor-non-final-class -Wno-extra-semi-stmt -Wno-misleading-indentation -Wno-quoted-include-in-framework-header -Wno-implicit-fallthrough -Wno-enum-enum-conversion -Wno-enum-float-conversion -Wno-elaborated-enum-base -fdeprecated-macro -ferror-limit 19 -stack-protector 1 -fstack-check -mdarwin-stkchk-strong-link -fblocks -fencode-extended-block-signature -fregister-global-dtors-with-atexit -fgnuc-version=4.2.1 -fno-cxx-modules -fskip-odr-check-in-gmf -fcxx-exceptions -fexceptions -fmax-type-align=16 -fcommon -clang-vendor-feature=+disableNonDependentMemberExprInCurrentInstantiation -fno-odr-hash-protocols -clang-vendor-feature=+enableAggressiveVLAFolding -clang-vendor-feature=+revert09abecef7bbf -clang-vendor-feature=+thisNoAlignAttr -clang-vendor-feature=+thisNoNullAttr -clang-vendor-feature=+disableAtImportPrivateFrameworkInImplementationError -D__GCC_HAVE_DWARF2_CFI_ASM=1 -o CMakeFiles/cmTC_f1fcd.dir/CMakeCXXCompilerABI.cpp.o -x c++ /opt/homebrew/share/cmake/Modules/CMakeCXXCompilerABI.cpp]
+        ignore line: [ "/Library/Developer/CommandLineTools/usr/bin/clang" -cc1 -triple arm64-apple-macosx26.0.0 -Wundef-prefix=TARGET_OS_ -Wdeprecated-objc-isa-usage -Werror=deprecated-objc-isa-usage -Werror=implicit-function-declaration -emit-obj -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCXXCompilerABI.cpp -mrelocation-model pic -pic-level 2 -mframe-pointer=non-leaf -fno-strict-return -ffp-contract=on -fno-rounding-math -funwind-tables=1 -fobjc-msgsend-selector-stubs -target-sdk-version=26.2 -fvisibility-inlines-hidden-static-local-var -fdefine-target-os-macros -fno-assume-unique-vtables -fno-modulemap-allow-subdirectory-search -target-cpu apple-m1 -target-feature +zcm -target-feature +zcz -target-feature +v8.5a -target-feature +aes -target-feature +altnzcv -target-feature +ccdp -target-feature +complxnum -target-feature +crc -target-feature +dotprod -target-feature +fp-armv8 -target-feature +fp16fml -target-feature +fptoint -target-feature +fullfp16 -target-feature +jsconv -target-feature +lse -target-feature +neon -target-feature +pauth -target-feature +perfmon -target-feature +predres -target-feature +ras -target-feature +rcpc -target-feature +rdm -target-feature +sb -target-feature +sha2 -target-feature +sha3 -target-feature +specrestrict -target-feature +ssbs -target-abi darwinpcs -debugger-tuning=lldb -fdebug-compilation-dir=/Users/a0000399/Projects/bankVision/build/CMakeFiles/CMakeScratch/TryCompile-mqtI5Y -target-linker-version 1230.1 -v -fcoverage-compilation-dir=/Users/a0000399/Projects/bankVision/build/CMakeFiles/CMakeScratch/TryCompile-mqtI5Y -resource-dir /Library/Developer/CommandLineTools/usr/lib/clang/17 -dependency-file CMakeFiles/cmTC_d6624.dir/CMakeCXXCompilerABI.cpp.o.d -skip-unused-modulemap-deps -MT CMakeFiles/cmTC_d6624.dir/CMakeCXXCompilerABI.cpp.o -sys-header-deps -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -I/usr/local/include -internal-isystem /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1 -internal-isystem /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/local/include -internal-isystem /Library/Developer/CommandLineTools/usr/lib/clang/17/include -internal-externc-isystem /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include -internal-externc-isystem /Library/Developer/CommandLineTools/usr/include -internal-iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks -internal-iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/SubFrameworks -internal-iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/Library/Frameworks -Wno-reorder-init-list -Wno-implicit-int-float-conversion -Wno-c99-designator -Wno-final-dtor-non-final-class -Wno-extra-semi-stmt -Wno-misleading-indentation -Wno-quoted-include-in-framework-header -Wno-implicit-fallthrough -Wno-enum-enum-conversion -Wno-enum-float-conversion -Wno-elaborated-enum-base -fdeprecated-macro -ferror-limit 19 -stack-protector 1 -fstack-check -mdarwin-stkchk-strong-link -fblocks -fencode-extended-block-signature -fregister-global-dtors-with-atexit -fgnuc-version=4.2.1 -fno-cxx-modules -fskip-odr-check-in-gmf -fcxx-exceptions -fexceptions -fmax-type-align=16 -fcommon -clang-vendor-feature=+disableNonDependentMemberExprInCurrentInstantiation -fno-odr-hash-protocols -clang-vendor-feature=+enableAggressiveVLAFolding -clang-vendor-feature=+revert09abecef7bbf -clang-vendor-feature=+thisNoAlignAttr -clang-vendor-feature=+thisNoNullAttr -clang-vendor-feature=+disableAtImportPrivateFrameworkInImplementationError -D__GCC_HAVE_DWARF2_CFI_ASM=1 -o CMakeFiles/cmTC_d6624.dir/CMakeCXXCompilerABI.cpp.o -x c++ /opt/homebrew/share/cmake/Modules/CMakeCXXCompilerABI.cpp]
         ignore line: [clang -cc1 version 17.0.0 (clang-1700.6.4.2) default target arm64-apple-darwin25.5.0]
         ignore line: [ignoring nonexistent directory "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/local/include"]
         ignore line: [ignoring nonexistent directory "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/Library/Frameworks"]
@@ -1916,13 +1779,13 @@ events:
         ignore line: [ /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks (framework directory)]
         ignore line: [ /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/SubFrameworks (framework directory)]
         ignore line: [End of search list.]
-        ignore line: [Linking CXX executable cmTC_f1fcd]
-        ignore line: [/opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_f1fcd.dir/link.txt --verbose=1]
+        ignore line: [Linking CXX executable cmTC_d6624]
+        ignore line: [/opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_d6624.dir/link.txt --verbose=1]
         ignore line: [Apple clang version 17.0.0 (clang-1700.6.4.2)]
         ignore line: [Target: arm64-apple-darwin25.5.0]
         ignore line: [Thread model: posix]
         ignore line: [InstalledDir: /Library/Developer/CommandLineTools/usr/bin]
-        link line: [ "/Library/Developer/CommandLineTools/usr/bin/ld" -demangle -lto_library /Library/Developer/CommandLineTools/usr/lib/libLTO.dylib -dynamic -arch arm64 -platform_version macos 26.0.0 26.2 -syslibroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -mllvm -enable-linkonceodr-outlining -o cmTC_f1fcd -L/usr/local/lib -v CMakeFiles/cmTC_f1fcd.dir/CMakeCXXCompilerABI.cpp.o -lc++ -lSystem /Library/Developer/CommandLineTools/usr/lib/clang/17/lib/darwin/libclang_rt.osx.a]
+        link line: [ "/Library/Developer/CommandLineTools/usr/bin/ld" -demangle -lto_library /Library/Developer/CommandLineTools/usr/lib/libLTO.dylib -dynamic -arch arm64 -platform_version macos 26.0.0 26.2 -syslibroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -mllvm -enable-linkonceodr-outlining -o cmTC_d6624 -L/usr/local/lib -v CMakeFiles/cmTC_d6624.dir/CMakeCXXCompilerABI.cpp.o -lc++ -lSystem /Library/Developer/CommandLineTools/usr/lib/clang/17/lib/darwin/libclang_rt.osx.a]
           arg [/Library/Developer/CommandLineTools/usr/bin/ld] ==> ignore
           arg [-demangle] ==> ignore
           arg [-lto_library] ==> ignore, skip following value
@@ -1939,10 +1802,10 @@ events:
           arg [-mllvm] ==> ignore
           arg [-enable-linkonceodr-outlining] ==> ignore
           arg [-o] ==> ignore
-          arg [cmTC_f1fcd] ==> ignore
+          arg [cmTC_d6624] ==> ignore
           arg [-L/usr/local/lib] ==> dir [/usr/local/lib]
           arg [-v] ==> ignore
-          arg [CMakeFiles/cmTC_f1fcd.dir/CMakeCXXCompilerABI.cpp.o] ==> ignore
+          arg [CMakeFiles/cmTC_d6624.dir/CMakeCXXCompilerABI.cpp.o] ==> ignore
           arg [-lc++] ==> lib [c++]
           arg [-lSystem] ==> lib [System]
           arg [/Library/Developer/CommandLineTools/usr/lib/clang/17/lib/darwin/libclang_rt.osx.a] ==> lib [/Library/Developer/CommandLineTools/usr/lib/clang/17/lib/darwin/libclang_rt.osx.a]
@@ -1993,8 +1856,8 @@ events:
     checks:
       - "Performing Test CMAKE_HAVE_LIBC_PTHREAD"
     directories:
-      source: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/CMakeScratch/TryCompile-8hKNvk"
-      binary: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/CMakeScratch/TryCompile-8hKNvk"
+      source: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/CMakeScratch/TryCompile-2Rm7x9"
+      binary: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/CMakeScratch/TryCompile-2Rm7x9"
     cmakeVariables:
       CMAKE_CXX_STDLIB_MODULES_JSON: ""
       CMAKE_C_FLAGS: ""
@@ -2008,15 +1871,17 @@ events:
       variable: "CMAKE_HAVE_LIBC_PTHREAD"
       cached: true
       stdout: |
-        Change Dir: '/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/CMakeScratch/TryCompile-8hKNvk'
+        Change Dir: '/Users/a0000399/Projects/bankVision/build/CMakeFiles/CMakeScratch/TryCompile-2Rm7x9'
         
-        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_5d291/fast
-        /Library/Developer/CommandLineTools/usr/bin/make  -f CMakeFiles/cmTC_5d291.dir/build.make CMakeFiles/cmTC_5d291.dir/build
-        Building C object CMakeFiles/cmTC_5d291.dir/src.c.o
-        /usr/bin/cc -DCMAKE_HAVE_LIBC_PTHREAD  -arch arm64 -MD -MT CMakeFiles/cmTC_5d291.dir/src.c.o -MF CMakeFiles/cmTC_5d291.dir/src.c.o.d -o CMakeFiles/cmTC_5d291.dir/src.c.o -c /Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/CMakeScratch/TryCompile-8hKNvk/src.c
-        Linking C executable cmTC_5d291
-        /opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_5d291.dir/link.txt --verbose=1
-        /usr/bin/cc  -arch arm64 CMakeFiles/cmTC_5d291.dir/src.c.o -o cmTC_5d291
+        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /opt/homebrew/bin/gmake -f Makefile cmTC_be7b8/fast
+        /opt/homebrew/bin/gmake  -f CMakeFiles/cmTC_be7b8.dir/build.make CMakeFiles/cmTC_be7b8.dir/build
+        gmake[1]: Entering directory '/Users/a0000399/Projects/bankVision/build/CMakeFiles/CMakeScratch/TryCompile-2Rm7x9'
+        Building C object CMakeFiles/cmTC_be7b8.dir/src.c.o
+        /usr/bin/cc -DCMAKE_HAVE_LIBC_PTHREAD  -arch arm64 -MD -MT CMakeFiles/cmTC_be7b8.dir/src.c.o -MF CMakeFiles/cmTC_be7b8.dir/src.c.o.d -o CMakeFiles/cmTC_be7b8.dir/src.c.o -c /Users/a0000399/Projects/bankVision/build/CMakeFiles/CMakeScratch/TryCompile-2Rm7x9/src.c
+        Linking C executable cmTC_be7b8
+        /opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_be7b8.dir/link.txt --verbose=1
+        /usr/bin/cc  -arch arm64 CMakeFiles/cmTC_be7b8.dir/src.c.o -o cmTC_be7b8
+        gmake[1]: Leaving directory '/Users/a0000399/Projects/bankVision/build/CMakeFiles/CMakeScratch/TryCompile-2Rm7x9'
         
       exitCode: 0
   -
@@ -2035,8 +1900,8 @@ events:
     checks:
       - "Performing Test HAVE_STDATOMIC"
     directories:
-      source: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/CMakeScratch/TryCompile-DgHLW0"
-      binary: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/CMakeScratch/TryCompile-DgHLW0"
+      source: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/CMakeScratch/TryCompile-vhNvUz"
+      binary: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/CMakeScratch/TryCompile-vhNvUz"
     cmakeVariables:
       CMAKE_CXX_FLAGS: ""
       CMAKE_CXX_FLAGS_DEBUG: "-g"
@@ -2050,15 +1915,17 @@ events:
       variable: "HAVE_STDATOMIC"
       cached: true
       stdout: |
-        Change Dir: '/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/CMakeScratch/TryCompile-DgHLW0'
+        Change Dir: '/Users/a0000399/Projects/bankVision/build/CMakeFiles/CMakeScratch/TryCompile-vhNvUz'
         
-        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_aca94/fast
-        /Library/Developer/CommandLineTools/usr/bin/make  -f CMakeFiles/cmTC_aca94.dir/build.make CMakeFiles/cmTC_aca94.dir/build
-        Building CXX object CMakeFiles/cmTC_aca94.dir/src.cxx.o
-        /usr/bin/c++ -DHAVE_STDATOMIC  -std=gnu++17 -arch arm64 -MD -MT CMakeFiles/cmTC_aca94.dir/src.cxx.o -MF CMakeFiles/cmTC_aca94.dir/src.cxx.o.d -o CMakeFiles/cmTC_aca94.dir/src.cxx.o -c /Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/CMakeScratch/TryCompile-DgHLW0/src.cxx
-        Linking CXX executable cmTC_aca94
-        /opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_aca94.dir/link.txt --verbose=1
-        /usr/bin/c++  -arch arm64 CMakeFiles/cmTC_aca94.dir/src.cxx.o -o cmTC_aca94
+        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /opt/homebrew/bin/gmake -f Makefile cmTC_9af1f/fast
+        /opt/homebrew/bin/gmake  -f CMakeFiles/cmTC_9af1f.dir/build.make CMakeFiles/cmTC_9af1f.dir/build
+        gmake[1]: Entering directory '/Users/a0000399/Projects/bankVision/build/CMakeFiles/CMakeScratch/TryCompile-vhNvUz'
+        Building CXX object CMakeFiles/cmTC_9af1f.dir/src.cxx.o
+        /usr/bin/c++ -DHAVE_STDATOMIC  -std=gnu++17 -arch arm64 -MD -MT CMakeFiles/cmTC_9af1f.dir/src.cxx.o -MF CMakeFiles/cmTC_9af1f.dir/src.cxx.o.d -o CMakeFiles/cmTC_9af1f.dir/src.cxx.o -c /Users/a0000399/Projects/bankVision/build/CMakeFiles/CMakeScratch/TryCompile-vhNvUz/src.cxx
+        Linking CXX executable cmTC_9af1f
+        /opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_9af1f.dir/link.txt --verbose=1
+        /usr/bin/c++  -arch arm64 CMakeFiles/cmTC_9af1f.dir/src.cxx.o -o cmTC_9af1f
+        gmake[1]: Leaving directory '/Users/a0000399/Projects/bankVision/build/CMakeFiles/CMakeScratch/TryCompile-vhNvUz'
         
       exitCode: 0
   -
@@ -2112,35 +1979,35 @@ events:
         CMAKE_FIND_ROOT_PATH_MODE: "BOTH"
     candidates:
       -
-        path: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/pkgRedirects/Qt6CoreToolsConfig.cmake"
+        path: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/pkgRedirects/Qt6CoreToolsConfig.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/pkgRedirects/qt6coretools-config.cmake"
+        path: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/pkgRedirects/qt6coretools-config.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/pkgRedirects/lib64/cps/Qt6CoreTools.cps"
+        path: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/pkgRedirects/lib64/cps/Qt6CoreTools.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/pkgRedirects/lib64/cps/qt6coretools.cps"
+        path: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/pkgRedirects/lib64/cps/qt6coretools.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/pkgRedirects/lib/cps/Qt6CoreTools.cps"
+        path: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/pkgRedirects/lib/cps/Qt6CoreTools.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/pkgRedirects/lib/cps/qt6coretools.cps"
+        path: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/pkgRedirects/lib/cps/qt6coretools.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/pkgRedirects/share/cps/Qt6CoreTools.cps"
+        path: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/pkgRedirects/share/cps/Qt6CoreTools.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/pkgRedirects/share/cps/qt6coretools.cps"
+        path: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/pkgRedirects/share/cps/qt6coretools.cps"
         mode: "cps"
         reason: "no_exist"
       -
@@ -2240,38 +2107,6 @@ events:
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/a0000399/flutter/Qt6CoreToolsConfig.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/Users/a0000399/flutter/qt6coretools-config.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/Users/a0000399/flutter/lib64/cps/Qt6CoreTools.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/a0000399/flutter/lib64/cps/qt6coretools.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/a0000399/flutter/lib/cps/Qt6CoreTools.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/a0000399/flutter/lib/cps/qt6coretools.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/a0000399/flutter/share/cps/Qt6CoreTools.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/a0000399/flutter/share/cps/qt6coretools.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
         path: "/opt/homebrew/Qt6CoreToolsConfig.cmake"
         mode: "config"
         reason: "no_exist"
@@ -2312,7 +2147,6 @@ events:
         - "/opt/homebrew/opt/openjdk/bin"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
-        - "/Users/a0000399/flutter/bin/"
         - "/opt/homebrew/bin"
         - "/opt/homebrew/sbin"
         - "/Library/Frameworks/Python.framework/Versions/3.14/bin"
@@ -2329,13 +2163,10 @@ events:
         - "/Library/Apple/usr/bin"
         - "/Applications/VMware Fusion.app/Contents/Public"
         - "/Users/a0000399/flutter/bin"
-        - "/Users/a0000399/flutter/bin/"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/opt/homebrew/opt/openjdk/bin"
         - "/Users/a0000399/.local/bin"
-        - "/Users/a0000399/.vscode/extensions/vscjava.vscode-java-debug-0.59.0/bundled/scripts/noConfigScripts"
-        - "/Users/a0000399/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts"
         - "/Users/a0000399/.local/bin"
       CMAKE_INSTALL_PREFIX: "/usr/local"
       CMAKE_SYSTEM_PREFIX_PATH:
@@ -2387,7 +2218,6 @@ events:
       - "/opt/homebrew/opt/openjdk/bin/"
       - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/"
       - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli/"
-      - "/Users/a0000399/flutter/bin/"
       - "/opt/homebrew/sbin/"
       - "/Library/Frameworks/Python.framework/Versions/3.14/bin/"
       - "/usr/local/bin/"
@@ -2402,9 +2232,8 @@ events:
       - "/pkg/env/global/bin/"
       - "/Library/Apple/usr/bin/"
       - "/Applications/VMware Fusion.app/Contents/Public/"
+      - "/Users/a0000399/flutter/bin/"
       - "/Users/a0000399/.local/bin/"
-      - "/Users/a0000399/.vscode/extensions/vscjava.vscode-java-debug-0.59.0/bundled/scripts/noConfigScripts/"
-      - "/Users/a0000399/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/bin/"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/sbin/"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/"
@@ -2442,7 +2271,6 @@ events:
         - "/opt/homebrew/opt/openjdk/bin"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
-        - "/Users/a0000399/flutter/bin/"
         - "/opt/homebrew/bin"
         - "/opt/homebrew/sbin"
         - "/Library/Frameworks/Python.framework/Versions/3.14/bin"
@@ -2459,13 +2287,10 @@ events:
         - "/Library/Apple/usr/bin"
         - "/Applications/VMware Fusion.app/Contents/Public"
         - "/Users/a0000399/flutter/bin"
-        - "/Users/a0000399/flutter/bin/"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/opt/homebrew/opt/openjdk/bin"
         - "/Users/a0000399/.local/bin"
-        - "/Users/a0000399/.vscode/extensions/vscjava.vscode-java-debug-0.59.0/bundled/scripts/noConfigScripts"
-        - "/Users/a0000399/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts"
         - "/Users/a0000399/.local/bin"
       CMAKE_INSTALL_PREFIX: "/usr/local"
       CMAKE_SYSTEM_PREFIX_PATH:
@@ -2529,35 +2354,35 @@ events:
         CMAKE_FIND_ROOT_PATH_MODE: "BOTH"
     candidates:
       -
-        path: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/pkgRedirects/Qt6CoreConfig.cmake"
+        path: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/pkgRedirects/Qt6CoreConfig.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/pkgRedirects/qt6core-config.cmake"
+        path: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/pkgRedirects/qt6core-config.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/pkgRedirects/lib64/cps/Qt6Core.cps"
+        path: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/pkgRedirects/lib64/cps/Qt6Core.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/pkgRedirects/lib64/cps/qt6core.cps"
+        path: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/pkgRedirects/lib64/cps/qt6core.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/pkgRedirects/lib/cps/Qt6Core.cps"
+        path: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/pkgRedirects/lib/cps/Qt6Core.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/pkgRedirects/lib/cps/qt6core.cps"
+        path: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/pkgRedirects/lib/cps/qt6core.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/pkgRedirects/share/cps/Qt6Core.cps"
+        path: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/pkgRedirects/share/cps/Qt6Core.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/pkgRedirects/share/cps/qt6core.cps"
+        path: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/pkgRedirects/share/cps/qt6core.cps"
         mode: "cps"
         reason: "no_exist"
       -
@@ -2609,7 +2434,6 @@ events:
         - "/opt/homebrew/opt/openjdk/bin"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
-        - "/Users/a0000399/flutter/bin/"
         - "/opt/homebrew/bin"
         - "/opt/homebrew/sbin"
         - "/Library/Frameworks/Python.framework/Versions/3.14/bin"
@@ -2626,13 +2450,10 @@ events:
         - "/Library/Apple/usr/bin"
         - "/Applications/VMware Fusion.app/Contents/Public"
         - "/Users/a0000399/flutter/bin"
-        - "/Users/a0000399/flutter/bin/"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/opt/homebrew/opt/openjdk/bin"
         - "/Users/a0000399/.local/bin"
-        - "/Users/a0000399/.vscode/extensions/vscjava.vscode-java-debug-0.59.0/bundled/scripts/noConfigScripts"
-        - "/Users/a0000399/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts"
         - "/Users/a0000399/.local/bin"
       CMAKE_INSTALL_PREFIX: "/usr/local"
       CMAKE_SYSTEM_PREFIX_PATH:
@@ -2688,7 +2509,6 @@ events:
       - "/opt/homebrew/opt/openjdk/bin/"
       - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/"
       - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli/"
-      - "/Users/a0000399/flutter/bin/"
       - "/opt/homebrew/bin/"
       - "/opt/homebrew/sbin/"
       - "/Library/Frameworks/Python.framework/Versions/3.14/bin/"
@@ -2699,9 +2519,8 @@ events:
       - "/usr/sbin/"
       - "/sbin/"
       - "/Library/Apple/usr/bin/"
+      - "/Users/a0000399/flutter/bin/"
       - "/Users/a0000399/.local/bin/"
-      - "/Users/a0000399/.vscode/extensions/vscjava.vscode-java-debug-0.59.0/bundled/scripts/noConfigScripts/"
-      - "/Users/a0000399/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/lib/"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/"
       - "/opt/homebrew/lib/"
@@ -2721,7 +2540,6 @@ events:
         - "/opt/homebrew/opt/openjdk/bin"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
-        - "/Users/a0000399/flutter/bin/"
         - "/opt/homebrew/bin"
         - "/opt/homebrew/sbin"
         - "/Library/Frameworks/Python.framework/Versions/3.14/bin"
@@ -2738,13 +2556,10 @@ events:
         - "/Library/Apple/usr/bin"
         - "/Applications/VMware Fusion.app/Contents/Public"
         - "/Users/a0000399/flutter/bin"
-        - "/Users/a0000399/flutter/bin/"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/opt/homebrew/opt/openjdk/bin"
         - "/Users/a0000399/.local/bin"
-        - "/Users/a0000399/.vscode/extensions/vscjava.vscode-java-debug-0.59.0/bundled/scripts/noConfigScripts"
-        - "/Users/a0000399/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts"
         - "/Users/a0000399/.local/bin"
       CMAKE_INSTALL_PREFIX: "/usr/local"
       CMAKE_SYSTEM_PREFIX_PATH:
@@ -2802,7 +2617,6 @@ events:
       - "/opt/homebrew/opt/openjdk/bin/"
       - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/"
       - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli/"
-      - "/Users/a0000399/flutter/bin/"
       - "/opt/homebrew/bin/"
       - "/opt/homebrew/sbin/"
       - "/Library/Frameworks/Python.framework/Versions/3.14/bin/"
@@ -2813,9 +2627,8 @@ events:
       - "/usr/sbin/"
       - "/sbin/"
       - "/Library/Apple/usr/bin/"
+      - "/Users/a0000399/flutter/bin/"
       - "/Users/a0000399/.local/bin/"
-      - "/Users/a0000399/.vscode/extensions/vscjava.vscode-java-debug-0.59.0/bundled/scripts/noConfigScripts/"
-      - "/Users/a0000399/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/lib/"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/"
       - "/opt/homebrew/lib/"
@@ -2835,7 +2648,6 @@ events:
         - "/opt/homebrew/opt/openjdk/bin"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
-        - "/Users/a0000399/flutter/bin/"
         - "/opt/homebrew/bin"
         - "/opt/homebrew/sbin"
         - "/Library/Frameworks/Python.framework/Versions/3.14/bin"
@@ -2852,13 +2664,10 @@ events:
         - "/Library/Apple/usr/bin"
         - "/Applications/VMware Fusion.app/Contents/Public"
         - "/Users/a0000399/flutter/bin"
-        - "/Users/a0000399/flutter/bin/"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/opt/homebrew/opt/openjdk/bin"
         - "/Users/a0000399/.local/bin"
-        - "/Users/a0000399/.vscode/extensions/vscjava.vscode-java-debug-0.59.0/bundled/scripts/noConfigScripts"
-        - "/Users/a0000399/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts"
         - "/Users/a0000399/.local/bin"
       CMAKE_INSTALL_PREFIX: "/usr/local"
       CMAKE_SYSTEM_PREFIX_PATH:
@@ -2916,7 +2725,6 @@ events:
       - "/opt/homebrew/opt/openjdk/bin/"
       - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/"
       - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli/"
-      - "/Users/a0000399/flutter/bin/"
       - "/opt/homebrew/bin/"
       - "/opt/homebrew/sbin/"
       - "/Library/Frameworks/Python.framework/Versions/3.14/bin/"
@@ -2932,9 +2740,8 @@ events:
       - "/pkg/env/global/bin/"
       - "/Library/Apple/usr/bin/"
       - "/Applications/VMware Fusion.app/Contents/Public/"
+      - "/Users/a0000399/flutter/bin/"
       - "/Users/a0000399/.local/bin/"
-      - "/Users/a0000399/.vscode/extensions/vscjava.vscode-java-debug-0.59.0/bundled/scripts/noConfigScripts/"
-      - "/Users/a0000399/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/"
       - "/opt/homebrew/include/"
@@ -2967,7 +2774,6 @@ events:
       - "/opt/homebrew/opt/openjdk/bin/OpenGL.framework/Headers/gl.h"
       - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/OpenGL.framework/Headers/gl.h"
       - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli/OpenGL.framework/Headers/gl.h"
-      - "/Users/a0000399/flutter/bin/OpenGL.framework/Headers/gl.h"
       - "/opt/homebrew/bin/OpenGL.framework/Headers/gl.h"
       - "/opt/homebrew/sbin/OpenGL.framework/Headers/gl.h"
       - "/Library/Frameworks/Python.framework/Versions/3.14/bin/OpenGL.framework/Headers/gl.h"
@@ -2983,9 +2789,8 @@ events:
       - "/pkg/env/global/bin/OpenGL.framework/Headers/gl.h"
       - "/Library/Apple/usr/bin/OpenGL.framework/Headers/gl.h"
       - "/Applications/VMware Fusion.app/Contents/Public/OpenGL.framework/Headers/gl.h"
+      - "/Users/a0000399/flutter/bin/OpenGL.framework/Headers/gl.h"
       - "/Users/a0000399/.local/bin/OpenGL.framework/Headers/gl.h"
-      - "/Users/a0000399/.vscode/extensions/vscjava.vscode-java-debug-0.59.0/bundled/scripts/noConfigScripts/OpenGL.framework/Headers/gl.h"
-      - "/Users/a0000399/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/OpenGL.framework/Headers/gl.h"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/OpenGL.framework/Headers/gl.h"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/OpenGL.framework/Headers/gl.h"
       - "/opt/homebrew/include/OpenGL.framework/Headers/gl.h"
@@ -3015,7 +2820,6 @@ events:
         - "/opt/homebrew/opt/openjdk/bin"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
-        - "/Users/a0000399/flutter/bin/"
         - "/opt/homebrew/bin"
         - "/opt/homebrew/sbin"
         - "/Library/Frameworks/Python.framework/Versions/3.14/bin"
@@ -3032,13 +2836,10 @@ events:
         - "/Library/Apple/usr/bin"
         - "/Applications/VMware Fusion.app/Contents/Public"
         - "/Users/a0000399/flutter/bin"
-        - "/Users/a0000399/flutter/bin/"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/opt/homebrew/opt/openjdk/bin"
         - "/Users/a0000399/.local/bin"
-        - "/Users/a0000399/.vscode/extensions/vscjava.vscode-java-debug-0.59.0/bundled/scripts/noConfigScripts"
-        - "/Users/a0000399/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts"
         - "/Users/a0000399/.local/bin"
       CMAKE_INSTALL_PREFIX: "/usr/local"
       CMAKE_SYSTEM_PREFIX_PATH:
@@ -3096,7 +2897,6 @@ events:
       - "/opt/homebrew/opt/openjdk/bin/"
       - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/"
       - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli/"
-      - "/Users/a0000399/flutter/bin/"
       - "/opt/homebrew/bin/"
       - "/opt/homebrew/sbin/"
       - "/Library/Frameworks/Python.framework/Versions/3.14/bin/"
@@ -3112,9 +2912,8 @@ events:
       - "/pkg/env/global/bin/"
       - "/Library/Apple/usr/bin/"
       - "/Applications/VMware Fusion.app/Contents/Public/"
+      - "/Users/a0000399/flutter/bin/"
       - "/Users/a0000399/.local/bin/"
-      - "/Users/a0000399/.vscode/extensions/vscjava.vscode-java-debug-0.59.0/bundled/scripts/noConfigScripts/"
-      - "/Users/a0000399/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/"
       - "/opt/homebrew/include/"
@@ -3147,7 +2946,6 @@ events:
       - "/opt/homebrew/opt/openjdk/bin/OpenGL.framework/Headers/glu.h"
       - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/OpenGL.framework/Headers/glu.h"
       - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli/OpenGL.framework/Headers/glu.h"
-      - "/Users/a0000399/flutter/bin/OpenGL.framework/Headers/glu.h"
       - "/opt/homebrew/bin/OpenGL.framework/Headers/glu.h"
       - "/opt/homebrew/sbin/OpenGL.framework/Headers/glu.h"
       - "/Library/Frameworks/Python.framework/Versions/3.14/bin/OpenGL.framework/Headers/glu.h"
@@ -3163,9 +2961,8 @@ events:
       - "/pkg/env/global/bin/OpenGL.framework/Headers/glu.h"
       - "/Library/Apple/usr/bin/OpenGL.framework/Headers/glu.h"
       - "/Applications/VMware Fusion.app/Contents/Public/OpenGL.framework/Headers/glu.h"
+      - "/Users/a0000399/flutter/bin/OpenGL.framework/Headers/glu.h"
       - "/Users/a0000399/.local/bin/OpenGL.framework/Headers/glu.h"
-      - "/Users/a0000399/.vscode/extensions/vscjava.vscode-java-debug-0.59.0/bundled/scripts/noConfigScripts/OpenGL.framework/Headers/glu.h"
-      - "/Users/a0000399/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/OpenGL.framework/Headers/glu.h"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/OpenGL.framework/Headers/glu.h"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/OpenGL.framework/Headers/glu.h"
       - "/opt/homebrew/include/OpenGL.framework/Headers/glu.h"
@@ -3195,7 +2992,6 @@ events:
         - "/opt/homebrew/opt/openjdk/bin"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
-        - "/Users/a0000399/flutter/bin/"
         - "/opt/homebrew/bin"
         - "/opt/homebrew/sbin"
         - "/Library/Frameworks/Python.framework/Versions/3.14/bin"
@@ -3212,13 +3008,10 @@ events:
         - "/Library/Apple/usr/bin"
         - "/Applications/VMware Fusion.app/Contents/Public"
         - "/Users/a0000399/flutter/bin"
-        - "/Users/a0000399/flutter/bin/"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/opt/homebrew/opt/openjdk/bin"
         - "/Users/a0000399/.local/bin"
-        - "/Users/a0000399/.vscode/extensions/vscjava.vscode-java-debug-0.59.0/bundled/scripts/noConfigScripts"
-        - "/Users/a0000399/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts"
         - "/Users/a0000399/.local/bin"
       CMAKE_INSTALL_PREFIX: "/usr/local"
       CMAKE_SYSTEM_PREFIX_PATH:
@@ -3273,7 +3066,6 @@ events:
       - "/opt/homebrew/opt/openjdk/bin/"
       - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/"
       - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli/"
-      - "/Users/a0000399/flutter/bin/"
       - "/opt/homebrew/bin/"
       - "/opt/homebrew/sbin/"
       - "/Library/Frameworks/Python.framework/Versions/3.14/bin/"
@@ -3289,9 +3081,8 @@ events:
       - "/pkg/env/global/bin/"
       - "/Library/Apple/usr/bin/"
       - "/Applications/VMware Fusion.app/Contents/Public/"
+      - "/Users/a0000399/flutter/bin/"
       - "/Users/a0000399/.local/bin/"
-      - "/Users/a0000399/.vscode/extensions/vscjava.vscode-java-debug-0.59.0/bundled/scripts/noConfigScripts/"
-      - "/Users/a0000399/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/"
       - "/opt/homebrew/include/"
@@ -3324,7 +3115,6 @@ events:
       - "/opt/homebrew/opt/openjdk/bin/vulkan.framework/Headers/vulkan.h"
       - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/vulkan.framework/Headers/vulkan.h"
       - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli/vulkan.framework/Headers/vulkan.h"
-      - "/Users/a0000399/flutter/bin/vulkan.framework/Headers/vulkan.h"
       - "/opt/homebrew/bin/vulkan.framework/Headers/vulkan.h"
       - "/opt/homebrew/sbin/vulkan.framework/Headers/vulkan.h"
       - "/Library/Frameworks/Python.framework/Versions/3.14/bin/vulkan.framework/Headers/vulkan.h"
@@ -3340,9 +3130,8 @@ events:
       - "/pkg/env/global/bin/vulkan.framework/Headers/vulkan.h"
       - "/Library/Apple/usr/bin/vulkan.framework/Headers/vulkan.h"
       - "/Applications/VMware Fusion.app/Contents/Public/vulkan.framework/Headers/vulkan.h"
+      - "/Users/a0000399/flutter/bin/vulkan.framework/Headers/vulkan.h"
       - "/Users/a0000399/.local/bin/vulkan.framework/Headers/vulkan.h"
-      - "/Users/a0000399/.vscode/extensions/vscjava.vscode-java-debug-0.59.0/bundled/scripts/noConfigScripts/vulkan.framework/Headers/vulkan.h"
-      - "/Users/a0000399/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/vulkan.framework/Headers/vulkan.h"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/vulkan.framework/Headers/vulkan.h"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/vulkan.framework/Headers/vulkan.h"
       - "/opt/homebrew/include/vulkan.framework/Headers/vulkan.h"
@@ -3374,7 +3163,6 @@ events:
       - "/opt/homebrew/opt/openjdk/bin/vulkan/vulkan.h"
       - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/vulkan/vulkan.h"
       - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli/vulkan/vulkan.h"
-      - "/Users/a0000399/flutter/bin/vulkan/vulkan.h"
       - "/opt/homebrew/bin/vulkan/vulkan.h"
       - "/opt/homebrew/sbin/vulkan/vulkan.h"
       - "/Library/Frameworks/Python.framework/Versions/3.14/bin/vulkan/vulkan.h"
@@ -3390,9 +3178,8 @@ events:
       - "/pkg/env/global/bin/vulkan/vulkan.h"
       - "/Library/Apple/usr/bin/vulkan/vulkan.h"
       - "/Applications/VMware Fusion.app/Contents/Public/vulkan/vulkan.h"
+      - "/Users/a0000399/flutter/bin/vulkan/vulkan.h"
       - "/Users/a0000399/.local/bin/vulkan/vulkan.h"
-      - "/Users/a0000399/.vscode/extensions/vscjava.vscode-java-debug-0.59.0/bundled/scripts/noConfigScripts/vulkan/vulkan.h"
-      - "/Users/a0000399/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/vulkan/vulkan.h"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/vulkan/vulkan.h"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/vulkan/vulkan.h"
       - "/opt/homebrew/include/vulkan/vulkan.h"
@@ -3427,7 +3214,6 @@ events:
         - "/opt/homebrew/opt/openjdk/bin"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
-        - "/Users/a0000399/flutter/bin/"
         - "/opt/homebrew/bin"
         - "/opt/homebrew/sbin"
         - "/Library/Frameworks/Python.framework/Versions/3.14/bin"
@@ -3444,13 +3230,10 @@ events:
         - "/Library/Apple/usr/bin"
         - "/Applications/VMware Fusion.app/Contents/Public"
         - "/Users/a0000399/flutter/bin"
-        - "/Users/a0000399/flutter/bin/"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/opt/homebrew/opt/openjdk/bin"
         - "/Users/a0000399/.local/bin"
-        - "/Users/a0000399/.vscode/extensions/vscjava.vscode-java-debug-0.59.0/bundled/scripts/noConfigScripts"
-        - "/Users/a0000399/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts"
         - "/Users/a0000399/.local/bin"
       CMAKE_INSTALL_PREFIX: "/usr/local"
       CMAKE_SYSTEM_PREFIX_PATH:
@@ -3505,7 +3288,6 @@ events:
       - "/opt/homebrew/opt/openjdk/bin/"
       - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/"
       - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli/"
-      - "/Users/a0000399/flutter/bin/"
       - "/opt/homebrew/bin/"
       - "/opt/homebrew/sbin/"
       - "/Library/Frameworks/Python.framework/Versions/3.14/bin/"
@@ -3516,9 +3298,8 @@ events:
       - "/usr/sbin/"
       - "/sbin/"
       - "/Library/Apple/usr/bin/"
+      - "/Users/a0000399/flutter/bin/"
       - "/Users/a0000399/.local/bin/"
-      - "/Users/a0000399/.vscode/extensions/vscjava.vscode-java-debug-0.59.0/bundled/scripts/noConfigScripts/"
-      - "/Users/a0000399/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/lib/"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/"
       - "/opt/homebrew/lib/"
@@ -3536,7 +3317,6 @@ events:
       - "/opt/homebrew/opt/openjdk/bin/"
       - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/"
       - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli/"
-      - "/Users/a0000399/flutter/bin/"
       - "/opt/homebrew/bin/"
       - "/opt/homebrew/sbin/"
       - "/Library/Frameworks/Python.framework/Versions/3.14/bin/"
@@ -3547,9 +3327,8 @@ events:
       - "/usr/sbin/"
       - "/sbin/"
       - "/Library/Apple/usr/bin/"
+      - "/Users/a0000399/flutter/bin/"
       - "/Users/a0000399/.local/bin/"
-      - "/Users/a0000399/.vscode/extensions/vscjava.vscode-java-debug-0.59.0/bundled/scripts/noConfigScripts/"
-      - "/Users/a0000399/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/lib/"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/"
       - "/opt/homebrew/lib/"
@@ -3569,7 +3348,6 @@ events:
         - "/opt/homebrew/opt/openjdk/bin"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
-        - "/Users/a0000399/flutter/bin/"
         - "/opt/homebrew/bin"
         - "/opt/homebrew/sbin"
         - "/Library/Frameworks/Python.framework/Versions/3.14/bin"
@@ -3586,13 +3364,10 @@ events:
         - "/Library/Apple/usr/bin"
         - "/Applications/VMware Fusion.app/Contents/Public"
         - "/Users/a0000399/flutter/bin"
-        - "/Users/a0000399/flutter/bin/"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/opt/homebrew/opt/openjdk/bin"
         - "/Users/a0000399/.local/bin"
-        - "/Users/a0000399/.vscode/extensions/vscjava.vscode-java-debug-0.59.0/bundled/scripts/noConfigScripts"
-        - "/Users/a0000399/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts"
         - "/Users/a0000399/.local/bin"
       CMAKE_INSTALL_PREFIX: "/usr/local"
       CMAKE_SYSTEM_PREFIX_PATH:
@@ -3647,7 +3422,6 @@ events:
       - "/opt/homebrew/opt/openjdk/bin/"
       - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/"
       - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli/"
-      - "/Users/a0000399/flutter/bin/"
       - "/opt/homebrew/bin/"
       - "/opt/homebrew/sbin/"
       - "/Library/Frameworks/Python.framework/Versions/3.14/bin/"
@@ -3663,9 +3437,8 @@ events:
       - "/pkg/env/global/bin/"
       - "/Library/Apple/usr/bin/"
       - "/Applications/VMware Fusion.app/Contents/Public/"
+      - "/Users/a0000399/flutter/bin/"
       - "/Users/a0000399/.local/bin/"
-      - "/Users/a0000399/.vscode/extensions/vscjava.vscode-java-debug-0.59.0/bundled/scripts/noConfigScripts/"
-      - "/Users/a0000399/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/bin/"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/sbin/"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/"
@@ -3701,7 +3474,6 @@ events:
       - "/opt/homebrew/opt/openjdk/bin/glslc"
       - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/glslc"
       - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli/glslc"
-      - "/Users/a0000399/flutter/bin/glslc"
       - "/opt/homebrew/bin/glslc"
       - "/opt/homebrew/sbin/glslc"
       - "/Library/Frameworks/Python.framework/Versions/3.14/bin/glslc"
@@ -3717,9 +3489,8 @@ events:
       - "/pkg/env/global/bin/glslc"
       - "/Library/Apple/usr/bin/glslc"
       - "/Applications/VMware Fusion.app/Contents/Public/glslc"
+      - "/Users/a0000399/flutter/bin/glslc"
       - "/Users/a0000399/.local/bin/glslc"
-      - "/Users/a0000399/.vscode/extensions/vscjava.vscode-java-debug-0.59.0/bundled/scripts/noConfigScripts/glslc"
-      - "/Users/a0000399/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/glslc"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/bin/glslc"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/sbin/glslc"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/glslc"
@@ -3757,7 +3528,6 @@ events:
         - "/opt/homebrew/opt/openjdk/bin"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
-        - "/Users/a0000399/flutter/bin/"
         - "/opt/homebrew/bin"
         - "/opt/homebrew/sbin"
         - "/Library/Frameworks/Python.framework/Versions/3.14/bin"
@@ -3774,13 +3544,10 @@ events:
         - "/Library/Apple/usr/bin"
         - "/Applications/VMware Fusion.app/Contents/Public"
         - "/Users/a0000399/flutter/bin"
-        - "/Users/a0000399/flutter/bin/"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/opt/homebrew/opt/openjdk/bin"
         - "/Users/a0000399/.local/bin"
-        - "/Users/a0000399/.vscode/extensions/vscjava.vscode-java-debug-0.59.0/bundled/scripts/noConfigScripts"
-        - "/Users/a0000399/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts"
         - "/Users/a0000399/.local/bin"
       CMAKE_INSTALL_PREFIX: "/usr/local"
       CMAKE_SYSTEM_PREFIX_PATH:
@@ -3826,7 +3593,6 @@ events:
       - "/opt/homebrew/opt/openjdk/bin/"
       - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/"
       - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli/"
-      - "/Users/a0000399/flutter/bin/"
       - "/opt/homebrew/bin/"
       - "/opt/homebrew/sbin/"
       - "/Library/Frameworks/Python.framework/Versions/3.14/bin/"
@@ -3842,9 +3608,8 @@ events:
       - "/pkg/env/global/bin/"
       - "/Library/Apple/usr/bin/"
       - "/Applications/VMware Fusion.app/Contents/Public/"
+      - "/Users/a0000399/flutter/bin/"
       - "/Users/a0000399/.local/bin/"
-      - "/Users/a0000399/.vscode/extensions/vscjava.vscode-java-debug-0.59.0/bundled/scripts/noConfigScripts/"
-      - "/Users/a0000399/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/bin/"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/sbin/"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/"
@@ -3880,7 +3645,6 @@ events:
       - "/opt/homebrew/opt/openjdk/bin/glslangValidator"
       - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/glslangValidator"
       - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli/glslangValidator"
-      - "/Users/a0000399/flutter/bin/glslangValidator"
       - "/opt/homebrew/bin/glslangValidator"
       - "/opt/homebrew/sbin/glslangValidator"
       - "/Library/Frameworks/Python.framework/Versions/3.14/bin/glslangValidator"
@@ -3896,9 +3660,8 @@ events:
       - "/pkg/env/global/bin/glslangValidator"
       - "/Library/Apple/usr/bin/glslangValidator"
       - "/Applications/VMware Fusion.app/Contents/Public/glslangValidator"
+      - "/Users/a0000399/flutter/bin/glslangValidator"
       - "/Users/a0000399/.local/bin/glslangValidator"
-      - "/Users/a0000399/.vscode/extensions/vscjava.vscode-java-debug-0.59.0/bundled/scripts/noConfigScripts/glslangValidator"
-      - "/Users/a0000399/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/glslangValidator"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/bin/glslangValidator"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/sbin/glslangValidator"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/glslangValidator"
@@ -3936,7 +3699,6 @@ events:
         - "/opt/homebrew/opt/openjdk/bin"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
-        - "/Users/a0000399/flutter/bin/"
         - "/opt/homebrew/bin"
         - "/opt/homebrew/sbin"
         - "/Library/Frameworks/Python.framework/Versions/3.14/bin"
@@ -3953,13 +3715,10 @@ events:
         - "/Library/Apple/usr/bin"
         - "/Applications/VMware Fusion.app/Contents/Public"
         - "/Users/a0000399/flutter/bin"
-        - "/Users/a0000399/flutter/bin/"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/opt/homebrew/opt/openjdk/bin"
         - "/Users/a0000399/.local/bin"
-        - "/Users/a0000399/.vscode/extensions/vscjava.vscode-java-debug-0.59.0/bundled/scripts/noConfigScripts"
-        - "/Users/a0000399/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts"
         - "/Users/a0000399/.local/bin"
       CMAKE_INSTALL_PREFIX: "/usr/local"
       CMAKE_SYSTEM_PREFIX_PATH:
@@ -4029,35 +3788,35 @@ events:
         CMAKE_FIND_ROOT_PATH_MODE: "BOTH"
     candidates:
       -
-        path: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/pkgRedirects/Qt6GuiToolsConfig.cmake"
+        path: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/pkgRedirects/Qt6GuiToolsConfig.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/pkgRedirects/qt6guitools-config.cmake"
+        path: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/pkgRedirects/qt6guitools-config.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/pkgRedirects/lib64/cps/Qt6GuiTools.cps"
+        path: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/pkgRedirects/lib64/cps/Qt6GuiTools.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/pkgRedirects/lib64/cps/qt6guitools.cps"
+        path: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/pkgRedirects/lib64/cps/qt6guitools.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/pkgRedirects/lib/cps/Qt6GuiTools.cps"
+        path: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/pkgRedirects/lib/cps/Qt6GuiTools.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/pkgRedirects/lib/cps/qt6guitools.cps"
+        path: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/pkgRedirects/lib/cps/qt6guitools.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/pkgRedirects/share/cps/Qt6GuiTools.cps"
+        path: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/pkgRedirects/share/cps/Qt6GuiTools.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/pkgRedirects/share/cps/qt6guitools.cps"
+        path: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/pkgRedirects/share/cps/qt6guitools.cps"
         mode: "cps"
         reason: "no_exist"
       -
@@ -4157,38 +3916,6 @@ events:
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/a0000399/flutter/Qt6GuiToolsConfig.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/Users/a0000399/flutter/qt6guitools-config.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/Users/a0000399/flutter/lib64/cps/Qt6GuiTools.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/a0000399/flutter/lib64/cps/qt6guitools.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/a0000399/flutter/lib/cps/Qt6GuiTools.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/a0000399/flutter/lib/cps/qt6guitools.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/a0000399/flutter/share/cps/Qt6GuiTools.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/a0000399/flutter/share/cps/qt6guitools.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
         path: "/opt/homebrew/Qt6GuiToolsConfig.cmake"
         mode: "config"
         reason: "no_exist"
@@ -4229,7 +3956,6 @@ events:
         - "/opt/homebrew/opt/openjdk/bin"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
-        - "/Users/a0000399/flutter/bin/"
         - "/opt/homebrew/bin"
         - "/opt/homebrew/sbin"
         - "/Library/Frameworks/Python.framework/Versions/3.14/bin"
@@ -4246,13 +3972,10 @@ events:
         - "/Library/Apple/usr/bin"
         - "/Applications/VMware Fusion.app/Contents/Public"
         - "/Users/a0000399/flutter/bin"
-        - "/Users/a0000399/flutter/bin/"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/opt/homebrew/opt/openjdk/bin"
         - "/Users/a0000399/.local/bin"
-        - "/Users/a0000399/.vscode/extensions/vscjava.vscode-java-debug-0.59.0/bundled/scripts/noConfigScripts"
-        - "/Users/a0000399/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts"
         - "/Users/a0000399/.local/bin"
       CMAKE_INSTALL_PREFIX: "/usr/local"
       CMAKE_SYSTEM_PREFIX_PATH:
@@ -4334,35 +4057,35 @@ events:
         CMAKE_FIND_ROOT_PATH_MODE: "BOTH"
     candidates:
       -
-        path: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/pkgRedirects/Qt6DBusToolsConfig.cmake"
+        path: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/pkgRedirects/Qt6DBusToolsConfig.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/pkgRedirects/qt6dbustools-config.cmake"
+        path: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/pkgRedirects/qt6dbustools-config.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/pkgRedirects/lib64/cps/Qt6DBusTools.cps"
+        path: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/pkgRedirects/lib64/cps/Qt6DBusTools.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/pkgRedirects/lib64/cps/qt6dbustools.cps"
+        path: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/pkgRedirects/lib64/cps/qt6dbustools.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/pkgRedirects/lib/cps/Qt6DBusTools.cps"
+        path: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/pkgRedirects/lib/cps/Qt6DBusTools.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/pkgRedirects/lib/cps/qt6dbustools.cps"
+        path: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/pkgRedirects/lib/cps/qt6dbustools.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/pkgRedirects/share/cps/Qt6DBusTools.cps"
+        path: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/pkgRedirects/share/cps/Qt6DBusTools.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/pkgRedirects/share/cps/qt6dbustools.cps"
+        path: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/pkgRedirects/share/cps/qt6dbustools.cps"
         mode: "cps"
         reason: "no_exist"
       -
@@ -4462,38 +4185,6 @@ events:
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/a0000399/flutter/Qt6DBusToolsConfig.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/Users/a0000399/flutter/qt6dbustools-config.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/Users/a0000399/flutter/lib64/cps/Qt6DBusTools.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/a0000399/flutter/lib64/cps/qt6dbustools.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/a0000399/flutter/lib/cps/Qt6DBusTools.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/a0000399/flutter/lib/cps/qt6dbustools.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/a0000399/flutter/share/cps/Qt6DBusTools.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/a0000399/flutter/share/cps/qt6dbustools.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
         path: "/opt/homebrew/Qt6DBusToolsConfig.cmake"
         mode: "config"
         reason: "no_exist"
@@ -4534,7 +4225,6 @@ events:
         - "/opt/homebrew/opt/openjdk/bin"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
-        - "/Users/a0000399/flutter/bin/"
         - "/opt/homebrew/bin"
         - "/opt/homebrew/sbin"
         - "/Library/Frameworks/Python.framework/Versions/3.14/bin"
@@ -4551,13 +4241,10 @@ events:
         - "/Library/Apple/usr/bin"
         - "/Applications/VMware Fusion.app/Contents/Public"
         - "/Users/a0000399/flutter/bin"
-        - "/Users/a0000399/flutter/bin/"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/opt/homebrew/opt/openjdk/bin"
         - "/Users/a0000399/.local/bin"
-        - "/Users/a0000399/.vscode/extensions/vscjava.vscode-java-debug-0.59.0/bundled/scripts/noConfigScripts"
-        - "/Users/a0000399/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts"
         - "/Users/a0000399/.local/bin"
       CMAKE_INSTALL_PREFIX: "/usr/local"
       CMAKE_SYSTEM_PREFIX_PATH:
@@ -4636,35 +4323,35 @@ events:
         CMAKE_FIND_ROOT_PATH_MODE: "BOTH"
     candidates:
       -
-        path: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/pkgRedirects/Qt6DBusConfig.cmake"
+        path: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/pkgRedirects/Qt6DBusConfig.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/pkgRedirects/qt6dbus-config.cmake"
+        path: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/pkgRedirects/qt6dbus-config.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/pkgRedirects/lib64/cps/Qt6DBus.cps"
+        path: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/pkgRedirects/lib64/cps/Qt6DBus.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/pkgRedirects/lib64/cps/qt6dbus.cps"
+        path: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/pkgRedirects/lib64/cps/qt6dbus.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/pkgRedirects/lib/cps/Qt6DBus.cps"
+        path: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/pkgRedirects/lib/cps/Qt6DBus.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/pkgRedirects/lib/cps/qt6dbus.cps"
+        path: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/pkgRedirects/lib/cps/qt6dbus.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/pkgRedirects/share/cps/Qt6DBus.cps"
+        path: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/pkgRedirects/share/cps/Qt6DBus.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/pkgRedirects/share/cps/qt6dbus.cps"
+        path: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/pkgRedirects/share/cps/qt6dbus.cps"
         mode: "cps"
         reason: "no_exist"
       -
@@ -4700,7 +4387,6 @@ events:
         - "/opt/homebrew/opt/openjdk/bin"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
-        - "/Users/a0000399/flutter/bin/"
         - "/opt/homebrew/bin"
         - "/opt/homebrew/sbin"
         - "/Library/Frameworks/Python.framework/Versions/3.14/bin"
@@ -4717,13 +4403,10 @@ events:
         - "/Library/Apple/usr/bin"
         - "/Applications/VMware Fusion.app/Contents/Public"
         - "/Users/a0000399/flutter/bin"
-        - "/Users/a0000399/flutter/bin/"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/opt/homebrew/opt/openjdk/bin"
         - "/Users/a0000399/.local/bin"
-        - "/Users/a0000399/.vscode/extensions/vscjava.vscode-java-debug-0.59.0/bundled/scripts/noConfigScripts"
-        - "/Users/a0000399/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts"
         - "/Users/a0000399/.local/bin"
       CMAKE_INSTALL_PREFIX: "/usr/local"
       CMAKE_SYSTEM_PREFIX_PATH:
@@ -4794,35 +4477,35 @@ events:
         CMAKE_FIND_ROOT_PATH_MODE: "BOTH"
     candidates:
       -
-        path: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/pkgRedirects/Qt6GuiConfig.cmake"
+        path: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/pkgRedirects/Qt6GuiConfig.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/pkgRedirects/qt6gui-config.cmake"
+        path: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/pkgRedirects/qt6gui-config.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/pkgRedirects/lib64/cps/Qt6Gui.cps"
+        path: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/pkgRedirects/lib64/cps/Qt6Gui.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/pkgRedirects/lib64/cps/qt6gui.cps"
+        path: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/pkgRedirects/lib64/cps/qt6gui.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/pkgRedirects/lib/cps/Qt6Gui.cps"
+        path: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/pkgRedirects/lib/cps/Qt6Gui.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/pkgRedirects/lib/cps/qt6gui.cps"
+        path: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/pkgRedirects/lib/cps/qt6gui.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/pkgRedirects/share/cps/Qt6Gui.cps"
+        path: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/pkgRedirects/share/cps/Qt6Gui.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/pkgRedirects/share/cps/qt6gui.cps"
+        path: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/pkgRedirects/share/cps/qt6gui.cps"
         mode: "cps"
         reason: "no_exist"
       -
@@ -4858,7 +4541,6 @@ events:
         - "/opt/homebrew/opt/openjdk/bin"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
-        - "/Users/a0000399/flutter/bin/"
         - "/opt/homebrew/bin"
         - "/opt/homebrew/sbin"
         - "/Library/Frameworks/Python.framework/Versions/3.14/bin"
@@ -4875,13 +4557,10 @@ events:
         - "/Library/Apple/usr/bin"
         - "/Applications/VMware Fusion.app/Contents/Public"
         - "/Users/a0000399/flutter/bin"
-        - "/Users/a0000399/flutter/bin/"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/opt/homebrew/opt/openjdk/bin"
         - "/Users/a0000399/.local/bin"
-        - "/Users/a0000399/.vscode/extensions/vscjava.vscode-java-debug-0.59.0/bundled/scripts/noConfigScripts"
-        - "/Users/a0000399/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts"
         - "/Users/a0000399/.local/bin"
       CMAKE_INSTALL_PREFIX: "/usr/local"
       CMAKE_SYSTEM_PREFIX_PATH:
@@ -4958,35 +4637,35 @@ events:
         CMAKE_FIND_ROOT_PATH_MODE: "BOTH"
     candidates:
       -
-        path: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/pkgRedirects/Qt6WidgetsToolsConfig.cmake"
+        path: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/pkgRedirects/Qt6WidgetsToolsConfig.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/pkgRedirects/qt6widgetstools-config.cmake"
+        path: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/pkgRedirects/qt6widgetstools-config.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/pkgRedirects/lib64/cps/Qt6WidgetsTools.cps"
+        path: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/pkgRedirects/lib64/cps/Qt6WidgetsTools.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/pkgRedirects/lib64/cps/qt6widgetstools.cps"
+        path: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/pkgRedirects/lib64/cps/qt6widgetstools.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/pkgRedirects/lib/cps/Qt6WidgetsTools.cps"
+        path: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/pkgRedirects/lib/cps/Qt6WidgetsTools.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/pkgRedirects/lib/cps/qt6widgetstools.cps"
+        path: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/pkgRedirects/lib/cps/qt6widgetstools.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/pkgRedirects/share/cps/Qt6WidgetsTools.cps"
+        path: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/pkgRedirects/share/cps/Qt6WidgetsTools.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/pkgRedirects/share/cps/qt6widgetstools.cps"
+        path: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/pkgRedirects/share/cps/qt6widgetstools.cps"
         mode: "cps"
         reason: "no_exist"
       -
@@ -5086,38 +4765,6 @@ events:
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/a0000399/flutter/Qt6WidgetsToolsConfig.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/Users/a0000399/flutter/qt6widgetstools-config.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/Users/a0000399/flutter/lib64/cps/Qt6WidgetsTools.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/a0000399/flutter/lib64/cps/qt6widgetstools.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/a0000399/flutter/lib/cps/Qt6WidgetsTools.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/a0000399/flutter/lib/cps/qt6widgetstools.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/a0000399/flutter/share/cps/Qt6WidgetsTools.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/a0000399/flutter/share/cps/qt6widgetstools.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
         path: "/opt/homebrew/Qt6WidgetsToolsConfig.cmake"
         mode: "config"
         reason: "no_exist"
@@ -5158,7 +4805,6 @@ events:
         - "/opt/homebrew/opt/openjdk/bin"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
-        - "/Users/a0000399/flutter/bin/"
         - "/opt/homebrew/bin"
         - "/opt/homebrew/sbin"
         - "/Library/Frameworks/Python.framework/Versions/3.14/bin"
@@ -5175,13 +4821,10 @@ events:
         - "/Library/Apple/usr/bin"
         - "/Applications/VMware Fusion.app/Contents/Public"
         - "/Users/a0000399/flutter/bin"
-        - "/Users/a0000399/flutter/bin/"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/opt/homebrew/opt/openjdk/bin"
         - "/Users/a0000399/.local/bin"
-        - "/Users/a0000399/.vscode/extensions/vscjava.vscode-java-debug-0.59.0/bundled/scripts/noConfigScripts"
-        - "/Users/a0000399/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts"
         - "/Users/a0000399/.local/bin"
       CMAKE_INSTALL_PREFIX: "/usr/local"
       CMAKE_SYSTEM_PREFIX_PATH:
@@ -5252,35 +4895,35 @@ events:
         CMAKE_FIND_ROOT_PATH_MODE: "BOTH"
     candidates:
       -
-        path: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/pkgRedirects/Qt6WidgetsConfig.cmake"
+        path: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/pkgRedirects/Qt6WidgetsConfig.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/pkgRedirects/qt6widgets-config.cmake"
+        path: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/pkgRedirects/qt6widgets-config.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/pkgRedirects/lib64/cps/Qt6Widgets.cps"
+        path: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/pkgRedirects/lib64/cps/Qt6Widgets.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/pkgRedirects/lib64/cps/qt6widgets.cps"
+        path: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/pkgRedirects/lib64/cps/qt6widgets.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/pkgRedirects/lib/cps/Qt6Widgets.cps"
+        path: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/pkgRedirects/lib/cps/Qt6Widgets.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/pkgRedirects/lib/cps/qt6widgets.cps"
+        path: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/pkgRedirects/lib/cps/qt6widgets.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/pkgRedirects/share/cps/Qt6Widgets.cps"
+        path: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/pkgRedirects/share/cps/Qt6Widgets.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/pkgRedirects/share/cps/qt6widgets.cps"
+        path: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/pkgRedirects/share/cps/qt6widgets.cps"
         mode: "cps"
         reason: "no_exist"
       -
@@ -5316,7 +4959,6 @@ events:
         - "/opt/homebrew/opt/openjdk/bin"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
-        - "/Users/a0000399/flutter/bin/"
         - "/opt/homebrew/bin"
         - "/opt/homebrew/sbin"
         - "/Library/Frameworks/Python.framework/Versions/3.14/bin"
@@ -5333,13 +4975,10 @@ events:
         - "/Library/Apple/usr/bin"
         - "/Applications/VMware Fusion.app/Contents/Public"
         - "/Users/a0000399/flutter/bin"
-        - "/Users/a0000399/flutter/bin/"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/opt/homebrew/opt/openjdk/bin"
         - "/Users/a0000399/.local/bin"
-        - "/Users/a0000399/.vscode/extensions/vscjava.vscode-java-debug-0.59.0/bundled/scripts/noConfigScripts"
-        - "/Users/a0000399/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts"
         - "/Users/a0000399/.local/bin"
       CMAKE_INSTALL_PREFIX: "/usr/local"
       CMAKE_SYSTEM_PREFIX_PATH:
@@ -5410,35 +5049,35 @@ events:
         CMAKE_FIND_ROOT_PATH_MODE: "BOTH"
     candidates:
       -
-        path: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/pkgRedirects/Qt6SqlConfig.cmake"
+        path: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/pkgRedirects/Qt6SqlConfig.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/pkgRedirects/qt6sql-config.cmake"
+        path: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/pkgRedirects/qt6sql-config.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/pkgRedirects/lib64/cps/Qt6Sql.cps"
+        path: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/pkgRedirects/lib64/cps/Qt6Sql.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/pkgRedirects/lib64/cps/qt6sql.cps"
+        path: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/pkgRedirects/lib64/cps/qt6sql.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/pkgRedirects/lib/cps/Qt6Sql.cps"
+        path: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/pkgRedirects/lib/cps/Qt6Sql.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/pkgRedirects/lib/cps/qt6sql.cps"
+        path: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/pkgRedirects/lib/cps/qt6sql.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/pkgRedirects/share/cps/Qt6Sql.cps"
+        path: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/pkgRedirects/share/cps/Qt6Sql.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/pkgRedirects/share/cps/qt6sql.cps"
+        path: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/pkgRedirects/share/cps/qt6sql.cps"
         mode: "cps"
         reason: "no_exist"
       -
@@ -5466,7 +5105,6 @@ events:
         - "/opt/homebrew/opt/openjdk/bin"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
-        - "/Users/a0000399/flutter/bin/"
         - "/opt/homebrew/bin"
         - "/opt/homebrew/sbin"
         - "/Library/Frameworks/Python.framework/Versions/3.14/bin"
@@ -5483,13 +5121,10 @@ events:
         - "/Library/Apple/usr/bin"
         - "/Applications/VMware Fusion.app/Contents/Public"
         - "/Users/a0000399/flutter/bin"
-        - "/Users/a0000399/flutter/bin/"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/opt/homebrew/opt/openjdk/bin"
         - "/Users/a0000399/.local/bin"
-        - "/Users/a0000399/.vscode/extensions/vscjava.vscode-java-debug-0.59.0/bundled/scripts/noConfigScripts"
-        - "/Users/a0000399/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts"
         - "/Users/a0000399/.local/bin"
       CMAKE_INSTALL_PREFIX: "/usr/local"
       CMAKE_SYSTEM_PREFIX_PATH:
@@ -5568,35 +5203,35 @@ events:
         CMAKE_FIND_ROOT_PATH_MODE: "BOTH"
     candidates:
       -
-        path: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/pkgRedirects/Qt6OpenGLConfig.cmake"
+        path: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/pkgRedirects/Qt6OpenGLConfig.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/pkgRedirects/qt6opengl-config.cmake"
+        path: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/pkgRedirects/qt6opengl-config.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/pkgRedirects/lib64/cps/Qt6OpenGL.cps"
+        path: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/pkgRedirects/lib64/cps/Qt6OpenGL.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/pkgRedirects/lib64/cps/qt6opengl.cps"
+        path: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/pkgRedirects/lib64/cps/qt6opengl.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/pkgRedirects/lib/cps/Qt6OpenGL.cps"
+        path: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/pkgRedirects/lib/cps/Qt6OpenGL.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/pkgRedirects/lib/cps/qt6opengl.cps"
+        path: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/pkgRedirects/lib/cps/qt6opengl.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/pkgRedirects/share/cps/Qt6OpenGL.cps"
+        path: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/pkgRedirects/share/cps/Qt6OpenGL.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/pkgRedirects/share/cps/qt6opengl.cps"
+        path: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/pkgRedirects/share/cps/qt6opengl.cps"
         mode: "cps"
         reason: "no_exist"
       -
@@ -5632,7 +5267,6 @@ events:
         - "/opt/homebrew/opt/openjdk/bin"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
-        - "/Users/a0000399/flutter/bin/"
         - "/opt/homebrew/bin"
         - "/opt/homebrew/sbin"
         - "/Library/Frameworks/Python.framework/Versions/3.14/bin"
@@ -5649,13 +5283,10 @@ events:
         - "/Library/Apple/usr/bin"
         - "/Applications/VMware Fusion.app/Contents/Public"
         - "/Users/a0000399/flutter/bin"
-        - "/Users/a0000399/flutter/bin/"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/opt/homebrew/opt/openjdk/bin"
         - "/Users/a0000399/.local/bin"
-        - "/Users/a0000399/.vscode/extensions/vscjava.vscode-java-debug-0.59.0/bundled/scripts/noConfigScripts"
-        - "/Users/a0000399/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts"
         - "/Users/a0000399/.local/bin"
       CMAKE_INSTALL_PREFIX: "/usr/local"
       CMAKE_SYSTEM_PREFIX_PATH:
@@ -5734,35 +5365,35 @@ events:
         CMAKE_FIND_ROOT_PATH_MODE: "BOTH"
     candidates:
       -
-        path: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/pkgRedirects/Qt6OpenGLWidgetsConfig.cmake"
+        path: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/pkgRedirects/Qt6OpenGLWidgetsConfig.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/pkgRedirects/qt6openglwidgets-config.cmake"
+        path: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/pkgRedirects/qt6openglwidgets-config.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/pkgRedirects/lib64/cps/Qt6OpenGLWidgets.cps"
+        path: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/pkgRedirects/lib64/cps/Qt6OpenGLWidgets.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/pkgRedirects/lib64/cps/qt6openglwidgets.cps"
+        path: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/pkgRedirects/lib64/cps/qt6openglwidgets.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/pkgRedirects/lib/cps/Qt6OpenGLWidgets.cps"
+        path: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/pkgRedirects/lib/cps/Qt6OpenGLWidgets.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/pkgRedirects/lib/cps/qt6openglwidgets.cps"
+        path: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/pkgRedirects/lib/cps/qt6openglwidgets.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/pkgRedirects/share/cps/Qt6OpenGLWidgets.cps"
+        path: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/pkgRedirects/share/cps/Qt6OpenGLWidgets.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/pkgRedirects/share/cps/qt6openglwidgets.cps"
+        path: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/pkgRedirects/share/cps/qt6openglwidgets.cps"
         mode: "cps"
         reason: "no_exist"
       -
@@ -5782,7 +5413,6 @@ events:
         - "/opt/homebrew/opt/openjdk/bin"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
-        - "/Users/a0000399/flutter/bin/"
         - "/opt/homebrew/bin"
         - "/opt/homebrew/sbin"
         - "/Library/Frameworks/Python.framework/Versions/3.14/bin"
@@ -5799,13 +5429,10 @@ events:
         - "/Library/Apple/usr/bin"
         - "/Applications/VMware Fusion.app/Contents/Public"
         - "/Users/a0000399/flutter/bin"
-        - "/Users/a0000399/flutter/bin/"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/opt/homebrew/opt/openjdk/bin"
         - "/Users/a0000399/.local/bin"
-        - "/Users/a0000399/.vscode/extensions/vscjava.vscode-java-debug-0.59.0/bundled/scripts/noConfigScripts"
-        - "/Users/a0000399/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts"
         - "/Users/a0000399/.local/bin"
       CMAKE_INSTALL_PREFIX: "/usr/local"
       CMAKE_SYSTEM_PREFIX_PATH:
@@ -5876,35 +5503,35 @@ events:
         CMAKE_FIND_ROOT_PATH_MODE: "BOTH"
     candidates:
       -
-        path: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/pkgRedirects/Qt6ChartsConfig.cmake"
+        path: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/pkgRedirects/Qt6ChartsConfig.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/pkgRedirects/qt6charts-config.cmake"
+        path: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/pkgRedirects/qt6charts-config.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/pkgRedirects/lib64/cps/Qt6Charts.cps"
+        path: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/pkgRedirects/lib64/cps/Qt6Charts.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/pkgRedirects/lib64/cps/qt6charts.cps"
+        path: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/pkgRedirects/lib64/cps/qt6charts.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/pkgRedirects/lib/cps/Qt6Charts.cps"
+        path: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/pkgRedirects/lib/cps/Qt6Charts.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/pkgRedirects/lib/cps/qt6charts.cps"
+        path: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/pkgRedirects/lib/cps/qt6charts.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/pkgRedirects/share/cps/Qt6Charts.cps"
+        path: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/pkgRedirects/share/cps/Qt6Charts.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/pkgRedirects/share/cps/qt6charts.cps"
+        path: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/pkgRedirects/share/cps/qt6charts.cps"
         mode: "cps"
         reason: "no_exist"
       -
@@ -5948,7 +5575,6 @@ events:
         - "/opt/homebrew/opt/openjdk/bin"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
-        - "/Users/a0000399/flutter/bin/"
         - "/opt/homebrew/bin"
         - "/opt/homebrew/sbin"
         - "/Library/Frameworks/Python.framework/Versions/3.14/bin"
@@ -5965,13 +5591,10 @@ events:
         - "/Library/Apple/usr/bin"
         - "/Applications/VMware Fusion.app/Contents/Public"
         - "/Users/a0000399/flutter/bin"
-        - "/Users/a0000399/flutter/bin/"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/opt/homebrew/opt/openjdk/bin"
         - "/Users/a0000399/.local/bin"
-        - "/Users/a0000399/.vscode/extensions/vscjava.vscode-java-debug-0.59.0/bundled/scripts/noConfigScripts"
-        - "/Users/a0000399/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts"
         - "/Users/a0000399/.local/bin"
       CMAKE_INSTALL_PREFIX: "/usr/local"
       CMAKE_SYSTEM_PREFIX_PATH:
@@ -6060,35 +5683,35 @@ events:
         CMAKE_FIND_ROOT_PATH_MODE: "BOTH"
     candidates:
       -
-        path: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/pkgRedirects/Qt6Config.cmake"
+        path: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/pkgRedirects/Qt6Config.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/pkgRedirects/qt6-config.cmake"
+        path: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/pkgRedirects/qt6-config.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/pkgRedirects/lib64/cps/Qt6.cps"
+        path: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/pkgRedirects/lib64/cps/Qt6.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/pkgRedirects/lib64/cps/qt6.cps"
+        path: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/pkgRedirects/lib64/cps/qt6.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/pkgRedirects/lib/cps/Qt6.cps"
+        path: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/pkgRedirects/lib/cps/Qt6.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/pkgRedirects/lib/cps/qt6.cps"
+        path: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/pkgRedirects/lib/cps/qt6.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/pkgRedirects/share/cps/Qt6.cps"
+        path: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/pkgRedirects/share/cps/Qt6.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/pkgRedirects/share/cps/qt6.cps"
+        path: "/Users/a0000399/Projects/bankVision/build/CMakeFiles/pkgRedirects/share/cps/qt6.cps"
         mode: "cps"
         reason: "no_exist"
       -
@@ -6185,38 +5808,6 @@ events:
         reason: "no_exist"
       -
         path: "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli/share/cps/qt6.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/a0000399/flutter/Qt6Config.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/Users/a0000399/flutter/qt6-config.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/Users/a0000399/flutter/lib64/cps/Qt6.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/a0000399/flutter/lib64/cps/qt6.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/a0000399/flutter/lib/cps/Qt6.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/a0000399/flutter/lib/cps/qt6.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/a0000399/flutter/share/cps/Qt6.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/a0000399/flutter/share/cps/qt6.cps"
         mode: "cps"
         reason: "no_exist"
       -
@@ -9028,7 +8619,6 @@ events:
         - "/opt/homebrew/opt/openjdk/bin"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
-        - "/Users/a0000399/flutter/bin/"
         - "/opt/homebrew/bin"
         - "/opt/homebrew/sbin"
         - "/Library/Frameworks/Python.framework/Versions/3.14/bin"
@@ -9045,13 +8635,10 @@ events:
         - "/Library/Apple/usr/bin"
         - "/Applications/VMware Fusion.app/Contents/Public"
         - "/Users/a0000399/flutter/bin"
-        - "/Users/a0000399/flutter/bin/"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Users/a0000399/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli"
         - "/opt/homebrew/opt/openjdk/bin"
         - "/Users/a0000399/.local/bin"
-        - "/Users/a0000399/.vscode/extensions/vscjava.vscode-java-debug-0.59.0/bundled/scripts/noConfigScripts"
-        - "/Users/a0000399/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts"
         - "/Users/a0000399/.local/bin"
       CMAKE_INSTALL_PREFIX: "/usr/local"
       CMAKE_SYSTEM_PREFIX_PATH:

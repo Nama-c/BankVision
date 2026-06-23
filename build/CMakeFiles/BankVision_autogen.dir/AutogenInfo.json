@@ -1,17 +1,17 @@
 {
-	"BUILD_DIR" : "/Users/a0000399/Projects/Backup/backup-bankVision/build/BankVision_autogen",
-	"CMAKE_BINARY_DIR" : "/Users/a0000399/Projects/Backup/backup-bankVision/build",
-	"CMAKE_CURRENT_BINARY_DIR" : "/Users/a0000399/Projects/Backup/backup-bankVision/build",
-	"CMAKE_CURRENT_SOURCE_DIR" : "/Users/a0000399/Projects/Backup/backup-bankVision",
+	"BUILD_DIR" : "/Users/a0000399/Projects/bankVision/build/BankVision_autogen",
+	"CMAKE_BINARY_DIR" : "/Users/a0000399/Projects/bankVision/build",
+	"CMAKE_CURRENT_BINARY_DIR" : "/Users/a0000399/Projects/bankVision/build",
+	"CMAKE_CURRENT_SOURCE_DIR" : "/Users/a0000399/Projects/bankVision",
 	"CMAKE_EXECUTABLE" : "/opt/homebrew/bin/cmake",
 	"CMAKE_LIST_FILES" : 
 	[
-		"/Users/a0000399/Projects/Backup/backup-bankVision/CMakeLists.txt",
-		"/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/4.3.4/CMakeSystem.cmake",
+		"/Users/a0000399/Projects/bankVision/CMakeLists.txt",
+		"/Users/a0000399/Projects/bankVision/build/CMakeFiles/4.3.4/CMakeSystem.cmake",
 		"/opt/homebrew/share/cmake/Modules/CMakeSystemSpecificInitialize.cmake",
 		"/opt/homebrew/share/cmake/Modules/Platform/Darwin-Initialize.cmake",
-		"/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/4.3.4/CMakeCCompiler.cmake",
-		"/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/4.3.4/CMakeCXXCompiler.cmake",
+		"/Users/a0000399/Projects/bankVision/build/CMakeFiles/4.3.4/CMakeCCompiler.cmake",
+		"/Users/a0000399/Projects/bankVision/build/CMakeFiles/4.3.4/CMakeCXXCompiler.cmake",
 		"/opt/homebrew/share/cmake/Modules/CMakeSystemSpecificInformation.cmake",
 		"/opt/homebrew/share/cmake/Modules/CMakeGenericSystem.cmake",
 		"/opt/homebrew/share/cmake/Modules/CMakeInitializeConfigs.cmake",
@@ -462,96 +462,96 @@
 		"/opt/homebrew/lib/cmake/Qt6Charts/Qt6ChartsTargets-release.cmake",
 		"/opt/homebrew/lib/cmake/Qt6Charts/Qt6ChartsAdditionalTargetInfo.cmake",
 		"/opt/homebrew/lib/cmake/Qt6Charts/Qt6ChartsVersionlessAliasTargets.cmake",
-		"/Users/a0000399/Projects/Backup/backup-bankVision/resources/resources.qrc"
+		"/Users/a0000399/Projects/bankVision/resources/resources.qrc"
 	],
-	"CMAKE_SOURCE_DIR" : "/Users/a0000399/Projects/Backup/backup-bankVision",
+	"CMAKE_SOURCE_DIR" : "/Users/a0000399/Projects/bankVision",
 	"CROSS_CONFIG" : false,
-	"DEP_FILE" : "/Users/a0000399/Projects/Backup/backup-bankVision/build/BankVision_autogen/deps",
+	"DEP_FILE" : "/Users/a0000399/Projects/bankVision/build/BankVision_autogen/deps",
 	"DEP_FILE_RULE_NAME" : "BankVision_autogen/timestamp",
 	"HEADERS" : 
 	[
 		[
-			"/Users/a0000399/Projects/Backup/backup-bankVision/controllers/AuthController.h",
+			"/Users/a0000399/Projects/bankVision/controllers/AuthController.h",
 			"MU",
 			"7CL2LH2DRO/moc_AuthController.cpp",
 			null
 		],
 		[
-			"/Users/a0000399/Projects/Backup/backup-bankVision/controllers/CompteController.h",
+			"/Users/a0000399/Projects/bankVision/controllers/CompteController.h",
 			"MU",
 			"7CL2LH2DRO/moc_CompteController.cpp",
 			null
 		],
 		[
-			"/Users/a0000399/Projects/Backup/backup-bankVision/controllers/StatController.h",
+			"/Users/a0000399/Projects/bankVision/controllers/StatController.h",
 			"MU",
 			"7CL2LH2DRO/moc_StatController.cpp",
 			null
 		],
 		[
-			"/Users/a0000399/Projects/Backup/backup-bankVision/data/DataManager.h",
+			"/Users/a0000399/Projects/bankVision/data/DataManager.h",
 			"MU",
 			"QYFM2Z2WYQ/moc_DataManager.cpp",
 			null
 		],
 		[
-			"/Users/a0000399/Projects/Backup/backup-bankVision/models/Banque.h",
+			"/Users/a0000399/Projects/bankVision/models/Banque.h",
 			"MU",
 			"IVK4DJNV27/moc_Banque.cpp",
 			null
 		],
 		[
-			"/Users/a0000399/Projects/Backup/backup-bankVision/models/Client.h",
+			"/Users/a0000399/Projects/bankVision/models/Client.h",
 			"MU",
 			"IVK4DJNV27/moc_Client.cpp",
 			null
 		],
 		[
-			"/Users/a0000399/Projects/Backup/backup-bankVision/models/CompteBancaire.h",
+			"/Users/a0000399/Projects/bankVision/models/CompteBancaire.h",
 			"MU",
 			"IVK4DJNV27/moc_CompteBancaire.cpp",
 			null
 		],
 		[
-			"/Users/a0000399/Projects/Backup/backup-bankVision/models/Pret.h",
+			"/Users/a0000399/Projects/bankVision/models/Pret.h",
 			"MU",
 			"IVK4DJNV27/moc_Pret.cpp",
 			null
 		],
 		[
-			"/Users/a0000399/Projects/Backup/backup-bankVision/models/Transaction.h",
+			"/Users/a0000399/Projects/bankVision/models/Transaction.h",
 			"MU",
 			"IVK4DJNV27/moc_Transaction.cpp",
 			null
 		],
 		[
-			"/Users/a0000399/Projects/Backup/backup-bankVision/views/FenetreConnexion.h",
+			"/Users/a0000399/Projects/bankVision/views/FenetreConnexion.h",
 			"MU",
 			"DWW7M6GQBY/moc_FenetreConnexion.cpp",
 			null
 		],
 		[
-			"/Users/a0000399/Projects/Backup/backup-bankVision/views/FenetreOperations.h",
+			"/Users/a0000399/Projects/bankVision/views/FenetreOperations.h",
 			"MU",
 			"DWW7M6GQBY/moc_FenetreOperations.cpp",
 			null
 		],
 		[
-			"/Users/a0000399/Projects/Backup/backup-bankVision/views/FenetreStatistiques.h",
+			"/Users/a0000399/Projects/bankVision/views/FenetreStatistiques.h",
 			"MU",
 			"DWW7M6GQBY/moc_FenetreStatistiques.cpp",
 			null
 		],
 		[
-			"/Users/a0000399/Projects/Backup/backup-bankVision/views/FenetreTableauBord.h",
+			"/Users/a0000399/Projects/bankVision/views/FenetreTableauBord.h",
 			"MU",
 			"DWW7M6GQBY/moc_FenetreTableauBord.cpp",
 			null
 		]
 	],
 	"HEADER_EXTENSIONS" : [ "h", "hh", "h++", "hm", "hpp", "hxx", "in", "txx" ],
-	"INCLUDE_DIR" : "/Users/a0000399/Projects/Backup/backup-bankVision/build/BankVision_autogen/include",
-	"MOC_COMPILATION_FILE" : "/Users/a0000399/Projects/Backup/backup-bankVision/build/BankVision_autogen/mocs_compilation.cpp",
+	"INCLUDE_DIR" : "/Users/a0000399/Projects/bankVision/build/BankVision_autogen/include",
+	"MOC_COMPILATION_FILE" : "/Users/a0000399/Projects/bankVision/build/BankVision_autogen/mocs_compilation.cpp",
 	"MOC_DEFINITIONS" : 
 	[
 		"QT_CHARTS_LIB",
@@ -614,86 +614,70 @@
 		"-E",
 		"/opt/homebrew/share/cmake/Modules/CMakeCXXCompilerABI.cpp"
 	],
-	"MOC_PREDEFS_FILE" : "/Users/a0000399/Projects/Backup/backup-bankVision/build/BankVision_autogen/moc_predefs.h",
+	"MOC_PREDEFS_FILE" : "/Users/a0000399/Projects/bankVision/build/BankVision_autogen/moc_predefs.h",
 	"MOC_RELAXED_MODE" : false,
 	"MOC_SKIP" : [],
 	"MULTI_CONFIG" : false,
 	"PARALLEL" : 8,
-	"PARSE_CACHE_FILE" : "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/BankVision_autogen.dir/ParseCache.txt",
+	"PARSE_CACHE_FILE" : "/Users/a0000399/Projects/bankVision/build/CMakeFiles/BankVision_autogen.dir/ParseCache.txt",
 	"QT_MOC_EXECUTABLE" : "/opt/homebrew/share/qt/libexec/moc",
 	"QT_UIC_EXECUTABLE" : "/opt/homebrew/share/qt/libexec/uic",
 	"QT_VERSION_MAJOR" : 6,
 	"QT_VERSION_MINOR" : 11,
-	"SETTINGS_FILE" : "/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles/BankVision_autogen.dir/AutogenUsed.txt",
+	"SETTINGS_FILE" : "/Users/a0000399/Projects/bankVision/build/CMakeFiles/BankVision_autogen.dir/AutogenUsed.txt",
 	"SOURCES" : 
 	[
 		[
-			"/Users/a0000399/Projects/Backup/backup-bankVision/controllers/AuthController.cpp",
+			"/Users/a0000399/Projects/bankVision/controllers/AuthController.cpp",
 			"MU",
 			null
 		],
 		[
-			"/Users/a0000399/Projects/Backup/backup-bankVision/controllers/CompteController.cpp",
+			"/Users/a0000399/Projects/bankVision/controllers/CompteController.cpp",
 			"MU",
 			null
 		],
 		[
-			"/Users/a0000399/Projects/Backup/backup-bankVision/controllers/StatController.cpp",
+			"/Users/a0000399/Projects/bankVision/controllers/StatController.cpp",
 			"MU",
 			null
 		],
 		[
-			"/Users/a0000399/Projects/Backup/backup-bankVision/data/DataManager.cpp",
+			"/Users/a0000399/Projects/bankVision/data/DataManager.cpp",
+			"MU",
+			null
+		],
+		[ "/Users/a0000399/Projects/bankVision/main.cpp", "MU", null ],
+		[ "/Users/a0000399/Projects/bankVision/models/Banque.cpp", "MU", null ],
+		[ "/Users/a0000399/Projects/bankVision/models/Client.cpp", "MU", null ],
+		[
+			"/Users/a0000399/Projects/bankVision/models/CompteBancaire.cpp",
+			"MU",
+			null
+		],
+		[ "/Users/a0000399/Projects/bankVision/models/Pret.cpp", "MU", null ],
+		[
+			"/Users/a0000399/Projects/bankVision/models/Transaction.cpp",
 			"MU",
 			null
 		],
 		[
-			"/Users/a0000399/Projects/Backup/backup-bankVision/main.cpp",
+			"/Users/a0000399/Projects/bankVision/views/FenetreConnexion.cpp",
 			"MU",
 			null
 		],
 		[
-			"/Users/a0000399/Projects/Backup/backup-bankVision/models/Banque.cpp",
+			"/Users/a0000399/Projects/bankVision/views/FenetreOperations.cpp",
 			"MU",
 			null
 		],
 		[
-			"/Users/a0000399/Projects/Backup/backup-bankVision/models/Client.cpp",
+			"/Users/a0000399/Projects/bankVision/views/FenetreStatistiques.cpp",
 			"MU",
 			null
 		],
 		[
-			"/Users/a0000399/Projects/Backup/backup-bankVision/models/CompteBancaire.cpp",
-			"MU",
-			null
-		],
-		[
-			"/Users/a0000399/Projects/Backup/backup-bankVision/models/Pret.cpp",
-			"MU",
-			null
-		],
-		[
-			"/Users/a0000399/Projects/Backup/backup-bankVision/models/Transaction.cpp",
-			"MU",
-			null
-		],
-		[
-			"/Users/a0000399/Projects/Backup/backup-bankVision/views/FenetreConnexion.cpp",
-			"MU",
-			null
-		],
-		[
-			"/Users/a0000399/Projects/Backup/backup-bankVision/views/FenetreOperations.cpp",
-			"MU",
-			null
-		],
-		[
-			"/Users/a0000399/Projects/Backup/backup-bankVision/views/FenetreStatistiques.cpp",
-			"MU",
-			null
-		],
-		[
-			"/Users/a0000399/Projects/Backup/backup-bankVision/views/FenetreTableauBord.cpp",
+			"/Users/a0000399/Projects/bankVision/views/FenetreTableauBord.cpp",
 			"MU",
 			null
 		]

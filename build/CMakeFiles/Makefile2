@@ -54,10 +54,10 @@ RM = /opt/homebrew/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /Users/a0000399/Projects/Backup/backup-bankVision
+CMAKE_SOURCE_DIR = /Users/a0000399/Projects/bankVision
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /Users/a0000399/Projects/Backup/backup-bankVision/build
+CMAKE_BINARY_DIR = /Users/a0000399/Projects/bankVision/build
 
 #=============================================================================
 # Directory level rules for the build root directory
@@ -84,18 +84,18 @@ clean: CMakeFiles/BankVision_autogen.dir/clean
 # Target rules for target CMakeFiles/BankVision.dir
 
 # All Build rule for target.
-CMakeFiles/BankVision.dir/all: CMakeFiles/BankVision_autogen_timestamp_deps.dir/all
 CMakeFiles/BankVision.dir/all: CMakeFiles/BankVision_autogen.dir/all
+CMakeFiles/BankVision.dir/all: CMakeFiles/BankVision_autogen_timestamp_deps.dir/all
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/BankVision.dir/build.make CMakeFiles/BankVision.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/BankVision.dir/build.make CMakeFiles/BankVision.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles --progress-num=1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19 "Built target BankVision"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/a0000399/Projects/bankVision/build/CMakeFiles --progress-num=1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19 "Built target BankVision"
 .PHONY : CMakeFiles/BankVision.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/BankVision.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles 20
+	$(CMAKE_COMMAND) -E cmake_progress_start /Users/a0000399/Projects/bankVision/build/CMakeFiles 20
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/BankVision.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /Users/a0000399/Projects/bankVision/build/CMakeFiles 0
 .PHONY : CMakeFiles/BankVision.dir/rule
 
 # Convenience name for target.
@@ -105,7 +105,7 @@ BankVision: CMakeFiles/BankVision.dir/rule
 # codegen rule for target.
 CMakeFiles/BankVision.dir/codegen: CMakeFiles/BankVision_autogen_timestamp_deps.dir/all
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/BankVision.dir/build.make CMakeFiles/BankVision.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles --progress-num=1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19 "Finished codegen for target BankVision"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/a0000399/Projects/bankVision/build/CMakeFiles --progress-num=1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19 "Finished codegen for target BankVision"
 .PHONY : CMakeFiles/BankVision.dir/codegen
 
 # clean rule for target.
@@ -120,14 +120,14 @@ CMakeFiles/BankVision.dir/clean:
 CMakeFiles/BankVision_autogen_timestamp_deps.dir/all:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/BankVision_autogen_timestamp_deps.dir/build.make CMakeFiles/BankVision_autogen_timestamp_deps.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/BankVision_autogen_timestamp_deps.dir/build.make CMakeFiles/BankVision_autogen_timestamp_deps.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles --progress-num= "Built target BankVision_autogen_timestamp_deps"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/a0000399/Projects/bankVision/build/CMakeFiles --progress-num= "Built target BankVision_autogen_timestamp_deps"
 .PHONY : CMakeFiles/BankVision_autogen_timestamp_deps.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/BankVision_autogen_timestamp_deps.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /Users/a0000399/Projects/bankVision/build/CMakeFiles 0
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/BankVision_autogen_timestamp_deps.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /Users/a0000399/Projects/bankVision/build/CMakeFiles 0
 .PHONY : CMakeFiles/BankVision_autogen_timestamp_deps.dir/rule
 
 # Convenience name for target.
@@ -137,7 +137,7 @@ BankVision_autogen_timestamp_deps: CMakeFiles/BankVision_autogen_timestamp_deps.
 # codegen rule for target.
 CMakeFiles/BankVision_autogen_timestamp_deps.dir/codegen:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/BankVision_autogen_timestamp_deps.dir/build.make CMakeFiles/BankVision_autogen_timestamp_deps.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles --progress-num= "Finished codegen for target BankVision_autogen_timestamp_deps"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/a0000399/Projects/bankVision/build/CMakeFiles --progress-num= "Finished codegen for target BankVision_autogen_timestamp_deps"
 .PHONY : CMakeFiles/BankVision_autogen_timestamp_deps.dir/codegen
 
 # clean rule for target.
@@ -152,14 +152,14 @@ CMakeFiles/BankVision_autogen_timestamp_deps.dir/clean:
 CMakeFiles/BankVision_autogen.dir/all: CMakeFiles/BankVision_autogen_timestamp_deps.dir/all
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/BankVision_autogen.dir/build.make CMakeFiles/BankVision_autogen.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/BankVision_autogen.dir/build.make CMakeFiles/BankVision_autogen.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles --progress-num=20 "Built target BankVision_autogen"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/a0000399/Projects/bankVision/build/CMakeFiles --progress-num=20 "Built target BankVision_autogen"
 .PHONY : CMakeFiles/BankVision_autogen.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/BankVision_autogen.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles 1
+	$(CMAKE_COMMAND) -E cmake_progress_start /Users/a0000399/Projects/bankVision/build/CMakeFiles 1
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/BankVision_autogen.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /Users/a0000399/Projects/bankVision/build/CMakeFiles 0
 .PHONY : CMakeFiles/BankVision_autogen.dir/rule
 
 # Convenience name for target.
@@ -169,7 +169,7 @@ BankVision_autogen: CMakeFiles/BankVision_autogen.dir/rule
 # codegen rule for target.
 CMakeFiles/BankVision_autogen.dir/codegen: CMakeFiles/BankVision_autogen_timestamp_deps.dir/all
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/BankVision_autogen.dir/build.make CMakeFiles/BankVision_autogen.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/a0000399/Projects/Backup/backup-bankVision/build/CMakeFiles --progress-num=20 "Finished codegen for target BankVision_autogen"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/a0000399/Projects/bankVision/build/CMakeFiles --progress-num=20 "Finished codegen for target BankVision_autogen"
 .PHONY : CMakeFiles/BankVision_autogen.dir/codegen
 
 # clean rule for target.

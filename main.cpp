@@ -11,7 +11,7 @@ int main(int argc, char* argv[]) {
         styleFile.close();
     }
     // Initialiser la base de données
-    DataManager::instance().initialiser("data/banque.db");
+    DataManager::instance().initialiser("../data/banque.db");
     // Afficher la fenêtre de connexion
     FenetreConnexion connexion;
     connexion.show();
