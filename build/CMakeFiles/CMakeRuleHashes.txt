@@ -1,0 +1,4 @@
+# Hashes of file build rules.
+3a793f6cc059084022e5d56b9ed0a78b BankVision_autogen/3YJK5W5UP7/qrc_resources.cpp
+8c33653feaf55de9c81f151113b37298 BankVision_autogen/timestamp
+612bdc9fcf1f3d580ec9dd03dcbb0061 CMakeFiles/BankVision_autogen

@@ -1,0 +1,5 @@
+C:/Users/hp/Downloads/BankVision_Qt6/BankVision/build/CMakeFiles/BankVision.dir
+C:/Users/hp/Downloads/BankVision_Qt6/BankVision/build/CMakeFiles/edit_cache.dir
+C:/Users/hp/Downloads/BankVision_Qt6/BankVision/build/CMakeFiles/rebuild_cache.dir
+C:/Users/hp/Downloads/BankVision_Qt6/BankVision/build/CMakeFiles/BankVision_autogen_timestamp_deps.dir
+C:/Users/hp/Downloads/BankVision_Qt6/BankVision/build/CMakeFiles/BankVision_autogen.dir

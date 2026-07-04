@@ -1,0 +1,3 @@
+"C:\Program Files\CMake\bin\cmake.exe" -E rm -f CMakeFiles\BankVision.dir/objects.a
+C:\msys64\mingw64\bin\ar.exe qc CMakeFiles\BankVision.dir/objects.a @CMakeFiles\BankVision.dir\objects1.rsp
+C:\msys64\mingw64\bin\g++.exe -g -Wl,--whole-archive CMakeFiles\BankVision.dir/objects.a -Wl,--no-whole-archive -o BankVision.exe -Wl,--out-implib,libBankVision.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\BankVision.dir\linkLibs.rsp

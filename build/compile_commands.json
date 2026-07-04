@@ -1,0 +1,116 @@
+[
+{
+  "directory": "C:/Users/hp/Downloads/BankVision_Qt6/BankVision/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CHARTS_LIB -DQT_CORE_LIB -DQT_GUI_LIB -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_PRINTSUPPORT_LIB -DQT_SQL_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/BankVision.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\BankVision.dir\\BankVision_autogen\\mocs_compilation.cpp.obj -c C:\\Users\\hp\\Downloads\\BankVision_Qt6\\BankVision\\build\\BankVision_autogen\\mocs_compilation.cpp",
+  "file": "C:/Users/hp/Downloads/BankVision_Qt6/BankVision/build/BankVision_autogen/mocs_compilation.cpp",
+  "output": "CMakeFiles/BankVision.dir/BankVision_autogen/mocs_compilation.cpp.obj"
+},
+{
+  "directory": "C:/Users/hp/Downloads/BankVision_Qt6/BankVision/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CHARTS_LIB -DQT_CORE_LIB -DQT_GUI_LIB -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_PRINTSUPPORT_LIB -DQT_SQL_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/BankVision.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\BankVision.dir\\main.cpp.obj -c C:\\Users\\hp\\Downloads\\BankVision_Qt6\\BankVision\\main.cpp",
+  "file": "C:/Users/hp/Downloads/BankVision_Qt6/BankVision/main.cpp",
+  "output": "CMakeFiles/BankVision.dir/main.cpp.obj"
+},
+{
+  "directory": "C:/Users/hp/Downloads/BankVision_Qt6/BankVision/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CHARTS_LIB -DQT_CORE_LIB -DQT_GUI_LIB -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_PRINTSUPPORT_LIB -DQT_SQL_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/BankVision.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\BankVision.dir\\models\\Client.cpp.obj -c C:\\Users\\hp\\Downloads\\BankVision_Qt6\\BankVision\\models\\Client.cpp",
+  "file": "C:/Users/hp/Downloads/BankVision_Qt6/BankVision/models/Client.cpp",
+  "output": "CMakeFiles/BankVision.dir/models/Client.cpp.obj"
+},
+{
+  "directory": "C:/Users/hp/Downloads/BankVision_Qt6/BankVision/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CHARTS_LIB -DQT_CORE_LIB -DQT_GUI_LIB -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_PRINTSUPPORT_LIB -DQT_SQL_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/BankVision.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\BankVision.dir\\models\\TransactionUtils.cpp.obj -c C:\\Users\\hp\\Downloads\\BankVision_Qt6\\BankVision\\models\\TransactionUtils.cpp",
+  "file": "C:/Users/hp/Downloads/BankVision_Qt6/BankVision/models/TransactionUtils.cpp",
+  "output": "CMakeFiles/BankVision.dir/models/TransactionUtils.cpp.obj"
+},
+{
+  "directory": "C:/Users/hp/Downloads/BankVision_Qt6/BankVision/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CHARTS_LIB -DQT_CORE_LIB -DQT_GUI_LIB -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_PRINTSUPPORT_LIB -DQT_SQL_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/BankVision.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\BankVision.dir\\models\\CompteBancaire.cpp.obj -c C:\\Users\\hp\\Downloads\\BankVision_Qt6\\BankVision\\models\\CompteBancaire.cpp",
+  "file": "C:/Users/hp/Downloads/BankVision_Qt6/BankVision/models/CompteBancaire.cpp",
+  "output": "CMakeFiles/BankVision.dir/models/CompteBancaire.cpp.obj"
+},
+{
+  "directory": "C:/Users/hp/Downloads/BankVision_Qt6/BankVision/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CHARTS_LIB -DQT_CORE_LIB -DQT_GUI_LIB -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_PRINTSUPPORT_LIB -DQT_SQL_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/BankVision.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\BankVision.dir\\models\\Pret.cpp.obj -c C:\\Users\\hp\\Downloads\\BankVision_Qt6\\BankVision\\models\\Pret.cpp",
+  "file": "C:/Users/hp/Downloads/BankVision_Qt6/BankVision/models/Pret.cpp",
+  "output": "CMakeFiles/BankVision.dir/models/Pret.cpp.obj"
+},
+{
+  "directory": "C:/Users/hp/Downloads/BankVision_Qt6/BankVision/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CHARTS_LIB -DQT_CORE_LIB -DQT_GUI_LIB -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_PRINTSUPPORT_LIB -DQT_SQL_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/BankVision.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\BankVision.dir\\models\\Banque.cpp.obj -c C:\\Users\\hp\\Downloads\\BankVision_Qt6\\BankVision\\models\\Banque.cpp",
+  "file": "C:/Users/hp/Downloads/BankVision_Qt6/BankVision/models/Banque.cpp",
+  "output": "CMakeFiles/BankVision.dir/models/Banque.cpp.obj"
+},
+{
+  "directory": "C:/Users/hp/Downloads/BankVision_Qt6/BankVision/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CHARTS_LIB -DQT_CORE_LIB -DQT_GUI_LIB -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_PRINTSUPPORT_LIB -DQT_SQL_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/BankVision.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\BankVision.dir\\data\\DataManager.cpp.obj -c C:\\Users\\hp\\Downloads\\BankVision_Qt6\\BankVision\\data\\DataManager.cpp",
+  "file": "C:/Users/hp/Downloads/BankVision_Qt6/BankVision/data/DataManager.cpp",
+  "output": "CMakeFiles/BankVision.dir/data/DataManager.cpp.obj"
+},
+{
+  "directory": "C:/Users/hp/Downloads/BankVision_Qt6/BankVision/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CHARTS_LIB -DQT_CORE_LIB -DQT_GUI_LIB -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_PRINTSUPPORT_LIB -DQT_SQL_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/BankVision.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\BankVision.dir\\controllers\\AuthController.cpp.obj -c C:\\Users\\hp\\Downloads\\BankVision_Qt6\\BankVision\\controllers\\AuthController.cpp",
+  "file": "C:/Users/hp/Downloads/BankVision_Qt6/BankVision/controllers/AuthController.cpp",
+  "output": "CMakeFiles/BankVision.dir/controllers/AuthController.cpp.obj"
+},
+{
+  "directory": "C:/Users/hp/Downloads/BankVision_Qt6/BankVision/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CHARTS_LIB -DQT_CORE_LIB -DQT_GUI_LIB -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_PRINTSUPPORT_LIB -DQT_SQL_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/BankVision.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\BankVision.dir\\controllers\\CompteController.cpp.obj -c C:\\Users\\hp\\Downloads\\BankVision_Qt6\\BankVision\\controllers\\CompteController.cpp",
+  "file": "C:/Users/hp/Downloads/BankVision_Qt6/BankVision/controllers/CompteController.cpp",
+  "output": "CMakeFiles/BankVision.dir/controllers/CompteController.cpp.obj"
+},
+{
+  "directory": "C:/Users/hp/Downloads/BankVision_Qt6/BankVision/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CHARTS_LIB -DQT_CORE_LIB -DQT_GUI_LIB -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_PRINTSUPPORT_LIB -DQT_SQL_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/BankVision.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\BankVision.dir\\controllers\\StatController.cpp.obj -c C:\\Users\\hp\\Downloads\\BankVision_Qt6\\BankVision\\controllers\\StatController.cpp",
+  "file": "C:/Users/hp/Downloads/BankVision_Qt6/BankVision/controllers/StatController.cpp",
+  "output": "CMakeFiles/BankVision.dir/controllers/StatController.cpp.obj"
+},
+{
+  "directory": "C:/Users/hp/Downloads/BankVision_Qt6/BankVision/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CHARTS_LIB -DQT_CORE_LIB -DQT_GUI_LIB -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_PRINTSUPPORT_LIB -DQT_SQL_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/BankVision.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\BankVision.dir\\views\\FenetreConnexion.cpp.obj -c C:\\Users\\hp\\Downloads\\BankVision_Qt6\\BankVision\\views\\FenetreConnexion.cpp",
+  "file": "C:/Users/hp/Downloads/BankVision_Qt6/BankVision/views/FenetreConnexion.cpp",
+  "output": "CMakeFiles/BankVision.dir/views/FenetreConnexion.cpp.obj"
+},
+{
+  "directory": "C:/Users/hp/Downloads/BankVision_Qt6/BankVision/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CHARTS_LIB -DQT_CORE_LIB -DQT_GUI_LIB -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_PRINTSUPPORT_LIB -DQT_SQL_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/BankVision.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\BankVision.dir\\views\\FenetreTableauBord.cpp.obj -c C:\\Users\\hp\\Downloads\\BankVision_Qt6\\BankVision\\views\\FenetreTableauBord.cpp",
+  "file": "C:/Users/hp/Downloads/BankVision_Qt6/BankVision/views/FenetreTableauBord.cpp",
+  "output": "CMakeFiles/BankVision.dir/views/FenetreTableauBord.cpp.obj"
+},
+{
+  "directory": "C:/Users/hp/Downloads/BankVision_Qt6/BankVision/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CHARTS_LIB -DQT_CORE_LIB -DQT_GUI_LIB -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_PRINTSUPPORT_LIB -DQT_SQL_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/BankVision.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\BankVision.dir\\views\\FenetreOperations.cpp.obj -c C:\\Users\\hp\\Downloads\\BankVision_Qt6\\BankVision\\views\\FenetreOperations.cpp",
+  "file": "C:/Users/hp/Downloads/BankVision_Qt6/BankVision/views/FenetreOperations.cpp",
+  "output": "CMakeFiles/BankVision.dir/views/FenetreOperations.cpp.obj"
+},
+{
+  "directory": "C:/Users/hp/Downloads/BankVision_Qt6/BankVision/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CHARTS_LIB -DQT_CORE_LIB -DQT_GUI_LIB -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_PRINTSUPPORT_LIB -DQT_SQL_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/BankVision.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\BankVision.dir\\views\\FenetreStatistiques.cpp.obj -c C:\\Users\\hp\\Downloads\\BankVision_Qt6\\BankVision\\views\\FenetreStatistiques.cpp",
+  "file": "C:/Users/hp/Downloads/BankVision_Qt6/BankVision/views/FenetreStatistiques.cpp",
+  "output": "CMakeFiles/BankVision.dir/views/FenetreStatistiques.cpp.obj"
+},
+{
+  "directory": "C:/Users/hp/Downloads/BankVision_Qt6/BankVision/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CHARTS_LIB -DQT_CORE_LIB -DQT_GUI_LIB -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_PRINTSUPPORT_LIB -DQT_SQL_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/BankVision.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\BankVision.dir\\views\\widgets\\GraphiqueSolde.cpp.obj -c C:\\Users\\hp\\Downloads\\BankVision_Qt6\\BankVision\\views\\widgets\\GraphiqueSolde.cpp",
+  "file": "C:/Users/hp/Downloads/BankVision_Qt6/BankVision/views/widgets/GraphiqueSolde.cpp",
+  "output": "CMakeFiles/BankVision.dir/views/widgets/GraphiqueSolde.cpp.obj"
+},
+{
+  "directory": "C:/Users/hp/Downloads/BankVision_Qt6/BankVision/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CHARTS_LIB -DQT_CORE_LIB -DQT_GUI_LIB -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_PRINTSUPPORT_LIB -DQT_SQL_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/BankVision.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\BankVision.dir\\views\\widgets\\CamembertDepenses.cpp.obj -c C:\\Users\\hp\\Downloads\\BankVision_Qt6\\BankVision\\views\\widgets\\CamembertDepenses.cpp",
+  "file": "C:/Users/hp/Downloads/BankVision_Qt6/BankVision/views/widgets/CamembertDepenses.cpp",
+  "output": "CMakeFiles/BankVision.dir/views/widgets/CamembertDepenses.cpp.obj"
+},
+{
+  "directory": "C:/Users/hp/Downloads/BankVision_Qt6/BankVision/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CHARTS_LIB -DQT_CORE_LIB -DQT_GUI_LIB -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_PRINTSUPPORT_LIB -DQT_SQL_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/BankVision.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\BankVision.dir\\views\\widgets\\IndicateurSolde.cpp.obj -c C:\\Users\\hp\\Downloads\\BankVision_Qt6\\BankVision\\views\\widgets\\IndicateurSolde.cpp",
+  "file": "C:/Users/hp/Downloads/BankVision_Qt6/BankVision/views/widgets/IndicateurSolde.cpp",
+  "output": "CMakeFiles/BankVision.dir/views/widgets/IndicateurSolde.cpp.obj"
+},
+{
+  "directory": "C:/Users/hp/Downloads/BankVision_Qt6/BankVision/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CHARTS_LIB -DQT_CORE_LIB -DQT_GUI_LIB -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_PRINTSUPPORT_LIB -DQT_SQL_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/BankVision.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\BankVision.dir\\BankVision_autogen\\3YJK5W5UP7\\qrc_resources.cpp.obj -c C:\\Users\\hp\\Downloads\\BankVision_Qt6\\BankVision\\build\\BankVision_autogen\\3YJK5W5UP7\\qrc_resources.cpp",
+  "file": "C:/Users/hp/Downloads/BankVision_Qt6/BankVision/build/BankVision_autogen/3YJK5W5UP7/qrc_resources.cpp",
+  "output": "CMakeFiles/BankVision.dir/BankVision_autogen/3YJK5W5UP7/qrc_resources.cpp.obj"
+}
+]
