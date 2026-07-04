@@ -1031,4 +1031,9 @@ CMakeFiles/BankVision.dir/BankVision_autogen/mocs_compilation.cpp.o: \
   /opt/homebrew/lib/QtGui.framework/Headers/QColor \
   /opt/homebrew/lib/QtCore.framework/Headers/qtmochelpers.h \
   /opt/homebrew/lib/QtCore.framework/Headers/qtmocconstants.h \
-  /opt/homebrew/lib/QtCore.framework/Headers/q20algorithm.h
+  /opt/homebrew/lib/QtCore.framework/Headers/q20algorithm.h \
+  /Users/a0000399/Projects/bankVision/build/BankVision_autogen/DWW7M6GQBY/moc_FenetreTableauBord.cpp \
+  /Users/a0000399/Projects/bankVision/build/BankVision_autogen/DWW7M6GQBY/../../../views/FenetreTableauBord.h \
+  /opt/homebrew/lib/QtWidgets.framework/Headers/QMainWindow \
+  /opt/homebrew/lib/QtWidgets.framework/Headers/qmainwindow.h \
+  /opt/homebrew/lib/QtWidgets.framework/Headers/qtabwidget.h

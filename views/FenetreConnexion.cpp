@@ -1,4 +1,5 @@
 #include "FenetreConnexion.h"
+#include "FenetreTableauBord.h"
 #include "../controllers/AuthController.h"
 #include <QMessageBox>
 #include <QHBoxLayout>
@@ -127,23 +128,20 @@ void FenetreConnexion::setupUI()
     mainLayout->addWidget(rightPanel, 1);
 
     connect(loginButton, &QPushButton::clicked, this, [this]()
+{
+    AuthController auth;
+    if(auth.connecter(emailInput->text(), passwordInput->text()))
     {
-        AuthController auth;
-
-        if(auth.connecter(emailInput->text(),
-                        passwordInput->text()))
-        {
-            QMessageBox::information(
-                this,
-                "Connexion",
-                "Connexion réussie !");
-        }
-        else
-        {
-            QMessageBox::warning(
-                this,
-                "Erreur",
-                "Email ou mot de passe incorrect.");
-        }
-    });
+        FenetreTableauBord *tableauBord = new FenetreTableauBord();
+        tableauBord->show();
+        this->close();
+    }
+    else
+    {
+        QMessageBox::warning(
+            this,
+            "Erreur",
+            "Email ou mot de passe incorrect.");
+    }
+});
 }

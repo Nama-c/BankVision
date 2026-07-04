@@ -18,6 +18,12 @@ class FenetreConnexion : public QWidget
 public:
     explicit FenetreConnexion(QWidget *parent = nullptr);
 
+
+
+signals:
+    void connexionReussie();
+
+
 private:
     QLineEdit *emailInput;
     QLineEdit *passwordInput;

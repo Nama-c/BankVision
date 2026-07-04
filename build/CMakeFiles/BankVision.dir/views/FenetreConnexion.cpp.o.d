@@ -1028,6 +1028,10 @@ CMakeFiles/BankVision.dir/views/FenetreConnexion.cpp.o: \
   /opt/homebrew/lib/QtGui.framework/Headers/qguiapplication_platform.h \
   /opt/homebrew/lib/QtGui.framework/Headers/QPixmap \
   /opt/homebrew/lib/QtGui.framework/Headers/QColor \
+  /Users/a0000399/Projects/bankVision/views/FenetreTableauBord.h \
+  /opt/homebrew/lib/QtWidgets.framework/Headers/QMainWindow \
+  /opt/homebrew/lib/QtWidgets.framework/Headers/qmainwindow.h \
+  /opt/homebrew/lib/QtWidgets.framework/Headers/qtabwidget.h \
   /Users/a0000399/Projects/bankVision/views/../controllers/AuthController.h \
   /opt/homebrew/lib/QtCore.framework/Headers/QString \
   /opt/homebrew/lib/QtWidgets.framework/Headers/QMessageBox \
