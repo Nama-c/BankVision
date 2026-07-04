@@ -45,3 +45,75 @@ QHeaderView::section {
     border: none;
     font-weight: bold;
 }
+QWidget {
+    background: #F4F7FB;
+    font-family: "SF Pro Display";
+}
+
+#leftPanel {
+    background: white;
+    border-top-left-radius: 20px;
+    border-bottom-left-radius: 20px;
+}
+
+#rightPanel {
+    background: (
+        x1:0, y1:0,
+        x2:1, y2:1,
+        stop:0 #0D2C54,
+        stop:1 #1E4C9A
+    );
+    padding: 40px;
+    
+}
+QLabel {
+    background: transparent;
+}
+
+#title {
+    font-size: 34px;
+    font-weight: bold;
+    color: #1C2B39;
+}
+
+#subtitle {
+    font-size: 16px;
+    color: #7A8594;
+}
+
+#securityTitle {
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+QLineEdit {
+    height: 50px;
+    border: 1px solid #D9E2EC;
+    border-radius: 12px;
+    padding-left: 15px;
+    background: white;
+    font-size: 15px;
+}
+
+QLineEdit:focus {
+    border: 2px solid #2563EB;
+}
+
+QPushButton {
+    height: 50px;
+    background: #2563EB;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+QPushButton:hover {
+    background: #1D4ED8;
+}
+
+QPushButton:pressed {
+    background: #1E40AF;
+}

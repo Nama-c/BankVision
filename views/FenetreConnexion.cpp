@@ -1,89 +1,127 @@
 #include "FenetreConnexion.h"
+
+#include <QHBoxLayout>
 #include <QVBoxLayout>
 #include <QLabel>
+#include <QPainter>
 #include <QLineEdit>
 #include <QPushButton>
+#include <QFrame>
+#include <QPixmap>
+#include <QIcon>
 
 FenetreConnexion::FenetreConnexion(QWidget *parent)
     : QWidget(parent)
 {
+    setupUI();
+}
+
+void FenetreConnexion::setupUI()
+{
     setWindowTitle("Connexion - BankVision");
-    resize(400, 300);
+    resize(1200, 700);
 
-    // --- Création des widgets ---
-    QLabel *titre = new QLabel("Connexion");
-    QLineEdit *email = new QLineEdit();
-    QLineEdit *motDePasse = new QLineEdit();
-    QPushButton *btnConnexion = new QPushButton("Se connecter");
+    QHBoxLayout *mainLayout = new QHBoxLayout(this);
+    mainLayout->setContentsMargins(0,0,0,0);
 
-    email->setPlaceholderText("Email");
-    motDePasse->setPlaceholderText("Mot de passe");
-    motDePasse->setEchoMode(QLineEdit::Password);
+    /*
+     * LEFT PANEL
+     */
 
-    // --- Noms d'objets (pour cibler dans le QSS) ---
-    titre->setObjectName("titre");
-    email->setObjectName("champSaisie");
-    motDePasse->setObjectName("champSaisie");
-    btnConnexion->setObjectName("btnConnexion");
+    QFrame *leftPanel = new QFrame;
+    leftPanel->setObjectName("leftPanel");
 
-    // --- Alignement du titre ---
-    titre->setAlignment(Qt::AlignCenter);
+    QVBoxLayout *leftLayout = new QVBoxLayout(leftPanel);
+    leftLayout->setContentsMargins(60, 50, 60, 50);
+    leftLayout->setSpacing(20);
 
-    // --- Layout principal ---
-    QVBoxLayout *layout = new QVBoxLayout(this);
-    layout->setContentsMargins(40, 40, 40, 40); // marges autour du formulaire
-    layout->setSpacing(15); // espace entre les widgets
+    QLabel *logo = new QLabel;
+    logo->setPixmap(
+            QPixmap(":/images/logo.png").scaled(
+                50,
+                50,
+                Qt::KeepAspectRatio,
+                Qt::SmoothTransformation
+            )
+        );
+        logo->setFixedSize(60,60);
+        logo->setAlignment(Qt::AlignLeft);
 
-    layout->addWidget(titre);
-    layout->addSpacing(10);
-    layout->addWidget(email);
-    layout->addWidget(motDePasse);
-    layout->addSpacing(10);
-    layout->addWidget(btnConnexion);
+    QLabel *title = new QLabel("Bienvenue 👋");
+    title->setObjectName("title");
 
-    setLayout(layout);
+    QLabel *subtitle = new QLabel(
+        "Connectez-vous à votre espace\npour continuer.");
+    subtitle->setObjectName("subtitle");
 
-    // --- Fond de la fenêtre ---
-    setStyleSheet(R"(
-        QWidget {
-            background-color: #f4f6f9;
-        }
+    emailInput = new QLineEdit;
+    emailInput->setPlaceholderText("Email");
+    emailInput->setStyleSheet(
+        "QLineEdit {"
+        "color: #111827;"
+        "background-color: #ffffff;"
+        "border: 1px solid #d1d5db;"
+        "padding: 8px 10px;"
+        "border-radius: 6px;"
+        "}"
+    );
 
-        QLabel#titre {
-            font-size: 24px;
-            font-weight: bold;
-            color: #2c3e50;
-        }
+    passwordInput = new QLineEdit;
+    passwordInput->setPlaceholderText("Mot de passe");
+    passwordInput->setEchoMode(QLineEdit::Password);
+    passwordInput->setStyleSheet(
+        "QLineEdit {"
+        "color: #111827;"
+        "background-color: #ffffff;"
+        "border: 1px solid #d1d5db;"
+        "padding: 8px 10px;"
+        "border-radius: 6px;"
+        "}"
+    );
 
-        QLineEdit#champSaisie {
-            padding: 10px;
-            border: 1px solid #ccd1d9;
-            border-radius: 8px;
-            background-color: white;
-            font-size: 14px;
-            color: #2c3e50;
-        }
+    loginButton = new QPushButton("Se connecter");
+    loginButton->setStyleSheet(
+        "QPushButton {"
+        "background-color: #1c3b6c;"
+        "color: white;"
+        "border: none;"
+        "padding: 10px 16px;"
+        "border-radius: 8px;"
+        "}"
+        "QPushButton:hover {"
+        "background-color: #1B3A6B;"
+        "}"
+    );
 
-        QLineEdit#champSaisie:focus {
-            border: 1px solid #3498db;
-        }
+    leftLayout->addWidget(logo);
+    leftLayout->addSpacing(40);
+    leftLayout->addWidget(title);
+    leftLayout->addWidget(subtitle);
+    leftLayout->addSpacing(30);
+    leftLayout->addWidget(emailInput);
+    leftLayout->addWidget(passwordInput);
+    leftLayout->addWidget(loginButton);
+    leftLayout->addStretch();
 
-        QPushButton#btnConnexion {
-            background-color: #3498db;
-            color: white;
-            border: none;
-            border-radius: 8px;
-            padding: 10px;
-            font-size: 15px;
-            font-weight: bold;
-        }
+    /*
+     * RIGHT PANEL
+     */
 
-        QPushButton#btnConnexion:hover {
-            background-color: #2980b9;
-        }
+    RightPanel *rightPanel = new RightPanel;
+    rightPanel->setObjectName("rightPanel");
 
-        QPushButton#btnConnexion:pressed {
-            background-color: #1f6391;
-        }
-    )");
+    QVBoxLayout *rightLayout = new QVBoxLayout(rightPanel);
+    rightLayout->setAlignment(Qt::AlignCenter);
+
+   
+
+    QLabel *securityText =
+        new QLabel("Votre sécurité, notre priorité");
+    securityText->setObjectName("securityTitle");
+    securityText->setAlignment(Qt::AlignCenter);
+
+    rightLayout->addWidget(securityText);
+
+    mainLayout->addWidget(leftPanel, 1);
+    mainLayout->addWidget(rightPanel, 1);
 }

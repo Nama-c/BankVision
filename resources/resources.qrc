@@ -1,3 +1,9 @@
 <RCC>
-    <qresource prefix="/"/>
+    <qresource prefix="/">
+        <file>images/logo.png</file>
+        <file>images/bank-bg.png</file>
+        <file>images/mail.png</file>
+        <file>images/lock.png</file>
+        <file>styles/style.qss</file>
+    </qresource>
 </RCC>
