@@ -1,5 +1,6 @@
 #include "FenetreConnexion.h"
-
+#include "../controllers/AuthController.h"
+#include <QMessageBox>
 #include <QHBoxLayout>
 #include <QVBoxLayout>
 #include <QLabel>
@@ -124,4 +125,25 @@ void FenetreConnexion::setupUI()
 
     mainLayout->addWidget(leftPanel, 1);
     mainLayout->addWidget(rightPanel, 1);
+
+    connect(loginButton, &QPushButton::clicked, this, [this]()
+    {
+        AuthController auth;
+
+        if(auth.connecter(emailInput->text(),
+                        passwordInput->text()))
+        {
+            QMessageBox::information(
+                this,
+                "Connexion",
+                "Connexion réussie !");
+        }
+        else
+        {
+            QMessageBox::warning(
+                this,
+                "Erreur",
+                "Email ou mot de passe incorrect.");
+        }
+    });
 }
