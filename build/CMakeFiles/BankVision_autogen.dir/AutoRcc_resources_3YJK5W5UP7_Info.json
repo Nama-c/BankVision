@@ -7,7 +7,14 @@
 	"CROSS_CONFIG" : false,
 	"GENERATOR" : "Unix Makefiles",
 	"INCLUDE_DIR" : "/Users/a0000399/Projects/bankVision/build/BankVision_autogen/include",
-	"INPUTS" : [],
+	"INPUTS" : 
+	[
+		"/Users/a0000399/Projects/bankVision/resources/images/mail.png",
+		"/Users/a0000399/Projects/bankVision/resources/images/logo.png",
+		"/Users/a0000399/Projects/bankVision/resources/images/lock.png",
+		"/Users/a0000399/Projects/bankVision/resources/images/bank-bg.png",
+		"/Users/a0000399/Projects/bankVision/resources/styles/style.qss"
+	],
 	"LOCK_FILE" : "/Users/a0000399/Projects/bankVision/build/CMakeFiles/BankVision_autogen.dir/AutoRcc_resources_3YJK5W5UP7_Lock.lock",
 	"MULTI_CONFIG" : false,
 	"OPTIONS" : [ "-name", "resources" ],

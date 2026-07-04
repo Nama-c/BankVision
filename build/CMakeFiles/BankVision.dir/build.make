@@ -78,6 +78,11 @@ BankVision_autogen/timestamp: CMakeFiles/BankVision.dir/compiler_depend.ts
 
 BankVision_autogen/3YJK5W5UP7/qrc_resources.cpp: /Users/a0000399/Projects/bankVision/resources/resources.qrc
 BankVision_autogen/3YJK5W5UP7/qrc_resources.cpp: CMakeFiles/BankVision_autogen.dir/AutoRcc_resources_3YJK5W5UP7_Info.json
+BankVision_autogen/3YJK5W5UP7/qrc_resources.cpp: /Users/a0000399/Projects/bankVision/resources/images/mail.png
+BankVision_autogen/3YJK5W5UP7/qrc_resources.cpp: /Users/a0000399/Projects/bankVision/resources/images/logo.png
+BankVision_autogen/3YJK5W5UP7/qrc_resources.cpp: /Users/a0000399/Projects/bankVision/resources/images/lock.png
+BankVision_autogen/3YJK5W5UP7/qrc_resources.cpp: /Users/a0000399/Projects/bankVision/resources/images/bank-bg.png
+BankVision_autogen/3YJK5W5UP7/qrc_resources.cpp: /Users/a0000399/Projects/bankVision/resources/styles/style.qss
 BankVision_autogen/3YJK5W5UP7/qrc_resources.cpp: /opt/homebrew/share/qt/libexec/rcc
 BankVision_autogen/3YJK5W5UP7/qrc_resources.cpp: /opt/homebrew/share/qt/libexec/rcc
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/Users/a0000399/Projects/bankVision/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Automatic RCC for resources/resources.qrc"
